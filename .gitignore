@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+out/
+*.lock
+*.egg-info/
+build/

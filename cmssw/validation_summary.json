@@ -1,0 +1,106 @@
+{
+ "files": 101,
+ "pairs": 154600,
+ "matched": 119610,
+ "unmatched": 34990,
+ "unmatched_below_85": 34977,
+ "largest_mass_difference_GeV": 3.0198517151802662e-05,
+ "low_momentum": {
+  "all pairs": {
+   "191 GeV": {
+    "observed_pairs": 20,
+    "expected_pairs": 20.2
+   },
+   "193 GeV": {
+    "observed_pairs": 25,
+    "expected_pairs": 19.8
+   },
+   "195 GeV": {
+    "observed_pairs": 25,
+    "expected_pairs": 18.2
+   },
+   "197 GeV": {
+    "observed_pairs": 15,
+    "expected_pairs": 18.4
+   }
+  },
+  "photon pairs (both pass veto)": {
+   "191 GeV": {
+    "observed_pairs": 3,
+    "expected_pairs": 1.6
+   },
+   "193 GeV": {
+    "observed_pairs": 4,
+    "expected_pairs": 1.6
+   },
+   "195 GeV": {
+    "observed_pairs": 3,
+    "expected_pairs": 2.0
+   },
+   "197 GeV": {
+    "observed_pairs": 1,
+    "expected_pairs": 2.4
+   }
+  },
+  "photon pairs, medium ID": {
+   "191 GeV": {
+    "observed_pairs": 1,
+    "expected_pairs": 0.6
+   },
+   "193 GeV": {
+    "observed_pairs": 1,
+    "expected_pairs": 0.6
+   },
+   "195 GeV": {
+    "observed_pairs": 0,
+    "expected_pairs": 1.0
+   },
+   "197 GeV": {
+    "observed_pairs": 0,
+    "expected_pairs": 1.0
+   }
+  },
+  "mixed pairs": {
+   "191 GeV": {
+    "observed_pairs": 6,
+    "expected_pairs": 3.4
+   },
+   "193 GeV": {
+    "observed_pairs": 6,
+    "expected_pairs": 3.2
+   },
+   "195 GeV": {
+    "observed_pairs": 4,
+    "expected_pairs": 3.6
+   },
+   "197 GeV": {
+    "observed_pairs": 2,
+    "expected_pairs": 3.4
+   }
+  },
+  "electron pairs (both fail veto)": {
+   "191 GeV": {
+    "observed_pairs": 11,
+    "expected_pairs": 15.2
+   },
+   "193 GeV": {
+    "observed_pairs": 15,
+    "expected_pairs": 15.0
+   },
+   "195 GeV": {
+    "observed_pairs": 18,
+    "expected_pairs": 12.6
+   },
+   "197 GeV": {
+    "observed_pairs": 12,
+    "expected_pairs": 12.6
+   }
+  }
+ },
+ "electron_matched_180_210": {
+  "pairs": 112,
+  "both_fail_veto": 93,
+  "first_layer": 100,
+  "opposite_charge": 103
+ }
+}

@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cernscope"
+version = "0.1.0"
+description = "Get the data, model it, and view it like an oscilloscope: for photon pairs in the CERN open data"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["numpy", "matplotlib", "scipy"]
+
+[project.optional-dependencies]
+fetch = ["uproot", "awkward", "aiohttp", "fsspec", "requests"]
+
+[project.scripts]
+cernscope = "cernscope.viewer:main"
+
+[tool.setuptools]
+packages = ["cernscope"]
+
+[tool.setuptools.package-data]
+cernscope = ["data/*.npz"]

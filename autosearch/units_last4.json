@@ -1,0 +1,22 @@
+[
+ {
+  "channel": "atlas_gamgam",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_GamGam_data16_periodK.GamGam.root",
+  "size": 605960864
+ },
+ {
+  "channel": "atlas_gamgam",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_GamGam_data16_periodG.GamGam.root",
+  "size": 1055927491
+ },
+ {
+  "channel": "atlas_gamgam",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_GamGam_data16_periodI.GamGam.root",
+  "size": 1602459069
+ },
+ {
+  "channel": "atlas_gamgam",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_GamGam_data16_periodL.GamGam.root",
+  "size": 1703011027
+ }
+]
