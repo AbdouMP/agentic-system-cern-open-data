@@ -1,0 +1,104 @@
+{
+ "four leptons ATLAS 190-201": {
+  "observed": 112,
+  "expected": 151.6,
+  "sigma": -2.92,
+  "simulation_scale": 175.427
+ },
+ "four leptons ATLAS Higgs 122-128": {
+  "observed": 60,
+  "expected": 855.8,
+  "sigma": -11.1
+ },
+ "Z boson + photon (mu mu gamma), CMS 2016": {
+  "observed": 768,
+  "expected": 790.5,
+  "sigma": -0.59,
+  "bins_above": 4,
+  "bins": 12
+ },
+ "electron pairs, ATLAS 2015-16, all pair momenta": {
+  "observed": 15950,
+  "expected": 15625.8,
+  "sigma": 1.9,
+  "bins_above": 10,
+  "bins": 12
+ },
+ "electron pairs, ATLAS 2015-16, pair momentum below 5 GeV": {
+  "observed": 1169,
+  "expected": 1202.0,
+  "sigma": -0.7,
+  "bins_above": 5,
+  "bins": 12
+ },
+ "muon pairs, ATLAS 2015-16, all pair momenta": {
+  "observed": 17390,
+  "expected": 17399.3,
+  "sigma": -0.05,
+  "bins_above": 6,
+  "bins": 12
+ },
+ "muon pairs, ATLAS 2015-16, pair momentum below 5 GeV": {
+  "observed": 1309,
+  "expected": 1275.3,
+  "sigma": 0.7,
+  "bins_above": 7,
+  "bins": 12
+ },
+ "electron pairs, CMS 2016, all pair momenta": {
+  "observed": 5980,
+  "expected": 5977.2,
+  "sigma": 0.03,
+  "bins_above": 3,
+  "bins": 12
+ },
+ "electron pairs, CMS 2016, pair momentum below 5 GeV": {
+  "observed": 456,
+  "expected": 465.1,
+  "sigma": -0.31,
+  "bins_above": 4,
+  "bins": 12
+ },
+ "muon pairs, CMS 2016, all pair momenta": {
+  "observed": 7768,
+  "expected": 7487.0,
+  "sigma": 2.38,
+  "bins_above": 11,
+  "bins": 12
+ },
+ "muon pairs, CMS 2016, pair momentum below 5 GeV": {
+  "observed": 633,
+  "expected": 626.6,
+  "sigma": 0.19,
+  "bins_above": 7,
+  "bins": 12
+ },
+ "two photons, ATLAS 2016, below 5 GeV (for comparison)": {
+  "observed": 423,
+  "expected": 355.4,
+  "sigma": 2.64,
+  "bins_above": 12,
+  "bins": 12
+ },
+ "two photons, ATLAS 2016, all pair momenta (for comparison)": {
+  "observed": 7858,
+  "expected": 7419.7,
+  "sigma": 3.73,
+  "bins_above": 12,
+  "bins": 12
+ },
+ "two photons, CMS 2016, below 5 GeV (for comparison)": {
+  "observed": 263,
+  "expected": 211.7,
+  "sigma": 2.62,
+  "bins_above": 11,
+  "bins": 12
+ },
+ "two photons, CMS 2016, all pair momenta (for comparison)": {
+  "observed": 5217,
+  "expected": 5218.8,
+  "sigma": -0.02,
+  "bins_above": 5,
+  "bins": 12
+ }
+}

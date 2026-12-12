@@ -1,0 +1,39 @@
+{
+ "runs": [
+  306448,
+  305727,
+  307354
+ ],
+ "research_files_read": 178,
+ "research_files": 178,
+ "pairs_research": 3181,
+ "pairs_ntuple": 10037,
+ "pairs_both": 2914,
+ "only_research": 267,
+ "only_ntuple": 7123,
+ "only_ntuple_event_present_in_read_research_files": 10,
+ "mass_difference_GeV": {
+  "median": 0.21118639983049547,
+  "mean": 0.2961897967463631,
+  "rms_relative": 0.007487104710306657,
+  "max_abs": 22.464660366494556
+ },
+ "windows": {
+  "150-260 GeV, all momenta": {
+   "research": 640,
+   "ntuple": 585
+  },
+  "190-202 GeV, below 5 GeV": {
+   "research": 3,
+   "ntuple": 3
+  },
+  "272-284 GeV, below 5 GeV": {
+   "research": 2,
+   "ntuple": 2
+  },
+  "150-260 GeV, below 5 GeV": {
+   "research": 26,
+   "ntuple": 24
+  }
+ }
+}

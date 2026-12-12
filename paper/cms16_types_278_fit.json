@@ -1,0 +1,68 @@
+{
+ "below 5 GeV": {
+  "photon + photon": {
+   "fitted_pairs": 12.4,
+   "sigma": 1.61
+  },
+  "photon + electron": {
+   "fitted_pairs": -1.7,
+   "sigma": -0.51
+  },
+  "electron + electron": {
+   "fitted_pairs": 10.9,
+   "sigma": 1.33
+  },
+  "in-between": {
+   "fitted_pairs": -3.6,
+   "sigma": -0.56
+  },
+  "all types": {
+   "fitted_pairs": 18.5,
+   "sigma": 1.4
+  }
+ },
+ "5-10 GeV": {
+  "photon + photon": {
+   "fitted_pairs": 6.1,
+   "sigma": 0.62
+  },
+  "photon + electron": {
+   "fitted_pairs": 2.8,
+   "sigma": 0.57
+  },
+  "electron + electron": {
+   "fitted_pairs": -9.1,
+   "sigma": -0.85
+  },
+  "in-between": {
+   "fitted_pairs": -7.6,
+   "sigma": -0.96
+  },
+  "all types": {
+   "fitted_pairs": -8.1,
+   "sigma": -0.47
+  }
+ },
+ "10-20 GeV": {
+  "photon + photon": {
+   "fitted_pairs": -38.4,
+   "sigma": -2.94
+  },
+  "photon + electron": {
+   "fitted_pairs": -11.8,
+   "sigma": -1.6
+  },
+  "electron + electron": {
+   "fitted_pairs": 7.8,
+   "sigma": 0.58
+  },
+  "in-between": {
+   "fitted_pairs": -3.6,
+   "sigma": -0.34
+  },
+  "all types": {
+   "fitted_pairs": -44.0,
+   "sigma": -1.93
+  }
+ }
+}

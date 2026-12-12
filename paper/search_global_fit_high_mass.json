@@ -1,0 +1,107 @@
+{
+ "below 5 GeV": {
+  "pairs_ATLAS": 121,
+  "pairs_CMS": 65,
+  "noise_median_highest_sigma": 3.46,
+  "peaks": [
+   {
+    "mass_GeV": 1301,
+    "ATLAS_sigma": -0.05,
+    "CMS_sigma": 4.48,
+    "combined_sigma": 4.43,
+    "noise_somewhere_fraction": 0.305
+   },
+   {
+    "mass_GeV": 492,
+    "ATLAS_sigma": 2.19,
+    "CMS_sigma": -0.28,
+    "combined_sigma": 1.65,
+    "noise_somewhere_fraction": 0.986
+   },
+   {
+    "mass_GeV": 833,
+    "ATLAS_sigma": 0.15,
+    "CMS_sigma": 2.25,
+    "combined_sigma": 1.49,
+    "noise_somewhere_fraction": 0.995
+   },
+   {
+    "mass_GeV": 525,
+    "ATLAS_sigma": 0.79,
+    "CMS_sigma": 1.32,
+    "combined_sigma": 1.39,
+    "noise_somewhere_fraction": 0.998
+   }
+  ]
+ },
+ "below 10 GeV": {
+  "pairs_ATLAS": 381,
+  "pairs_CMS": 211,
+  "noise_median_highest_sigma": 2.56,
+  "peaks": [
+   {
+    "mass_GeV": 1301,
+    "ATLAS_sigma": 0.91,
+    "CMS_sigma": 3.41,
+    "combined_sigma": 2.47,
+    "noise_somewhere_fraction": 0.556
+   },
+   {
+    "mass_GeV": 840,
+    "ATLAS_sigma": 1.01,
+    "CMS_sigma": 1.89,
+    "combined_sigma": 1.86,
+    "noise_somewhere_fraction": 0.92
+   },
+   {
+    "mass_GeV": 568,
+    "ATLAS_sigma": 2.63,
+    "CMS_sigma": -0.47,
+    "combined_sigma": 1.84,
+    "noise_somewhere_fraction": 0.928
+   },
+   {
+    "mass_GeV": 1075,
+    "ATLAS_sigma": 1.05,
+    "CMS_sigma": 1.71,
+    "combined_sigma": 1.77,
+    "noise_somewhere_fraction": 0.949
+   }
+  ]
+ },
+ "all pair momenta": {
+  "pairs_ATLAS": 3780,
+  "pairs_CMS": 2176,
+  "noise_median_highest_sigma": 2.3,
+  "peaks": [
+   {
+    "mass_GeV": 1066,
+    "ATLAS_sigma": 0.12,
+    "CMS_sigma": 3.45,
+    "combined_sigma": 2.09,
+    "noise_somewhere_fraction": 0.697
+   },
+   {
+    "mass_GeV": 587,
+    "ATLAS_sigma": -0.38,
+    "CMS_sigma": 3.36,
+    "combined_sigma": 1.72,
+    "noise_somewhere_fraction": 0.931
+   },
+   {
+    "mass_GeV": 469,
+    "ATLAS_sigma": 0.78,
+    "CMS_sigma": 1.62,
+    "combined_sigma": 1.61,
+    "noise_somewhere_fraction": 0.971
+   },
+   {
+    "mass_GeV": 1312,
+    "ATLAS_sigma": -0.11,
+    "CMS_sigma": 2.66,
+    "combined_sigma": 1.29,
+    "noise_somewhere_fraction": 0.999
+   }
+  ]
+ }
+}

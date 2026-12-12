@@ -1,0 +1,42 @@
+{
+ "ATLAS 2016": {
+  "mass": {
+   "period_GeV": 19.5,
+   "power": 0.076,
+   "noise_fraction": 0.537,
+   "noise_median_period_GeV": 35.5
+  },
+  "mass squared": {
+   "period_GeV": 31.0,
+   "power": 0.052,
+   "noise_fraction": 0.812,
+   "noise_median_period_GeV": 41.5
+  },
+  "log(mass)": {
+   "period_GeV": 21.5,
+   "power": 0.085,
+   "noise_fraction": 0.304,
+   "noise_median_period_GeV": 27.0
+  }
+ },
+ "CMS 2016": {
+  "mass": {
+   "period_GeV": 34.5,
+   "power": 0.074,
+   "noise_fraction": 0.558,
+   "noise_median_period_GeV": 35.0
+  },
+  "mass squared": {
+   "period_GeV": 33.0,
+   "power": 0.082,
+   "noise_fraction": 0.296,
+   "noise_median_period_GeV": 39.8
+  },
+  "log(mass)": {
+   "period_GeV": 33.0,
+   "power": 0.077,
+   "noise_fraction": 0.362,
+   "noise_median_period_GeV": 26.0
+  }
+ }
+}

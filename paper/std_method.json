@@ -1,0 +1,85 @@
+{
+ "higgs_atlas": {
+  "mass": 124.25,
+  "z": 5.98,
+  "ref": "ATLAS function",
+  "yield_": 1333
+ },
+ "higgs_cms": {
+  "mass": 125.5,
+  "z": 5.24,
+  "ref": "two exponentials",
+  "yield_": 655,
+  "width_at_125": 1.0
+ },
+ "combined": {
+  "best_mass": 160.5,
+  "z_best": 2.71,
+  "z197": 2.03,
+  "yields197": [
+   29.6,
+   13.4
+  ]
+ },
+ "global": {
+  "score_z197": 1.94,
+  "score_max": 2.39,
+  "score_max_mass": 195.0,
+  "toys": 400,
+  "p_global_slice": 0.195,
+  "z_global_slice": 0.86,
+  "median_max_in_toys": 2.0,
+  "atlas_alone": {
+   "max": 2.27,
+   "at": 161.0,
+   "p": 0.312
+  },
+  "cms_alone": {
+   "max": 2.73,
+   "at": 170.0,
+   "p": 0.107
+  }
+ },
+ "ATLAS": {
+  "z197": 1.4,
+  "best_mass": 161.5,
+  "z_best": 2.63,
+  "fam197": "exponential",
+  "yield197": 26.44,
+  "err": 18.63,
+  "per_family": {
+   "ATLAS function": 1.63,
+   "ATLAS function, one more term": 1.73,
+   "power law": 2.37,
+   "two power laws": 2.37,
+   "exponential": 1.4,
+   "two exponentials": 1.66,
+   "Bernstein, order 3": 1.78,
+   "Bernstein, order 4": 1.75,
+   "Laurent series": 2.43
+  },
+  "ref": "exponential"
+ },
+ "CMS": {
+  "z197": 1.5,
+  "best_mass": 170.5,
+  "z_best": 3.34,
+  "fam197": "ATLAS function, one more term",
+  "yield197": 15.81,
+  "err": 10.18,
+  "per_family": {
+   "ATLAS function": 1.33,
+   "ATLAS function, one more term": 1.5,
+   "power law": 1.49,
+   "two power laws": 1.49,
+   "exponential": 0.95,
+   "two exponentials": 1.37,
+   "Bernstein, order 3": 1.46,
+   "Bernstein, order 4": 1.46,
+   "Laurent series": 1.52
+  },
+  "ref": "ATLAS function, one more term"
+ },
+ "cms_width_197": 1.58,
+ "atlas_sigma_197": 2.3
+}

@@ -1,0 +1,38 @@
+{
+ "ATLAS, 13 TeV 125 GeV": {
+  "observed_pairs": 37211,
+  "expected_pairs": 36198.6,
+  "counting_sigma": 5.32,
+  "largest_bin_sigma": 5.87
+ },
+ "ATLAS, 13 TeV 197 GeV": {
+  "observed_pairs": 479,
+  "expected_pairs": 396.0,
+  "counting_sigma": 4.17,
+  "largest_bin_sigma": 2.48
+ },
+ "CMS 2016, 13 TeV 125 GeV": {
+  "observed_pairs": 20787,
+  "expected_pairs": 20063.6,
+  "counting_sigma": 5.11,
+  "largest_bin_sigma": 4.6
+ },
+ "CMS 2016, 13 TeV 197 GeV": {
+  "observed_pairs": 188,
+  "expected_pairs": 133.6,
+  "counting_sigma": 4.7,
+  "largest_bin_sigma": 3.39
+ },
+ "CMS 2012, 8 TeV 125 GeV": {
+  "observed_pairs": 193357,
+  "expected_pairs": 193065.2,
+  "counting_sigma": 0.66,
+  "largest_bin_sigma": 1.64
+ },
+ "CMS 2012, 8 TeV 193 GeV": {
+  "observed_pairs": 988,
+  "expected_pairs": 927.5,
+  "counting_sigma": 1.99,
+  "largest_bin_sigma": 2.24
+ }
+}

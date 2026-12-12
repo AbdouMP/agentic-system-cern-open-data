@@ -1,0 +1,135 @@
+{
+ "ATLAS 2016": {
+  "missing_183_188": -35.6,
+  "extra_189_201": 47.7,
+  "net_183_201": 12.0,
+  "net_sigma": 0.47,
+  "pairs_183_201": 654
+ },
+ "CMS 2016": {
+  "missing_183_188": -29.0,
+  "extra_189_201": 30.7,
+  "net_183_201": 1.7,
+  "net_sigma": 0.08,
+  "pairs_183_201": 410
+ },
+ "ATLAS 2016 + CMS 2016": {
+  "missing_183_188": -64.6,
+  "extra_189_201": 78.3,
+  "net_183_201": 13.7,
+  "net_sigma": 0.42,
+  "pairs_183_201": 1064
+ },
+ "ATLAS 2016, highest photon energy below 120 GeV": {
+  "missing_183_188": -91.3,
+  "extra_189_201": -105.9,
+  "net_183_201": -197.2,
+  "net_sigma": -10.19,
+  "pairs_183_201": 177
+ },
+ "ATLAS 2016, 120 to 160 GeV": {
+  "missing_183_188": -8.0,
+  "extra_189_201": 6.6,
+  "net_183_201": -1.4,
+  "net_sigma": -0.11,
+  "pairs_183_201": 144
+ },
+ "ATLAS 2016, 160 to 250 GeV": {
+  "missing_183_188": -4.7,
+  "extra_189_201": 14.3,
+  "net_183_201": 9.6,
+  "net_sigma": 0.86,
+  "pairs_183_201": 135
+ },
+ "ATLAS 2016, above 250 GeV": {
+  "missing_183_188": -14.1,
+  "extra_189_201": 8.0,
+  "net_183_201": -6.1,
+  "net_sigma": -0.43,
+  "pairs_183_201": 198
+ },
+ "ATLAS 2016, both photons central (|eta| < 1.4)": {
+  "missing_183_188": -13.8,
+  "extra_189_201": 28.2,
+  "net_183_201": 14.4,
+  "net_sigma": 0.77,
+  "pairs_183_201": 368
+ },
+ "ATLAS 2016, one photon forward (|eta| > 1.5)": {
+  "missing_183_188": -21.9,
+  "extra_189_201": 19.4,
+  "net_183_201": -2.4,
+  "net_sigma": -0.14,
+  "pairs_183_201": 286
+ },
+ "CMS 2016, highest photon energy below 120 GeV": {
+  "missing_183_188": -28.6,
+  "extra_189_201": 21.6,
+  "net_183_201": -6.9,
+  "net_sigma": -0.65,
+  "pairs_183_201": 106
+ },
+ "CMS 2016, 120 to 160 GeV": {
+  "missing_183_188": 2.1,
+  "extra_189_201": 5.1,
+  "net_183_201": 7.1,
+  "net_sigma": 0.75,
+  "pairs_183_201": 97
+ },
+ "CMS 2016, 160 to 250 GeV": {
+  "missing_183_188": -6.6,
+  "extra_189_201": 8.7,
+  "net_183_201": 2.1,
+  "net_sigma": 0.23,
+  "pairs_183_201": 87
+ },
+ "CMS 2016, above 250 GeV": {
+  "missing_183_188": -7.3,
+  "extra_189_201": 4.2,
+  "net_183_201": -3.2,
+  "net_sigma": -0.28,
+  "pairs_183_201": 120
+ },
+ "CMS 2016, both photons central (|eta| < 1.4)": {
+  "missing_183_188": -15.4,
+  "extra_189_201": 26.7,
+  "net_183_201": 11.3,
+  "net_sigma": 0.74,
+  "pairs_183_201": 242
+ },
+ "CMS 2016, one photon forward (|eta| > 1.5)": {
+  "missing_183_188": -11.4,
+  "extra_189_201": 4.7,
+  "net_183_201": -6.6,
+  "net_sigma": -0.51,
+  "pairs_183_201": 160
+ },
+ "ATLAS electron pairs, below 5 GeV": {
+  "missing_183_188": -46.1,
+  "extra_189_201": 2.7,
+  "net_183_201": -43.4,
+  "net_sigma": -0.95,
+  "pairs_183_201": 2032
+ },
+ "ATLAS electron pairs, all pair momenta": {
+  "missing_183_188": 47.9,
+  "extra_189_201": 224.7,
+  "net_183_201": 272.7,
+  "net_sigma": 1.67,
+  "pairs_183_201": 27088
+ },
+ "CMS electron pairs, below 5 GeV": {
+  "missing_183_188": -0.6,
+  "extra_189_201": -22.3,
+  "net_183_201": -22.8,
+  "net_sigma": -0.79,
+  "pairs_183_201": 806
+ },
+ "CMS electron pairs, all pair momenta": {
+  "missing_183_188": -22.4,
+  "extra_189_201": -68.7,
+  "net_183_201": -91.1,
+  "net_sigma": -0.9,
+  "pairs_183_201": 10162
+ }
+}

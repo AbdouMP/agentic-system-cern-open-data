@@ -1,0 +1,22 @@
+{
+ "written": "2026-12-10 10:41",
+ "files_read": {
+  "CMS 2012 B-D": 5458,
+  "CMS 2012 A": 245,
+  "CMS 2011": 696
+ },
+ "files_total": {
+  "CMS 2012 B-D": 8011,
+  "CMS 2012 A": 774,
+  "CMS 2011": 4540
+ },
+ "cuts": [
+  "below 3 GeV",
+  "below 5 GeV",
+  "below 10 GeV",
+  "all pair momenta"
+ ],
+ "bin_GeV": 1.0,
+ "rows": 291,
+ "columns": 121
+}

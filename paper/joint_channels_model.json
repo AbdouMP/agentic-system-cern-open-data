@@ -1,0 +1,143 @@
+{
+ "two photons, ATLAS, all pair momenta": {
+  "observed": 7858,
+  "level": 7500.7,
+  "extra": 357.3,
+  "percent": 4.76,
+  "sigma": 4.13,
+  "bins_above": 11
+ },
+ "two photons, CMS, all pair momenta": {
+  "observed": 5217,
+  "level": 5159.9,
+  "extra": 57.1,
+  "percent": 1.11,
+  "sigma": 0.79,
+  "bins_above": 7
+ },
+ "two photons, ATLAS, below 5 GeV": {
+  "observed": 423,
+  "level": 361.7,
+  "extra": 61.3,
+  "percent": 16.96,
+  "sigma": 3.22,
+  "bins_above": 11
+ },
+ "two photons, CMS, below 5 GeV": {
+  "observed": 263,
+  "level": 217.0,
+  "extra": 46.0,
+  "percent": 21.2,
+  "sigma": 3.12,
+  "bins_above": 11
+ },
+ "electron pairs, ATLAS": {
+  "observed": 15950,
+  "level": 15659.0,
+  "extra": 291.0,
+  "percent": 1.86,
+  "sigma": 2.33,
+  "bins_above": 10
+ },
+ "muon pairs, ATLAS": {
+  "observed": 17390,
+  "level": 17331.2,
+  "extra": 58.8,
+  "percent": 0.34,
+  "sigma": 0.45,
+  "bins_above": 6
+ },
+ "electron pairs, CMS": {
+  "observed": 5501,
+  "level": 5506.2,
+  "extra": -5.2,
+  "percent": -0.09,
+  "sigma": -0.07,
+  "bins_above": 4
+ },
+ "muon pairs, CMS": {
+  "observed": 7662,
+  "level": 7373.1,
+  "extra": 288.9,
+  "percent": 3.92,
+  "sigma": 3.37,
+  "bins_above": 11
+ },
+ "Z boson + photon, CMS": {
+  "observed": 768,
+  "level": 778.8,
+  "extra": -10.8,
+  "percent": -1.39,
+  "sigma": -0.39,
+  "bins_above": 6
+ },
+ "four leptons, ATLAS": {
+  "observed": 112,
+  "level": 98.4,
+  "extra": 13.6,
+  "percent": 13.81,
+  "sigma": 1.37,
+  "bins_above": 7
+ },
+ "lepton_universality": {
+  "shares_percent": [
+   1.86,
+   0.34,
+   -0.09,
+   3.92
+  ],
+  "common_percent": 1.38,
+  "chi2": 8.2,
+  "probability": 0.042
+ },
+ "peak photons all + electrons + muons (6 channels)": {
+  "best_mass_GeV": 195,
+  "S": 3.53,
+  "channel_sigma": [
+   3.7,
+   -0.2,
+   1.6,
+   0.4,
+   0.4,
+   2.8
+  ],
+  "lowest_mass_GeV": 210,
+  "lowest_S": -3.22
+ },
+ "peak photons below 5 GeV + electrons + muons (6 channels)": {
+  "best_mass_GeV": 196,
+  "S": 4.65,
+  "channel_sigma": [
+   3.3,
+   3.1,
+   1.3,
+   0.2,
+   0.2,
+   3.2
+  ],
+  "lowest_mass_GeV": 185,
+  "lowest_S": -4.21
+ },
+ "peak electrons + muons only (4 channels)": {
+  "best_mass_GeV": 195,
+  "S": 2.6,
+  "channel_sigma": [
+   1.6,
+   0.4,
+   0.4,
+   2.8
+  ],
+  "lowest_mass_GeV": 184,
+  "lowest_S": -2.17
+ },
+ "peak two photons all pair momenta only (2 channels)": {
+  "best_mass_GeV": 198,
+  "S": 2.63,
+  "channel_sigma": [
+   2.4,
+   1.4
+  ],
+  "lowest_mass_GeV": 211,
+  "lowest_S": -3.02
+ }
+}

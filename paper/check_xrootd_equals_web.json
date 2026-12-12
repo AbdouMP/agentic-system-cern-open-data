@@ -1,0 +1,9 @@
+{
+ "file": "https://opendata.cern.ch/eos/opendata/cms/Run2011A/Photon/AOD/12Oct2013-v1/20000/00FAFD3C-F338-E311-839A-00215AEDFF9A.root",
+ "events": 28694,
+ "columns": 8,
+ "photons": 57762,
+ "seconds_xrootd": 18,
+ "seconds_web": 61,
+ "identical": true
+}

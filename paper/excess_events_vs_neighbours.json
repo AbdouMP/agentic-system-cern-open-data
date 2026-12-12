@@ -1,0 +1,526 @@
+{
+ "excess": {
+  "ATLAS 2016": {
+   "|cos \u03b8*| (angle to the beam; 0 = sideways, 1 = forward)": {
+    "region": 0.4017937988029289,
+    "neighbours": 0.40346308231111117,
+    "sigma": -0.12938264817262016,
+    "n_region": 349,
+    "n_neighbours": 1572
+   },
+   "share with both photons in the central part (|eta| < 1.4)": {
+    "region": 0.5530085959885387,
+    "neighbours": 0.5416130189968511,
+    "sigma": 0.3785917597214601,
+    "n_region": 349,
+    "n_neighbours": 1572
+   },
+   "|rapidity of the pair|": {
+    "region": 0.8826280310923463,
+    "neighbours": 0.9207961924188042,
+    "sigma": -1.07446352027359,
+    "n_region": 349,
+    "n_neighbours": 1572
+   },
+   "acoplanarity 1 \u2212 \u0394\u03c6/\u03c0 (0 = exactly back to back)": {
+    "region": 0.007243448229703486,
+    "neighbours": 0.007565346048649162,
+    "sigma": -1.092030471652504,
+    "n_region": 349,
+    "n_neighbours": 1572
+   },
+   "pair momentum (GeV)": {
+    "region": 3.1275477385890116,
+    "neighbours": 3.216920810903555,
+    "sigma": -1.2196045019636923,
+    "n_region": 349,
+    "n_neighbours": 1572
+   },
+   "momentum of the softer photon / mass": {
+    "region": 0.4376406143146469,
+    "neighbours": 0.436594559124009,
+    "sigma": 0.35950094147342276,
+    "n_region": 349,
+    "n_neighbours": 1572
+   },
+   "track activity around the photons, summed (GeV)": {
+    "region": 0.23070112067170676,
+    "neighbours": 0.29892336240404044,
+    "sigma": -1.5633512068275572,
+    "n_region": 349,
+    "n_neighbours": 1572
+   },
+   "calorimeter energy around the photons, summed (GeV)": {
+    "region": 0.8757791710419736,
+    "neighbours": 0.7128057214549839,
+    "sigma": 1.1587066928539478,
+    "n_region": 349,
+    "n_neighbours": 1572
+   },
+   "number of photons in the event": {
+    "region": 2.0,
+    "neighbours": 2.000438981562774,
+    "sigma": -1.0004392708310625,
+    "n_region": 349,
+    "n_neighbours": 1572
+   },
+   "number of jets in the event": {
+    "region": 0.3753581661891118,
+    "neighbours": 0.39241504743636796,
+    "sigma": -0.3929029486622364,
+    "n_region": 349,
+    "n_neighbours": 1572
+   },
+   "missing momentum (GeV)": {
+    "region": 11.834998221144636,
+    "neighbours": 12.068112389115747,
+    "sigma": -0.3970998522588124,
+    "n_region": 349,
+    "n_neighbours": 1572
+   },
+   "number of leptons in the event": {
+    "region": 0.0,
+    "neighbours": 0.007529598306524706,
+    "sigma": -2.3780965314828344,
+    "n_region": 349,
+    "n_neighbours": 1572
+   },
+   "runs": {
+    "chi2": 58.7,
+    "ndf": 51,
+    "probability": 0.21332566936699252,
+    "largest_cell_observed": 14,
+    "largest_cell_expected": 8.0
+   },
+   "position in the detector, leading photon (48 cells)": {
+    "chi2": 35.1,
+    "ndf": 42,
+    "probability": 0.7655692572926661,
+    "largest_cell_observed": 18,
+    "largest_cell_expected": 11.8
+   },
+   "position in the detector, second photon (48 cells)": {
+    "chi2": 38.5,
+    "ndf": 42,
+    "probability": 0.6255459720815264,
+    "largest_cell_observed": 16,
+    "largest_cell_expected": 9.5
+   }
+  },
+  "CMS 2016": {
+   "|cos \u03b8*| (angle to the beam; 0 = sideways, 1 = forward)": {
+    "region": 0.4214966281322641,
+    "neighbours": 0.43123324881699465,
+    "sigma": -0.5492623264934455,
+    "n_region": 216,
+    "n_neighbours": 1009
+   },
+   "share with both photons in the central part (|eta| < 1.4)": {
+    "region": 0.5879629629629629,
+    "neighbours": 0.5402290862290862,
+    "sigma": 1.256006332692549,
+    "n_region": 216,
+    "n_neighbours": 1009
+   },
+   "|rapidity of the pair|": {
+    "region": 0.8661527103847928,
+    "neighbours": 0.9031691295859743,
+    "sigma": -0.8224035030977214,
+    "n_region": 216,
+    "n_neighbours": 1009
+   },
+   "acoplanarity 1 \u2212 \u0394\u03c6/\u03c0 (0 = exactly back to back)": {
+    "region": 0.00834551479533576,
+    "neighbours": 0.007867750407292965,
+    "sigma": 1.226386609707677,
+    "n_region": 216,
+    "n_neighbours": 1009
+   },
+   "pair momentum (GeV)": {
+    "region": 3.3929708226135484,
+    "neighbours": 3.2175644656615754,
+    "sigma": 1.987593453719911,
+    "n_region": 216,
+    "n_neighbours": 1009
+   },
+   "momentum of the softer photon / mass": {
+    "region": 0.4297622517095705,
+    "neighbours": 0.42758324680458976,
+    "sigma": 0.5043598746322168,
+    "n_region": 216,
+    "n_neighbours": 1009
+   },
+   "shower compactness R9, smaller of the two (1 = clean photon)": {
+    "region": 0.9180591724537037,
+    "neighbours": 0.9145529480373231,
+    "sigma": 0.6228087625158336,
+    "n_region": 216,
+    "n_neighbours": 1009
+   },
+   "shower width, larger of the two": {
+    "region": 0.015215449863009982,
+    "neighbours": 0.01576237221696969,
+    "sigma": -0.959513622056451,
+    "n_region": 216,
+    "n_neighbours": 1009
+   },
+   "hadronic / electromagnetic energy, larger of the two": {
+    "region": 0.01322672102186415,
+    "neighbours": 0.012916386450886573,
+    "sigma": 0.1731813093849604,
+    "n_region": 216,
+    "n_neighbours": 1009
+   },
+   "isolation of the two photons, summed": {
+    "region": 0.023469150689446973,
+    "neighbours": 0.02754574272852422,
+    "sigma": -1.4961308313803987,
+    "n_region": 216,
+    "n_neighbours": 1009
+   },
+   "number of collision vertices (pile-up)": {
+    "region": 18.62962962962963,
+    "neighbours": 17.59784813384813,
+    "sigma": 1.6129556306328057,
+    "n_region": 216,
+    "n_neighbours": 1009
+   },
+   "runs": {
+    "chi2": 35.7,
+    "ndf": 33,
+    "probability": 0.3415393620995196,
+    "largest_cell_observed": 13,
+    "largest_cell_expected": 9.4
+   },
+   "position in the detector, leading photon (48 cells)": {
+    "chi2": 39.2,
+    "ndf": 30,
+    "probability": 0.12044209890426982,
+    "largest_cell_observed": 14,
+    "largest_cell_expected": 7.1
+   },
+   "position in the detector, second photon (48 cells)": {
+    "chi2": 26.0,
+    "ndf": 31,
+    "probability": 0.7211636038641024,
+    "largest_cell_observed": 15,
+    "largest_cell_expected": 7.9
+   }
+  },
+  "CMS 2016 (event table)": {
+   "number of jets above 30 GeV": {
+    "region": 0.125,
+    "neighbours": 0.1432895752895753,
+    "sigma": -0.5506977938715772,
+    "n_region": 216,
+    "n_neighbours": 1009
+   },
+   "missing momentum (GeV)": {
+    "region": 28.407274916768074,
+    "neighbours": 27.036835998011988,
+    "sigma": 1.0551978194275724,
+    "n_region": 216,
+    "n_neighbours": 1009
+   },
+   "number of photons in the event": {
+    "region": 2.0,
+    "neighbours": 2.0006666666666666,
+    "sigma": -1.000667334074829,
+    "n_region": 216,
+    "n_neighbours": 1009
+   },
+   "number of electrons in the event": {
+    "region": 0.10648148148148148,
+    "neighbours": 0.1203037323037323,
+    "sigma": -0.5203268201181585,
+    "n_region": 216,
+    "n_neighbours": 1009
+   },
+   "number of muons in the event": {
+    "region": 0.1111111111111111,
+    "neighbours": 0.08292921492921493,
+    "sigma": 1.092557339699961,
+    "n_region": 216,
+    "n_neighbours": 1009
+   }
+  },
+  "CMS 2016 (photon-type table)": {
+   "share of pairs where a photon has a pixel seed (electron-like)": {
+    "region": 0.6381909547738693,
+    "neighbours": 0.6879021172940611,
+    "sigma": -2.289932747890527,
+    "n_region": 597,
+    "n_neighbours": 3188
+   },
+   "share of pairs where a photon fails the electron veto": {
+    "region": 0.5494137353433836,
+    "neighbours": 0.5838069797088496,
+    "sigma": -1.5215465255733693,
+    "n_region": 597,
+    "n_neighbours": 3188
+   }
+  }
+ },
+ "control": {
+  "ATLAS 2016": {
+   "|cos \u03b8*| (angle to the beam; 0 = sideways, 1 = forward)": {
+    "region": 0.37557300020514706,
+    "neighbours": 0.42068966754655746,
+    "sigma": -2.2643856528101587,
+    "n_region": 181,
+    "n_neighbours": 352
+   },
+   "share with both photons in the central part (|eta| < 1.4)": {
+    "region": 0.5193370165745856,
+    "neighbours": 0.553167115902965,
+    "sigma": -0.7362954583539552,
+    "n_region": 181,
+    "n_neighbours": 352
+   },
+   "|rapidity of the pair|": {
+    "region": 0.9442784312742026,
+    "neighbours": 0.8954227445948985,
+    "sigma": 0.8966327022288691,
+    "n_region": 181,
+    "n_neighbours": 352
+   },
+   "acoplanarity 1 \u2212 \u0394\u03c6/\u03c0 (0 = exactly back to back)": {
+    "region": 0.006627665522916218,
+    "neighbours": 0.006893144318988735,
+    "sigma": -0.6707441031334394,
+    "n_region": 181,
+    "n_neighbours": 352
+   },
+   "pair momentum (GeV)": {
+    "region": 3.274049633214552,
+    "neighbours": 3.216040864151924,
+    "sigma": 0.549805302086526,
+    "n_region": 181,
+    "n_neighbours": 352
+   },
+   "momentum of the softer photon / mass": {
+    "region": 0.4431743597421026,
+    "neighbours": 0.43352125528035057,
+    "sigma": 2.175895801996196,
+    "n_region": 181,
+    "n_neighbours": 352
+   },
+   "track activity around the photons, summed (GeV)": {
+    "region": 0.3003602587715697,
+    "neighbours": 0.3623684234053619,
+    "sigma": -0.6235784755413971,
+    "n_region": 181,
+    "n_neighbours": 352
+   },
+   "calorimeter energy around the photons, summed (GeV)": {
+    "region": 0.40868257698783067,
+    "neighbours": 0.7362459001737516,
+    "sigma": -1.4405521643705215,
+    "n_region": 181,
+    "n_neighbours": 352
+   },
+   "number of photons in the event": {
+    "region": 2.0,
+    "neighbours": 2.0,
+    "sigma": 0.0,
+    "n_region": 181,
+    "n_neighbours": 352
+   },
+   "number of jets in the event": {
+    "region": 0.35911602209944754,
+    "neighbours": 0.3909029649595688,
+    "sigma": -0.5066235301711141,
+    "n_region": 181,
+    "n_neighbours": 352
+   },
+   "missing momentum (GeV)": {
+    "region": 12.133802174039968,
+    "neighbours": 11.74934834832893,
+    "sigma": 0.41292792763320296,
+    "n_region": 181,
+    "n_neighbours": 352
+   },
+   "number of leptons in the event": {
+    "region": 0.0,
+    "neighbours": 0.016576819407008087,
+    "sigma": -2.1747535073379947,
+    "n_region": 181,
+    "n_neighbours": 352
+   },
+   "runs": {
+    "chi2": 39.1,
+    "ndf": 29,
+    "probability": 0.0993754103818278,
+    "largest_cell_observed": 22,
+    "largest_cell_expected": 8.7
+   },
+   "position in the detector, leading photon (48 cells)": {
+    "chi2": 21.9,
+    "ndf": 28,
+    "probability": 0.7878047535496093,
+    "largest_cell_observed": 12,
+    "largest_cell_expected": 6.2
+   },
+   "position in the detector, second photon (48 cells)": {
+    "chi2": 39.1,
+    "ndf": 27,
+    "probability": 0.0619919530195436,
+    "largest_cell_observed": 24,
+    "largest_cell_expected": 8.7
+   }
+  },
+  "CMS 2016": {
+   "|cos \u03b8*| (angle to the beam; 0 = sideways, 1 = forward)": {
+    "region": 0.41463234697890894,
+    "neighbours": 0.42862865368677844,
+    "sigma": -0.5164772608163719,
+    "n_region": 109,
+    "n_neighbours": 220
+   },
+   "share with both photons in the central part (|eta| < 1.4)": {
+    "region": 0.5137614678899083,
+    "neighbours": 0.5132926932520532,
+    "sigma": 0.007993487011002224,
+    "n_region": 109,
+    "n_neighbours": 220
+   },
+   "|rapidity of the pair|": {
+    "region": 0.9966411021871304,
+    "neighbours": 0.9274653836021213,
+    "sigma": 0.9709473099513758,
+    "n_region": 109,
+    "n_neighbours": 220
+   },
+   "acoplanarity 1 \u2212 \u0394\u03c6/\u03c0 (0 = exactly back to back)": {
+    "region": 0.007709918625952188,
+    "neighbours": 0.00680175275448341,
+    "sigma": 1.6900608527621699,
+    "n_region": 109,
+    "n_neighbours": 220
+   },
+   "pair momentum (GeV)": {
+    "region": 3.350868577257209,
+    "neighbours": 3.1757830202531556,
+    "sigma": 1.256894467819117,
+    "n_region": 109,
+    "n_neighbours": 220
+   },
+   "momentum of the softer photon / mass": {
+    "region": 0.43219793283302416,
+    "neighbours": 0.4278974401443138,
+    "sigma": 0.6480203449268321,
+    "n_region": 109,
+    "n_neighbours": 220
+   },
+   "shower compactness R9, smaller of the two (1 = clean photon)": {
+    "region": 0.9197382095756881,
+    "neighbours": 0.9197363562370354,
+    "sigma": 0.00023411630224886144,
+    "n_region": 109,
+    "n_neighbours": 220
+   },
+   "shower width, larger of the two": {
+    "region": 0.01597329235951835,
+    "neighbours": 0.016215396668260783,
+    "sigma": -0.27672751160169834,
+    "n_region": 109,
+    "n_neighbours": 220
+   },
+   "hadronic / electromagnetic energy, larger of the two": {
+    "region": 0.014330102763044725,
+    "neighbours": 0.009596093988228829,
+    "sigma": 2.2367270609596708,
+    "n_region": 109,
+    "n_neighbours": 220
+   },
+   "isolation of the two photons, summed": {
+    "region": 0.029166457971527,
+    "neighbours": 0.021460490140863243,
+    "sigma": 1.7051272796112547,
+    "n_region": 109,
+    "n_neighbours": 220
+   },
+   "number of collision vertices (pile-up)": {
+    "region": 17.293577981651374,
+    "neighbours": 17.418846837693675,
+    "sigma": -0.12525906938151274,
+    "n_region": 109,
+    "n_neighbours": 220
+   },
+   "runs": {
+    "chi2": 74.5,
+    "ndf": 16,
+    "probability": 1.5849546112246197e-09,
+    "largest_cell_observed": 30,
+    "largest_cell_expected": 6.9
+   },
+   "position in the detector, leading photon (48 cells)": {
+    "chi2": 24.1,
+    "ndf": 15,
+    "probability": 0.06393188029937377,
+    "largest_cell_observed": 18,
+    "largest_cell_expected": 8.4
+   },
+   "position in the detector, second photon (48 cells)": {
+    "chi2": 40.1,
+    "ndf": 15,
+    "probability": 0.0004439311631829974,
+    "largest_cell_observed": 24,
+    "largest_cell_expected": 6.9
+   }
+  },
+  "CMS 2016 (event table)": {
+   "number of jets above 30 GeV": {
+    "region": 0.1559633027522936,
+    "neighbours": 0.12319024638049277,
+    "sigma": 0.641983406144849,
+    "n_region": 109,
+    "n_neighbours": 220
+   },
+   "missing momentum (GeV)": {
+    "region": 26.54520797948225,
+    "neighbours": 25.914777767071826,
+    "sigma": 0.33365772853469294,
+    "n_region": 109,
+    "n_neighbours": 220
+   },
+   "number of photons in the event": {
+    "region": 2.0,
+    "neighbours": 2.0,
+    "sigma": 0.0,
+    "n_region": 109,
+    "n_neighbours": 220
+   },
+   "number of electrons in the event": {
+    "region": 0.11926605504587157,
+    "neighbours": 0.10600287867242401,
+    "sigma": 0.33769201916371233,
+    "n_region": 109,
+    "n_neighbours": 220
+   },
+   "number of muons in the event": {
+    "region": 0.09174311926605505,
+    "neighbours": 0.10350520701041402,
+    "sigma": -0.30892406787776466,
+    "n_region": 109,
+    "n_neighbours": 220
+   }
+  },
+  "CMS 2016 (photon-type table)": {
+   "share of pairs where a photon has a pixel seed (electron-like)": {
+    "region": 0.699724517906336,
+    "neighbours": 0.6720896699948309,
+    "sigma": 0.9109669079262485,
+    "n_region": 363,
+    "n_neighbours": 680
+   },
+   "share of pairs where a photon fails the electron veto": {
+    "region": 0.5977961432506887,
+    "neighbours": 0.5734417933998965,
+    "sigma": 0.7553865213737083,
+    "n_region": 363,
+    "n_neighbours": 680
+   }
+  }
+ }
+}

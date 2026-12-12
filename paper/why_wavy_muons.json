@@ -1,0 +1,16 @@
+{
+ "data_level_from_neighbours": 0.184,
+ "noise_level_from_neighbours": [
+  0.052,
+  -0.0,
+  0.158
+ ],
+ "data_one_smooth_curve": -0.004,
+ "noise_one_smooth_curve": [
+  -0.035,
+  -0.067,
+  0.021
+ ],
+ "scatter_data_neighbours": 1.16,
+ "scatter_data_one_curve": 0.92
+}

@@ -1,0 +1,497 @@
+{
+ "ATLAS electron pairs, all pair momenta": {
+  "observed_190_201": 15950,
+  "level_190_201": 15659.0,
+  "sigma": 2.33,
+  "bins_above": 10,
+  "highest_anywhere": {
+   "from_GeV": 190,
+   "sigma": 2.33
+  },
+  "lowest_anywhere": {
+   "from_GeV": 218,
+   "sigma": -1.48
+  },
+  "rank_among_79_positions": 1
+ },
+ "ATLAS electron pairs, pair momentum below 5 GeV": {
+  "observed_190_201": 1169,
+  "level_190_201": 1209.0,
+  "sigma": -1.15,
+  "bins_above": 5,
+  "highest_anywhere": {
+   "from_GeV": 209,
+   "sigma": 2.77
+  },
+  "lowest_anywhere": {
+   "from_GeV": 194,
+   "sigma": -2.66
+  },
+  "rank_among_79_positions": 73
+ },
+ "ATLAS electron pairs, pair momentum below 10 GeV": {
+  "observed_190_201": 3105,
+  "level_190_201": 3064.5,
+  "sigma": 0.73,
+  "bins_above": 6,
+  "highest_anywhere": {
+   "from_GeV": 168,
+   "sigma": 2.15
+  },
+  "lowest_anywhere": {
+   "from_GeV": 160,
+   "sigma": -2.21
+  },
+  "rank_among_79_positions": 27
+ },
+ "ATLAS muon pairs, all pair momenta": {
+  "observed_190_201": 17390,
+  "level_190_201": 17331.2,
+  "sigma": 0.45,
+  "bins_above": 6,
+  "highest_anywhere": {
+   "from_GeV": 214,
+   "sigma": 1.68
+  },
+  "lowest_anywhere": {
+   "from_GeV": 164,
+   "sigma": -1.78
+  },
+  "rank_among_79_positions": 27
+ },
+ "ATLAS muon pairs, pair momentum below 5 GeV": {
+  "observed_190_201": 1309,
+  "level_190_201": 1296.6,
+  "sigma": 0.35,
+  "bins_above": 5,
+  "highest_anywhere": {
+   "from_GeV": 223,
+   "sigma": 2.75
+  },
+  "lowest_anywhere": {
+   "from_GeV": 211,
+   "sigma": -2.38
+  },
+  "rank_among_79_positions": 32
+ },
+ "ATLAS muon pairs, pair momentum below 10 GeV": {
+  "observed_190_201": 3418,
+  "level_190_201": 3326.6,
+  "sigma": 1.58,
+  "bins_above": 9,
+  "highest_anywhere": {
+   "from_GeV": 224,
+   "sigma": 2.87
+  },
+  "lowest_anywhere": {
+   "from_GeV": 210,
+   "sigma": -3.09
+  },
+  "rank_among_79_positions": 16
+ },
+ "CMS electron pairs, all pair momenta": {
+  "observed_190_201": 5980,
+  "level_190_201": 5991.9,
+  "sigma": -0.15,
+  "bins_above": 3,
+  "highest_anywhere": {
+   "from_GeV": 214,
+   "sigma": 2.38
+  },
+  "lowest_anywhere": {
+   "from_GeV": 236,
+   "sigma": -2.82
+  },
+  "rank_among_79_positions": 45
+ },
+ "CMS electron pairs, pair momentum below 5 GeV": {
+  "observed_190_201": 456,
+  "level_190_201": 466.1,
+  "sigma": -0.47,
+  "bins_above": 4,
+  "highest_anywhere": {
+   "from_GeV": 164,
+   "sigma": 1.71
+  },
+  "lowest_anywhere": {
+   "from_GeV": 239,
+   "sigma": -1.47
+  },
+  "rank_among_79_positions": 61
+ },
+ "CMS electron pairs, pair momentum below 10 GeV": {
+  "observed_190_201": 1170,
+  "level_190_201": 1201.8,
+  "sigma": -0.92,
+  "bins_above": 5,
+  "highest_anywhere": {
+   "from_GeV": 209,
+   "sigma": 2.14
+  },
+  "lowest_anywhere": {
+   "from_GeV": 239,
+   "sigma": -1.36
+  },
+  "rank_among_79_positions": 73
+ },
+ "CMS electron pairs, opposite charges only": {
+  "observed_190_201": 5501,
+  "level_190_201": 5506.2,
+  "sigma": -0.07,
+  "bins_above": 4,
+  "highest_anywhere": {
+   "from_GeV": 166,
+   "sigma": 2.16
+  },
+  "lowest_anywhere": {
+   "from_GeV": 236,
+   "sigma": -3.25
+  },
+  "rank_among_79_positions": 46
+ },
+ "CMS electron pairs, SAME charges (control)": {
+  "observed_190_201": 479,
+  "level_190_201": 487.1,
+  "sigma": -0.37,
+  "bins_above": 5,
+  "highest_anywhere": {
+   "from_GeV": 208,
+   "sigma": 2.8
+  },
+  "lowest_anywhere": {
+   "from_GeV": 225,
+   "sigma": -3.06
+  },
+  "rank_among_79_positions": 54
+ },
+ "CMS muon pairs, all pair momenta": {
+  "observed_190_201": 7768,
+  "level_190_201": 7516.9,
+  "sigma": 2.9,
+  "bins_above": 11,
+  "highest_anywhere": {
+   "from_GeV": 192,
+   "sigma": 3.25
+  },
+  "lowest_anywhere": {
+   "from_GeV": 207,
+   "sigma": -3.31
+  },
+  "rank_among_79_positions": 5
+ },
+ "CMS muon pairs, pair momentum below 5 GeV": {
+  "observed_190_201": 633,
+  "level_190_201": 626.7,
+  "sigma": 0.25,
+  "bins_above": 5,
+  "highest_anywhere": {
+   "from_GeV": 171,
+   "sigma": 2.6
+  },
+  "lowest_anywhere": {
+   "from_GeV": 184,
+   "sigma": -2.35
+  },
+  "rank_among_79_positions": 42
+ },
+ "CMS muon pairs, pair momentum below 10 GeV": {
+  "observed_190_201": 1533,
+  "level_190_201": 1524.0,
+  "sigma": 0.23,
+  "bins_above": 6,
+  "highest_anywhere": {
+   "from_GeV": 169,
+   "sigma": 3.78
+  },
+  "lowest_anywhere": {
+   "from_GeV": 209,
+   "sigma": -2.01
+  },
+  "rank_among_79_positions": 46
+ },
+ "CMS muon pairs, opposite charges only": {
+  "observed_190_201": 7662,
+  "level_190_201": 7373.1,
+  "sigma": 3.37,
+  "bins_above": 11,
+  "highest_anywhere": {
+   "from_GeV": 191,
+   "sigma": 3.55
+  },
+  "lowest_anywhere": {
+   "from_GeV": 180,
+   "sigma": -3.37
+  },
+  "rank_among_79_positions": 4
+ },
+ "CMS muon pairs, SAME charges (control)": {
+  "observed_190_201": 106,
+  "level_190_201": 144.3,
+  "sigma": -3.19,
+  "bins_above": 2,
+  "highest_anywhere": {
+   "from_GeV": 203,
+   "sigma": 2.61
+  },
+  "lowest_anywhere": {
+   "from_GeV": 190,
+   "sigma": -3.19
+  },
+  "rank_among_79_positions": 80
+ },
+ "ATLAS electrons + muons added, all pair momenta": {
+  "observed_190_201": 33340,
+  "level_190_201": 32990.2,
+  "sigma": 1.93,
+  "bins_above": 8,
+  "highest_anywhere": {
+   "from_GeV": 190,
+   "sigma": 1.93
+  },
+  "lowest_anywhere": {
+   "from_GeV": 221,
+   "sigma": -1.2
+  },
+  "rank_among_79_positions": 1
+ },
+ "ATLAS electrons + muons added, pair momentum below 5 GeV": {
+  "observed_190_201": 2478,
+  "level_190_201": 2505.7,
+  "sigma": -0.55,
+  "bins_above": 4,
+  "highest_anywhere": {
+   "from_GeV": 228,
+   "sigma": 2.67
+  },
+  "lowest_anywhere": {
+   "from_GeV": 195,
+   "sigma": -1.78
+  },
+  "rank_among_79_positions": 57
+ },
+ "ATLAS electrons + muons added, pair momentum below 10 GeV": {
+  "observed_190_201": 6523,
+  "level_190_201": 6390.6,
+  "sigma": 1.66,
+  "bins_above": 9,
+  "highest_anywhere": {
+   "from_GeV": 224,
+   "sigma": 2.74
+  },
+  "lowest_anywhere": {
+   "from_GeV": 211,
+   "sigma": -2.18
+  },
+  "rank_among_79_positions": 12
+ },
+ "CMS electrons + muons added, all pair momenta": {
+  "observed_190_201": 13748,
+  "level_190_201": 13508.3,
+  "sigma": 2.06,
+  "bins_above": 9,
+  "highest_anywhere": {
+   "from_GeV": 169,
+   "sigma": 3.48
+  },
+  "lowest_anywhere": {
+   "from_GeV": 180,
+   "sigma": -2.98
+  },
+  "rank_among_79_positions": 18
+ },
+ "CMS electrons + muons added, pair momentum below 5 GeV": {
+  "observed_190_201": 1089,
+  "level_190_201": 1092.3,
+  "sigma": -0.1,
+  "bins_above": 5,
+  "highest_anywhere": {
+   "from_GeV": 169,
+   "sigma": 2.21
+  },
+  "lowest_anywhere": {
+   "from_GeV": 183,
+   "sigma": -2.05
+  },
+  "rank_among_79_positions": 46
+ },
+ "CMS electrons + muons added, pair momentum below 10 GeV": {
+  "observed_190_201": 2703,
+  "level_190_201": 2725.3,
+  "sigma": -0.43,
+  "bins_above": 5,
+  "highest_anywhere": {
+   "from_GeV": 167,
+   "sigma": 3.59
+  },
+  "lowest_anywhere": {
+   "from_GeV": 179,
+   "sigma": -1.4
+  },
+  "rank_among_79_positions": 62
+ },
+ "ATLAS + CMS, electrons + muons, all pair momenta": {
+  "observed_190_201": 47088,
+  "level_190_201": 46497.6,
+  "sigma": 2.74,
+  "bins_above": 11,
+  "highest_anywhere": {
+   "from_GeV": 190,
+   "sigma": 2.74
+  },
+  "lowest_anywhere": {
+   "from_GeV": 202,
+   "sigma": -1.93
+  },
+  "rank_among_79_positions": 1
+ },
+ "Z + photon, m(mu mu) 80-100 GeV": {
+  "observed_190_201": 768,
+  "level_190_201": 778.8,
+  "sigma": -0.39,
+  "bins_above": 6,
+  "highest_anywhere": {
+   "from_GeV": 214,
+   "sigma": 2.42
+  },
+  "lowest_anywhere": {
+   "from_GeV": 233,
+   "sigma": -2.76
+  },
+  "rank_among_79_positions": 47
+ },
+ "Z + photon, same, photon above 40 GeV": {
+  "observed_190_201": 286,
+  "level_190_201": 303.2,
+  "sigma": -0.99,
+  "bins_above": 5,
+  "highest_anywhere": {
+   "from_GeV": 214,
+   "sigma": 1.85
+  },
+  "lowest_anywhere": {
+   "from_GeV": 233,
+   "sigma": -2.63
+  },
+  "rank_among_79_positions": 59
+ },
+ "Z + photon, same, pair momentum of the three below 10 GeV": {
+  "observed_190_201": 102,
+  "level_190_201": 127.7,
+  "sigma": -2.27,
+  "bins_above": 4,
+  "highest_anywhere": {
+   "from_GeV": 208,
+   "sigma": 3.04
+  },
+  "lowest_anywhere": {
+   "from_GeV": 226,
+   "sigma": -2.84
+  },
+  "rank_among_79_positions": 72
+ },
+ "Z + photon, m(mu mu) outside the Z boson (control)": {
+  "observed_190_201": 240,
+  "level_190_201": 216.4,
+  "sigma": 1.61,
+  "bins_above": 8,
+  "highest_anywhere": {
+   "from_GeV": 165,
+   "sigma": 2.91
+  },
+  "lowest_anywhere": {
+   "from_GeV": 175,
+   "sigma": -3.24
+  },
+  "rank_among_79_positions": 13
+ },
+ "four leptons, all": {
+  "observed_190_201": 112,
+  "level_190_201": 98.4,
+  "sigma": 1.37,
+  "bins_above": 7,
+  "highest_anywhere": {
+   "from_GeV": 231,
+   "sigma": 3.08
+  },
+  "lowest_anywhere": {
+   "from_GeV": 167,
+   "sigma": -2.22
+  },
+  "rank_among_79_positions": 16
+ },
+ "four leptons, both lepton pairs at the Z boson": {
+  "observed_190_201": 89,
+  "level_190_201": 71.8,
+  "sigma": 2.02,
+  "bins_above": 7,
+  "highest_anywhere": {
+   "from_GeV": 180,
+   "sigma": 5.63
+  },
+  "lowest_anywhere": {
+   "from_GeV": 219,
+   "sigma": -2.04
+  },
+  "rank_among_79_positions": 20
+ },
+ "two photons, ATLAS 2016, below 5 GeV": {
+  "observed_190_201": 423,
+  "level_190_201": 361.7,
+  "sigma": 3.22,
+  "bins_above": 11,
+  "highest_anywhere": {
+   "from_GeV": 192,
+   "sigma": 3.83
+  },
+  "lowest_anywhere": {
+   "from_GeV": 180,
+   "sigma": -2.51
+  },
+  "rank_among_79_positions": 4
+ },
+ "two photons, ATLAS 2016, all pair momenta": {
+  "observed_190_201": 7858,
+  "level_190_201": 7500.7,
+  "sigma": 4.13,
+  "bins_above": 11,
+  "highest_anywhere": {
+   "from_GeV": 189,
+   "sigma": 4.32
+  },
+  "lowest_anywhere": {
+   "from_GeV": 208,
+   "sigma": -3.09
+  },
+  "rank_among_79_positions": 2
+ },
+ "two photons, CMS 2016, below 5 GeV": {
+  "observed_190_201": 263,
+  "level_190_201": 217.0,
+  "sigma": 3.12,
+  "bins_above": 11,
+  "highest_anywhere": {
+   "from_GeV": 191,
+   "sigma": 3.29
+  },
+  "lowest_anywhere": {
+   "from_GeV": 207,
+   "sigma": -2.85
+  },
+  "rank_among_79_positions": 2
+ },
+ "two photons, CMS 2016, all pair momenta": {
+  "observed_190_201": 5217,
+  "level_190_201": 5159.9,
+  "sigma": 0.79,
+  "bins_above": 7,
+  "highest_anywhere": {
+   "from_GeV": 197,
+   "sigma": 1.54
+  },
+  "lowest_anywhere": {
+   "from_GeV": 217,
+   "sigma": -1.35
+  },
+  "rank_among_79_positions": 17
+ }
+}

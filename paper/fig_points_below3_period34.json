@@ -1,0 +1,36 @@
+{
+ "cut": "below 3 GeV",
+ "range_GeV": [
+  150,
+  360
+ ],
+ "ATLAS 2016": {
+  "pairs_150_360": 1754,
+  "strongest_period_GeV": 34.5,
+  "share_of_scatter": 0.103,
+  "noise_as_strong_fraction": 0.408,
+  "noise_median_period_GeV": 34.5,
+  "noise_period_16_84": [
+   29.2,
+   39.7
+  ]
+ },
+ "CMS 2016": {
+  "pairs_150_360": 1042,
+  "strongest_period_GeV": 33.8,
+  "share_of_scatter": 0.073,
+  "noise_as_strong_fraction": 0.517,
+  "noise_median_period_GeV": 33.8,
+  "noise_period_16_84": [
+   27.1,
+   40.2
+  ]
+ },
+ "period_difference_GeV": 0.8,
+ "noise_pairs_within_that_difference_fraction": 0.142,
+ "common_wave": {
+  "period_GeV": 34.2,
+  "strength": 0.073,
+  "noise_as_strong_fraction": 0.165
+ }
+}

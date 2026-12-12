@@ -1,0 +1,34 @@
+{
+ "local fit +-20 GeV": {
+  "median_period_GeV": 21.1,
+  "period_16_84": [
+   18.2,
+   24.9
+  ],
+  "median_share_of_scatter": 0.099
+ },
+ "local fit +-40 GeV": {
+  "median_period_GeV": 33.1,
+  "period_16_84": [
+   20.4,
+   43.8
+  ],
+  "median_share_of_scatter": 0.062
+ },
+ "local fit +-60 GeV": {
+  "median_period_GeV": 39.5,
+  "period_16_84": [
+   21.0,
+   58.4
+  ],
+  "median_share_of_scatter": 0.051
+ },
+ "one smooth curve over the whole range": {
+  "median_period_GeV": 26.1,
+  "period_16_84": [
+   19.0,
+   59.0
+  ],
+  "median_share_of_scatter": 0.038
+ }
+}

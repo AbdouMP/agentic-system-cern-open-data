@@ -1,0 +1,35 @@
+sample,197 GeV bin observed (events),197 GeV bin level (events),197 GeV bin significance (sigma),195-199 GeV observed (events),195-199 GeV level (events),195-199 GeV significance (sigma),bins above the level
+"two photons, ATLAS 2016 (13 TeV), below 5 GeV",33,28.4,0.87,162,141.5,1.73,5 of 5
+"two photons, ATLAS 2016 (13 TeV), 5 to 20 GeV",156,163.7,-0.6,808,823.7,-0.55,1 of 5
+"two photons, ATLAS 2016 (13 TeV), above 20 GeV",427,406.9,1.0,2106,2028.8,1.71,4 of 5
+"two photons, ATLAS 2016 (13 TeV), all pair momenta",616,599.0,0.69,3076,2994.1,1.5,4 of 5
+"two photons, CMS 2016 (13 TeV), below 5 GeV",22,16.1,1.46,102,80.4,2.41,5 of 5
+"two photons, CMS 2016 (13 TeV), 5 to 20 GeV",116,109.7,0.6,572,547.4,1.05,4 of 5
+"two photons, CMS 2016 (13 TeV), above 20 GeV",274,289.9,-0.93,1433,1445.8,-0.34,2 of 5
+"two photons, CMS 2016 (13 TeV), all pair momenta",412,415.6,-0.18,2107,2072.9,0.75,3 of 5
+"two photons, ATLAS 2015 (13 TeV), below 5 GeV",2,3.7,-0.89,16,17.6,-0.38,2 of 5
+"two photons, ATLAS 2015 (13 TeV), 5 to 20 GeV",25,19.5,1.23,101,94.7,0.64,4 of 5
+"two photons, ATLAS 2015 (13 TeV), above 20 GeV",40,47.0,-1.02,227,233.6,-0.43,2 of 5
+"two photons, ATLAS 2015 (13 TeV), all pair momenta",67,70.3,-0.39,344,345.9,-0.1,2 of 5
+"two photons, CMS 2015 (13 TeV), below 5 GeV",3,2.5,0.3,10,12.1,-0.61,2 of 5
+"two photons, CMS 2015 (13 TeV), 5 to 20 GeV",19,12.6,1.8,86,62.0,3.05,4 of 5
+"two photons, CMS 2015 (13 TeV), above 20 GeV",30,32.7,-0.48,177,167.9,0.7,3 of 5
+"two photons, CMS 2015 (13 TeV), all pair momenta",52,47.8,0.6,273,241.6,2.02,4 of 5
+"two photons, CMS 2012 B-D (8 TeV), below 5 GeV",114,132.1,-1.58,653,661.2,-0.32,4 of 5
+"two photons, CMS 2012 B-D (8 TeV), 5 to 20 GeV",1176,1165.1,0.32,5847,5815.4,0.41,4 of 5
+"two photons, CMS 2012 B-D (8 TeV), above 20 GeV",3242,3261.2,-0.34,16197,16334.2,-1.07,1 of 5
+"two photons, CMS 2012 B-D (8 TeV), all pair momenta",4532,4558.7,-0.4,22697,22810.8,-0.75,1 of 5
+"two photons, CMS 2012 A (8 TeV), below 5 GeV",23,23.4,-0.09,101,116.0,-1.39,1 of 5
+"two photons, CMS 2012 A (8 TeV), 5 to 20 GeV",206,210.3,-0.29,1043,1057.9,-0.46,2 of 5
+"two photons, CMS 2012 A (8 TeV), above 20 GeV",759,743.2,0.58,3758,3702.8,0.91,4 of 5
+"two photons, CMS 2012 A (8 TeV), all pair momenta",988,976.8,0.36,4902,4876.9,0.36,4 of 5
+"two photons, CMS 2011 (7 TeV), below 5 GeV",49,49.0,-0.0,254,245.4,0.55,3 of 5
+"two photons, CMS 2011 (7 TeV), 5 to 20 GeV",513,492.2,0.94,2437,2458.5,-0.43,1 of 5
+"two photons, CMS 2011 (7 TeV), above 20 GeV",1785,1780.8,0.1,9046,8876.9,1.79,4 of 5
+"two photons, CMS 2011 (7 TeV), all pair momenta",2347,2322.0,0.52,11737,11580.6,1.45,4 of 5
+"electron pairs, ATLAS 2015-16 (13 TeV)",1314,1259.6,1.53,6363,6316.2,0.59,4 of 5
+"muon pairs, ATLAS 2015-16 (13 TeV)",1348,1402.9,-1.47,6938,6996.8,-0.7,1 of 5
+"electron pairs, CMS 2016 (13 TeV)",448,444.2,0.18,2199,2214.4,-0.33,2 of 5
+"muon pairs, CMS 2016 (13 TeV)",588,588.8,-0.03,3066,2933.7,2.44,4 of 5
+"Z boson + photon, CMS 2016 (13 TeV)",63,62.9,0.01,327,312.8,0.8,3 of 5
+"four leptons, ATLAS 2015-16 (13 TeV)",8,8.1,-0.05,44,41.0,0.47,2 of 5

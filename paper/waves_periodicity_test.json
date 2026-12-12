@@ -1,0 +1,153 @@
+{
+ "ATLAS 2016": {
+  "mass": {
+   "period_GeV_at_200GeV": 28.5,
+   "power": 0.079,
+   "noise_fraction": 0.001
+  },
+  "mass squared": {
+   "period_GeV_at_200GeV": 15.0,
+   "power": 0.044,
+   "noise_fraction": 0.163
+  },
+  "log(mass)": {
+   "period_GeV_at_200GeV": 18.0,
+   "power": 0.073,
+   "noise_fraction": 0.003
+  }
+ },
+ "CMS 2016": {
+  "mass": {
+   "period_GeV_at_200GeV": 35.5,
+   "power": 0.083,
+   "noise_fraction": 0.0
+  },
+  "mass squared": {
+   "period_GeV_at_200GeV": 32.5,
+   "power": 0.048,
+   "noise_fraction": 0.098
+  },
+  "log(mass)": {
+   "period_GeV_at_200GeV": 32.5,
+   "power": 0.063,
+   "noise_fraction": 0.013
+  }
+ },
+ "CMS 2012 B-D": {
+  "mass": {
+   "period_GeV_at_200GeV": 9.5,
+   "power": 0.039,
+   "noise_fraction": 0.243
+  },
+  "mass squared": {
+   "period_GeV_at_200GeV": 45.0,
+   "power": 0.026,
+   "noise_fraction": 0.825
+  },
+  "log(mass)": {
+   "period_GeV_at_200GeV": 19.5,
+   "power": 0.049,
+   "noise_fraction": 0.053
+  }
+ },
+ "CMS 2011": {
+  "mass": {
+   "period_GeV_at_200GeV": 26.5,
+   "power": 0.092,
+   "noise_fraction": 0.0
+  },
+  "mass squared": {
+   "period_GeV_at_200GeV": 44.0,
+   "power": 0.092,
+   "noise_fraction": 0.0
+  },
+  "log(mass)": {
+   "period_GeV_at_200GeV": 23.0,
+   "power": 0.061,
+   "noise_fraction": 0.016
+  }
+ },
+ "13 TeV samples added": {
+  "mass": {
+   "period_GeV_at_200GeV": 34.5,
+   "power": 0.08,
+   "noise_fraction": 0.0
+  },
+  "mass squared": {
+   "period_GeV_at_200GeV": 25.0,
+   "power": 0.051,
+   "noise_fraction": 0.06
+  },
+  "log(mass)": {
+   "period_GeV_at_200GeV": 21.5,
+   "power": 0.066,
+   "noise_fraction": 0.007
+  }
+ },
+ "CMS 7+8 TeV samples added": {
+  "mass": {
+   "period_GeV_at_200GeV": 9.5,
+   "power": 0.047,
+   "noise_fraction": 0.091
+  },
+  "mass squared": {
+   "period_GeV_at_200GeV": 44.5,
+   "power": 0.05,
+   "noise_fraction": 0.074
+  },
+  "log(mass)": {
+   "period_GeV_at_200GeV": 19.0,
+   "power": 0.057,
+   "noise_fraction": 0.023
+  }
+ },
+ "all seven samples added": {
+  "mass": {
+   "period_GeV_at_200GeV": 29.0,
+   "power": 0.051,
+   "noise_fraction": 0.057
+  },
+  "mass squared": {
+   "period_GeV_at_200GeV": 47.0,
+   "power": 0.048,
+   "noise_fraction": 0.099
+  },
+  "log(mass)": {
+   "period_GeV_at_200GeV": 22.0,
+   "power": 0.084,
+   "noise_fraction": 0.0
+  }
+ },
+ "correlations": {
+  "ATLAS 2016 vs CMS 2016": {
+   "r_1GeV": 0.141,
+   "noise_fraction_1GeV": 0.009,
+   "r_5GeV": 0.191,
+   "noise_fraction_5GeV": 0.091
+  },
+  "ATLAS 2016 vs CMS 2012 B-D": {
+   "r_1GeV": -0.008,
+   "noise_fraction_1GeV": 0.565,
+   "r_5GeV": 0.207,
+   "noise_fraction_5GeV": 0.08
+  },
+  "CMS 2016 vs CMS 2012 B-D": {
+   "r_1GeV": 0.011,
+   "noise_fraction_1GeV": 0.421,
+   "r_5GeV": 0.14,
+   "noise_fraction_5GeV": 0.165
+  },
+  "13 TeV samples added vs CMS 7+8 TeV samples added": {
+   "r_1GeV": 0.007,
+   "noise_fraction_1GeV": 0.459,
+   "r_5GeV": 0.171,
+   "noise_fraction_5GeV": 0.12
+  },
+  "CMS 2012 B-D vs CMS 2011": {
+   "r_1GeV": -0.038,
+   "noise_fraction_1GeV": 0.726,
+   "r_5GeV": 0.021,
+   "noise_fraction_5GeV": 0.431
+  }
+ }
+}

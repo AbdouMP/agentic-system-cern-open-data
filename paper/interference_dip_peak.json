@@ -1,0 +1,56 @@
+{
+ "below 5 GeV": {
+  "peak": {
+   "improvement_chi2": 8.1,
+   "sigma_local": 2.85,
+   "mass_GeV": 195.0,
+   "width_GeV": 0.5,
+   "amplitude_fraction_of_background": 0.199,
+   "noise_fraction": 0.0515
+  },
+  "interference": {
+   "improvement_chi2": 13.3,
+   "sigma_local": 3.65,
+   "mass_GeV": 190.0,
+   "width_GeV": 0.5,
+   "amplitude_fraction_of_background": 0.142,
+   "noise_fraction": 0.0055
+  }
+ },
+ "5 to 20 GeV": {
+  "peak": {
+   "improvement_chi2": 6.5,
+   "sigma_local": 2.56,
+   "mass_GeV": 184.0,
+   "width_GeV": 2.0,
+   "amplitude_fraction_of_background": 0.068,
+   "noise_fraction": null
+  },
+  "interference": {
+   "improvement_chi2": 10.2,
+   "sigma_local": 3.19,
+   "mass_GeV": 177.0,
+   "width_GeV": 0.5,
+   "amplitude_fraction_of_background": 0.047,
+   "noise_fraction": null
+  }
+ },
+ "all pair momenta": {
+  "peak": {
+   "improvement_chi2": 7.8,
+   "sigma_local": 2.8,
+   "mass_GeV": 196.0,
+   "width_GeV": 9.0,
+   "amplitude_fraction_of_background": 0.041,
+   "noise_fraction": null
+  },
+  "interference": {
+   "improvement_chi2": 7.0,
+   "sigma_local": 2.65,
+   "mass_GeV": 202.0,
+   "width_GeV": 0.5,
+   "amplitude_fraction_of_background": -0.026,
+   "noise_fraction": null
+  }
+ }
+}

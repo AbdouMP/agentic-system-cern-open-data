@@ -1,0 +1,1062 @@
+{
+ "ATLAS total (2015 + 2016)": {
+  "below 3 GeV": {
+   "191 GeV": {
+    "observed_pairs": 194,
+    "expected_pairs": 209.6,
+    "sigma": -1.08
+   },
+   "193 GeV": {
+    "observed_pairs": 208,
+    "expected_pairs": 183.2,
+    "sigma": 1.83
+   },
+   "194 GeV": {
+    "observed_pairs": 207,
+    "expected_pairs": 178.1,
+    "sigma": 2.17
+   },
+   "195 GeV": {
+    "observed_pairs": 206,
+    "expected_pairs": 171.6,
+    "sigma": 2.63
+   },
+   "196 GeV": {
+    "observed_pairs": 212,
+    "expected_pairs": 162.8,
+    "sigma": 3.86
+   },
+   "197 GeV": {
+    "observed_pairs": 212,
+    "expected_pairs": 157.0,
+    "sigma": 4.39
+   },
+   "199 GeV": {
+    "observed_pairs": 202,
+    "expected_pairs": 150.5,
+    "sigma": 4.2
+   },
+   "278 GeV": {
+    "observed_pairs": 54,
+    "expected_pairs": 49.6,
+    "sigma": 0.62
+   }
+  },
+  "3-5 GeV": {
+   "191 GeV": {
+    "observed_pairs": 283,
+    "expected_pairs": 275.0,
+    "sigma": 0.48
+   },
+   "193 GeV": {
+    "observed_pairs": 269,
+    "expected_pairs": 269.7,
+    "sigma": -0.04
+   },
+   "194 GeV": {
+    "observed_pairs": 272,
+    "expected_pairs": 262.2,
+    "sigma": 0.61
+   },
+   "195 GeV": {
+    "observed_pairs": 268,
+    "expected_pairs": 255.4,
+    "sigma": 0.79
+   },
+   "196 GeV": {
+    "observed_pairs": 267,
+    "expected_pairs": 245.5,
+    "sigma": 1.37
+   },
+   "197 GeV": {
+    "observed_pairs": 267,
+    "expected_pairs": 238.8,
+    "sigma": 1.83
+   },
+   "199 GeV": {
+    "observed_pairs": 251,
+    "expected_pairs": 239.5,
+    "sigma": 0.75
+   },
+   "278 GeV": {
+    "observed_pairs": 95,
+    "expected_pairs": 67.4,
+    "sigma": 3.36
+   }
+  },
+  "below 5 GeV": {
+   "191 GeV": {
+    "observed_pairs": 477,
+    "expected_pairs": 480.7,
+    "sigma": -0.17
+   },
+   "193 GeV": {
+    "observed_pairs": 477,
+    "expected_pairs": 452.5,
+    "sigma": 1.15
+   },
+   "194 GeV": {
+    "observed_pairs": 479,
+    "expected_pairs": 439.7,
+    "sigma": 1.87
+   },
+   "195 GeV": {
+    "observed_pairs": 474,
+    "expected_pairs": 425.7,
+    "sigma": 2.34
+   },
+   "196 GeV": {
+    "observed_pairs": 479,
+    "expected_pairs": 408.7,
+    "sigma": 3.48
+   },
+   "197 GeV": {
+    "observed_pairs": 479,
+    "expected_pairs": 394.3,
+    "sigma": 4.26
+   },
+   "199 GeV": {
+    "observed_pairs": 453,
+    "expected_pairs": 393.7,
+    "sigma": 2.99
+   },
+   "278 GeV": {
+    "observed_pairs": 149,
+    "expected_pairs": 116.2,
+    "sigma": 3.05
+   }
+  },
+  "5-10 GeV": {
+   "191 GeV": {
+    "observed_pairs": 886,
+    "expected_pairs": 869.0,
+    "sigma": 0.58
+   },
+   "193 GeV": {
+    "observed_pairs": 839,
+    "expected_pairs": 844.2,
+    "sigma": -0.18
+   },
+   "194 GeV": {
+    "observed_pairs": 812,
+    "expected_pairs": 844.3,
+    "sigma": -1.11
+   },
+   "195 GeV": {
+    "observed_pairs": 805,
+    "expected_pairs": 827.1,
+    "sigma": -0.77
+   },
+   "196 GeV": {
+    "observed_pairs": 786,
+    "expected_pairs": 809.5,
+    "sigma": -0.82
+   },
+   "197 GeV": {
+    "observed_pairs": 763,
+    "expected_pairs": 792.7,
+    "sigma": -1.06
+   },
+   "199 GeV": {
+    "observed_pairs": 751,
+    "expected_pairs": 756.3,
+    "sigma": -0.19
+   },
+   "278 GeV": {
+    "observed_pairs": 215,
+    "expected_pairs": 216.3,
+    "sigma": -0.09
+   }
+  },
+  "all momenta": {
+   "191 GeV": {
+    "observed_pairs": 9631,
+    "expected_pairs": 9449.6,
+    "sigma": 1.87
+   },
+   "193 GeV": {
+    "observed_pairs": 9398,
+    "expected_pairs": 9081.3,
+    "sigma": 3.32
+   },
+   "194 GeV": {
+    "observed_pairs": 9237,
+    "expected_pairs": 8936.4,
+    "sigma": 3.18
+   },
+   "195 GeV": {
+    "observed_pairs": 9118,
+    "expected_pairs": 8771.7,
+    "sigma": 3.7
+   },
+   "196 GeV": {
+    "observed_pairs": 8987,
+    "expected_pairs": 8620.8,
+    "sigma": 3.94
+   },
+   "197 GeV": {
+    "observed_pairs": 8780,
+    "expected_pairs": 8512.8,
+    "sigma": 2.9
+   },
+   "199 GeV": {
+    "observed_pairs": 8439,
+    "expected_pairs": 8270.6,
+    "sigma": 1.85
+   },
+   "278 GeV": {
+    "observed_pairs": 2757,
+    "expected_pairs": 2771.4,
+    "sigma": -0.27
+   }
+  }
+ },
+ "CMS 13 TeV total (2015 + 2016)": {
+  "below 3 GeV": {
+   "191 GeV": {
+    "observed_pairs": 79,
+    "expected_pairs": 86.4,
+    "sigma": -0.79
+   },
+   "193 GeV": {
+    "observed_pairs": 84,
+    "expected_pairs": 75.9,
+    "sigma": 0.93
+   },
+   "194 GeV": {
+    "observed_pairs": 78,
+    "expected_pairs": 77.1,
+    "sigma": 0.1
+   },
+   "195 GeV": {
+    "observed_pairs": 77,
+    "expected_pairs": 75.9,
+    "sigma": 0.13
+   },
+   "196 GeV": {
+    "observed_pairs": 70,
+    "expected_pairs": 76.8,
+    "sigma": -0.78
+   },
+   "197 GeV": {
+    "observed_pairs": 73,
+    "expected_pairs": 72.1,
+    "sigma": 0.11
+   },
+   "199 GeV": {
+    "observed_pairs": 70,
+    "expected_pairs": 70.7,
+    "sigma": -0.08
+   },
+   "278 GeV": {
+    "observed_pairs": 33,
+    "expected_pairs": 21.9,
+    "sigma": 2.38
+   }
+  },
+  "3-5 GeV": {
+   "191 GeV": {
+    "observed_pairs": 134,
+    "expected_pairs": 115.7,
+    "sigma": 1.71
+   },
+   "193 GeV": {
+    "observed_pairs": 129,
+    "expected_pairs": 105.3,
+    "sigma": 2.31
+   },
+   "194 GeV": {
+    "observed_pairs": 126,
+    "expected_pairs": 104.2,
+    "sigma": 2.14
+   },
+   "195 GeV": {
+    "observed_pairs": 124,
+    "expected_pairs": 99.7,
+    "sigma": 2.44
+   },
+   "196 GeV": {
+    "observed_pairs": 132,
+    "expected_pairs": 88.8,
+    "sigma": 4.58
+   },
+   "197 GeV": {
+    "observed_pairs": 133,
+    "expected_pairs": 87.0,
+    "sigma": 4.93
+   },
+   "199 GeV": {
+    "observed_pairs": 119,
+    "expected_pairs": 92.1,
+    "sigma": 2.8
+   },
+   "278 GeV": {
+    "observed_pairs": 36,
+    "expected_pairs": 28.0,
+    "sigma": 1.5
+   }
+  },
+  "below 5 GeV": {
+   "191 GeV": {
+    "observed_pairs": 213,
+    "expected_pairs": 201.9,
+    "sigma": 0.78
+   },
+   "193 GeV": {
+    "observed_pairs": 213,
+    "expected_pairs": 182.0,
+    "sigma": 2.3
+   },
+   "194 GeV": {
+    "observed_pairs": 204,
+    "expected_pairs": 180.0,
+    "sigma": 1.79
+   },
+   "195 GeV": {
+    "observed_pairs": 201,
+    "expected_pairs": 174.4,
+    "sigma": 2.01
+   },
+   "196 GeV": {
+    "observed_pairs": 202,
+    "expected_pairs": 163.8,
+    "sigma": 2.98
+   },
+   "197 GeV": {
+    "observed_pairs": 206,
+    "expected_pairs": 156.6,
+    "sigma": 3.95
+   },
+   "199 GeV": {
+    "observed_pairs": 189,
+    "expected_pairs": 160.6,
+    "sigma": 2.24
+   },
+   "278 GeV": {
+    "observed_pairs": 69,
+    "expected_pairs": 50.3,
+    "sigma": 2.63
+   }
+  },
+  "5-10 GeV": {
+   "191 GeV": {
+    "observed_pairs": 371,
+    "expected_pairs": 380.6,
+    "sigma": -0.49
+   },
+   "193 GeV": {
+    "observed_pairs": 379,
+    "expected_pairs": 352.8,
+    "sigma": 1.4
+   },
+   "194 GeV": {
+    "observed_pairs": 369,
+    "expected_pairs": 344.0,
+    "sigma": 1.35
+   },
+   "195 GeV": {
+    "observed_pairs": 361,
+    "expected_pairs": 340.3,
+    "sigma": 1.12
+   },
+   "196 GeV": {
+    "observed_pairs": 345,
+    "expected_pairs": 337.3,
+    "sigma": 0.42
+   },
+   "197 GeV": {
+    "observed_pairs": 345,
+    "expected_pairs": 326.2,
+    "sigma": 1.04
+   },
+   "199 GeV": {
+    "observed_pairs": 328,
+    "expected_pairs": 315.4,
+    "sigma": 0.71
+   },
+   "278 GeV": {
+    "observed_pairs": 108,
+    "expected_pairs": 92.9,
+    "sigma": 1.56
+   }
+  },
+  "all momenta": {
+   "191 GeV": {
+    "observed_pairs": 4865,
+    "expected_pairs": 4960.5,
+    "sigma": -1.36
+   },
+   "193 GeV": {
+    "observed_pairs": 4710,
+    "expected_pairs": 4757.2,
+    "sigma": -0.68
+   },
+   "194 GeV": {
+    "observed_pairs": 4672,
+    "expected_pairs": 4639.9,
+    "sigma": 0.47
+   },
+   "195 GeV": {
+    "observed_pairs": 4612,
+    "expected_pairs": 4546.1,
+    "sigma": 0.98
+   },
+   "196 GeV": {
+    "observed_pairs": 4560,
+    "expected_pairs": 4440.6,
+    "sigma": 1.79
+   },
+   "197 GeV": {
+    "observed_pairs": 4480,
+    "expected_pairs": 4360.4,
+    "sigma": 1.81
+   },
+   "199 GeV": {
+    "observed_pairs": 4306,
+    "expected_pairs": 4218.1,
+    "sigma": 1.35
+   },
+   "278 GeV": {
+    "observed_pairs": 1234,
+    "expected_pairs": 1272.0,
+    "sigma": -1.07
+   }
+  }
+ },
+ "CMS total, all years (2012 + 2015 + 2016)": {
+  "below 3 GeV": {
+   "191 GeV": {
+    "observed_pairs": 526,
+    "expected_pairs": 492.9,
+    "sigma": 1.49
+   },
+   "193 GeV": {
+    "observed_pairs": 511,
+    "expected_pairs": 462.8,
+    "sigma": 2.24
+   },
+   "194 GeV": {
+    "observed_pairs": 504,
+    "expected_pairs": 445.0,
+    "sigma": 2.79
+   },
+   "195 GeV": {
+    "observed_pairs": 482,
+    "expected_pairs": 439.7,
+    "sigma": 2.02
+   },
+   "196 GeV": {
+    "observed_pairs": 454,
+    "expected_pairs": 437.6,
+    "sigma": 0.78
+   },
+   "197 GeV": {
+    "observed_pairs": 441,
+    "expected_pairs": 428.5,
+    "sigma": 0.6
+   },
+   "199 GeV": {
+    "observed_pairs": 403,
+    "expected_pairs": 426.6,
+    "sigma": -1.14
+   },
+   "278 GeV": {
+    "observed_pairs": 107,
+    "expected_pairs": 90.1,
+    "sigma": 1.78
+   }
+  },
+  "3-5 GeV": {
+   "191 GeV": {
+    "observed_pairs": 839,
+    "expected_pairs": 798.8,
+    "sigma": 1.42
+   },
+   "193 GeV": {
+    "observed_pairs": 801,
+    "expected_pairs": 761.8,
+    "sigma": 1.42
+   },
+   "194 GeV": {
+    "observed_pairs": 766,
+    "expected_pairs": 751.5,
+    "sigma": 0.53
+   },
+   "195 GeV": {
+    "observed_pairs": 743,
+    "expected_pairs": 737.4,
+    "sigma": 0.21
+   },
+   "196 GeV": {
+    "observed_pairs": 748,
+    "expected_pairs": 706.9,
+    "sigma": 1.55
+   },
+   "197 GeV": {
+    "observed_pairs": 738,
+    "expected_pairs": 686.7,
+    "sigma": 1.96
+   },
+   "199 GeV": {
+    "observed_pairs": 684,
+    "expected_pairs": 670.7,
+    "sigma": 0.52
+   },
+   "278 GeV": {
+    "observed_pairs": 160,
+    "expected_pairs": 131.1,
+    "sigma": 2.53
+   }
+  },
+  "below 5 GeV": {
+   "191 GeV": {
+    "observed_pairs": 1365,
+    "expected_pairs": 1291.9,
+    "sigma": 2.03
+   },
+   "193 GeV": {
+    "observed_pairs": 1312,
+    "expected_pairs": 1226.0,
+    "sigma": 2.46
+   },
+   "194 GeV": {
+    "observed_pairs": 1270,
+    "expected_pairs": 1199.7,
+    "sigma": 2.03
+   },
+   "195 GeV": {
+    "observed_pairs": 1225,
+    "expected_pairs": 1170.2,
+    "sigma": 1.6
+   },
+   "196 GeV": {
+    "observed_pairs": 1202,
+    "expected_pairs": 1141.2,
+    "sigma": 1.8
+   },
+   "197 GeV": {
+    "observed_pairs": 1179,
+    "expected_pairs": 1112.1,
+    "sigma": 2.01
+   },
+   "199 GeV": {
+    "observed_pairs": 1087,
+    "expected_pairs": 1096.3,
+    "sigma": -0.28
+   },
+   "278 GeV": {
+    "observed_pairs": 267,
+    "expected_pairs": 218.3,
+    "sigma": 3.3
+   }
+  },
+  "5-10 GeV": {
+   "191 GeV": {
+    "observed_pairs": 2939,
+    "expected_pairs": 3058.0,
+    "sigma": -2.15
+   },
+   "193 GeV": {
+    "observed_pairs": 2797,
+    "expected_pairs": 2889.7,
+    "sigma": -1.72
+   },
+   "194 GeV": {
+    "observed_pairs": 2722,
+    "expected_pairs": 2812.1,
+    "sigma": -1.7
+   },
+   "195 GeV": {
+    "observed_pairs": 2667,
+    "expected_pairs": 2733.8,
+    "sigma": -1.28
+   },
+   "196 GeV": {
+    "observed_pairs": 2619,
+    "expected_pairs": 2665.1,
+    "sigma": -0.89
+   },
+   "197 GeV": {
+    "observed_pairs": 2576,
+    "expected_pairs": 2591.2,
+    "sigma": -0.3
+   },
+   "199 GeV": {
+    "observed_pairs": 2474,
+    "expected_pairs": 2445.2,
+    "sigma": 0.58
+   },
+   "278 GeV": {
+    "observed_pairs": 551,
+    "expected_pairs": 501.0,
+    "sigma": 2.23
+   }
+  },
+  "all momenta": {
+   "191 GeV": {
+    "observed_pairs": 43014,
+    "expected_pairs": 43127.2,
+    "sigma": -0.55
+   },
+   "193 GeV": {
+    "observed_pairs": 41271,
+    "expected_pairs": 41430.7,
+    "sigma": -0.78
+   },
+   "194 GeV": {
+    "observed_pairs": 40446,
+    "expected_pairs": 40629.1,
+    "sigma": -0.91
+   },
+   "195 GeV": {
+    "observed_pairs": 39769,
+    "expected_pairs": 39719.7,
+    "sigma": 0.25
+   },
+   "196 GeV": {
+    "observed_pairs": 38990,
+    "expected_pairs": 38918.9,
+    "sigma": 0.36
+   },
+   "197 GeV": {
+    "observed_pairs": 38327,
+    "expected_pairs": 38110.6,
+    "sigma": 1.11
+   },
+   "199 GeV": {
+    "observed_pairs": 36702,
+    "expected_pairs": 36806.6,
+    "sigma": -0.55
+   },
+   "278 GeV": {
+    "observed_pairs": 9998,
+    "expected_pairs": 9991.6,
+    "sigma": 0.06
+   }
+  }
+ },
+ "ATLAS + CMS at 13 TeV": {
+  "below 3 GeV": {
+   "191 GeV": {
+    "observed_pairs": 273,
+    "expected_pairs": 296.0,
+    "sigma": -1.34
+   },
+   "193 GeV": {
+    "observed_pairs": 292,
+    "expected_pairs": 259.1,
+    "sigma": 2.04
+   },
+   "194 GeV": {
+    "observed_pairs": 285,
+    "expected_pairs": 255.2,
+    "sigma": 1.87
+   },
+   "195 GeV": {
+    "observed_pairs": 283,
+    "expected_pairs": 247.5,
+    "sigma": 2.26
+   },
+   "196 GeV": {
+    "observed_pairs": 282,
+    "expected_pairs": 239.6,
+    "sigma": 2.74
+   },
+   "197 GeV": {
+    "observed_pairs": 285,
+    "expected_pairs": 229.1,
+    "sigma": 3.69
+   },
+   "199 GeV": {
+    "observed_pairs": 272,
+    "expected_pairs": 221.1,
+    "sigma": 3.42
+   },
+   "278 GeV": {
+    "observed_pairs": 87,
+    "expected_pairs": 71.5,
+    "sigma": 1.84
+   }
+  },
+  "3-5 GeV": {
+   "191 GeV": {
+    "observed_pairs": 417,
+    "expected_pairs": 390.7,
+    "sigma": 1.33
+   },
+   "193 GeV": {
+    "observed_pairs": 398,
+    "expected_pairs": 374.9,
+    "sigma": 1.19
+   },
+   "194 GeV": {
+    "observed_pairs": 398,
+    "expected_pairs": 366.4,
+    "sigma": 1.65
+   },
+   "195 GeV": {
+    "observed_pairs": 392,
+    "expected_pairs": 355.1,
+    "sigma": 1.96
+   },
+   "196 GeV": {
+    "observed_pairs": 399,
+    "expected_pairs": 334.3,
+    "sigma": 3.54
+   },
+   "197 GeV": {
+    "observed_pairs": 400,
+    "expected_pairs": 325.7,
+    "sigma": 4.11
+   },
+   "199 GeV": {
+    "observed_pairs": 370,
+    "expected_pairs": 331.6,
+    "sigma": 2.11
+   },
+   "278 GeV": {
+    "observed_pairs": 131,
+    "expected_pairs": 95.5,
+    "sigma": 3.64
+   }
+  },
+  "below 5 GeV": {
+   "191 GeV": {
+    "observed_pairs": 690,
+    "expected_pairs": 682.6,
+    "sigma": 0.28
+   },
+   "193 GeV": {
+    "observed_pairs": 690,
+    "expected_pairs": 634.5,
+    "sigma": 2.2
+   },
+   "194 GeV": {
+    "observed_pairs": 683,
+    "expected_pairs": 619.8,
+    "sigma": 2.54
+   },
+   "195 GeV": {
+    "observed_pairs": 675,
+    "expected_pairs": 600.1,
+    "sigma": 3.06
+   },
+   "196 GeV": {
+    "observed_pairs": 681,
+    "expected_pairs": 572.6,
+    "sigma": 4.53
+   },
+   "197 GeV": {
+    "observed_pairs": 685,
+    "expected_pairs": 550.9,
+    "sigma": 5.71
+   },
+   "199 GeV": {
+    "observed_pairs": 642,
+    "expected_pairs": 554.2,
+    "sigma": 3.73
+   },
+   "278 GeV": {
+    "observed_pairs": 218,
+    "expected_pairs": 166.5,
+    "sigma": 3.99
+   }
+  },
+  "5-10 GeV": {
+   "191 GeV": {
+    "observed_pairs": 1257,
+    "expected_pairs": 1249.6,
+    "sigma": 0.21
+   },
+   "193 GeV": {
+    "observed_pairs": 1218,
+    "expected_pairs": 1197.0,
+    "sigma": 0.61
+   },
+   "194 GeV": {
+    "observed_pairs": 1181,
+    "expected_pairs": 1188.4,
+    "sigma": -0.21
+   },
+   "195 GeV": {
+    "observed_pairs": 1166,
+    "expected_pairs": 1167.3,
+    "sigma": -0.04
+   },
+   "196 GeV": {
+    "observed_pairs": 1131,
+    "expected_pairs": 1146.7,
+    "sigma": -0.46
+   },
+   "197 GeV": {
+    "observed_pairs": 1108,
+    "expected_pairs": 1118.9,
+    "sigma": -0.33
+   },
+   "199 GeV": {
+    "observed_pairs": 1079,
+    "expected_pairs": 1071.8,
+    "sigma": 0.22
+   },
+   "278 GeV": {
+    "observed_pairs": 323,
+    "expected_pairs": 309.2,
+    "sigma": 0.78
+   }
+  },
+  "all momenta": {
+   "191 GeV": {
+    "observed_pairs": 14496,
+    "expected_pairs": 14410.1,
+    "sigma": 0.72
+   },
+   "193 GeV": {
+    "observed_pairs": 14108,
+    "expected_pairs": 13838.5,
+    "sigma": 2.29
+   },
+   "194 GeV": {
+    "observed_pairs": 13909,
+    "expected_pairs": 13576.3,
+    "sigma": 2.86
+   },
+   "195 GeV": {
+    "observed_pairs": 13730,
+    "expected_pairs": 13317.8,
+    "sigma": 3.57
+   },
+   "196 GeV": {
+    "observed_pairs": 13547,
+    "expected_pairs": 13061.4,
+    "sigma": 4.25
+   },
+   "197 GeV": {
+    "observed_pairs": 13260,
+    "expected_pairs": 12873.2,
+    "sigma": 3.41
+   },
+   "199 GeV": {
+    "observed_pairs": 12745,
+    "expected_pairs": 12488.7,
+    "sigma": 2.29
+   },
+   "278 GeV": {
+    "observed_pairs": 3991,
+    "expected_pairs": 4043.4,
+    "sigma": -0.82
+   }
+  }
+ },
+ "Everything (ATLAS + CMS, all years)": {
+  "below 3 GeV": {
+   "191 GeV": {
+    "observed_pairs": 720,
+    "expected_pairs": 702.5,
+    "sigma": 0.66
+   },
+   "193 GeV": {
+    "observed_pairs": 719,
+    "expected_pairs": 646.0,
+    "sigma": 2.87
+   },
+   "194 GeV": {
+    "observed_pairs": 711,
+    "expected_pairs": 623.1,
+    "sigma": 3.52
+   },
+   "195 GeV": {
+    "observed_pairs": 688,
+    "expected_pairs": 611.3,
+    "sigma": 3.1
+   },
+   "196 GeV": {
+    "observed_pairs": 666,
+    "expected_pairs": 600.4,
+    "sigma": 2.68
+   },
+   "197 GeV": {
+    "observed_pairs": 653,
+    "expected_pairs": 585.6,
+    "sigma": 2.79
+   },
+   "199 GeV": {
+    "observed_pairs": 605,
+    "expected_pairs": 577.1,
+    "sigma": 1.16
+   },
+   "278 GeV": {
+    "observed_pairs": 161,
+    "expected_pairs": 139.7,
+    "sigma": 1.8
+   }
+  },
+  "3-5 GeV": {
+   "191 GeV": {
+    "observed_pairs": 1122,
+    "expected_pairs": 1073.9,
+    "sigma": 1.47
+   },
+   "193 GeV": {
+    "observed_pairs": 1070,
+    "expected_pairs": 1031.5,
+    "sigma": 1.2
+   },
+   "194 GeV": {
+    "observed_pairs": 1038,
+    "expected_pairs": 1013.7,
+    "sigma": 0.76
+   },
+   "195 GeV": {
+    "observed_pairs": 1011,
+    "expected_pairs": 992.8,
+    "sigma": 0.58
+   },
+   "196 GeV": {
+    "observed_pairs": 1015,
+    "expected_pairs": 952.4,
+    "sigma": 2.03
+   },
+   "197 GeV": {
+    "observed_pairs": 1005,
+    "expected_pairs": 925.5,
+    "sigma": 2.61
+   },
+   "199 GeV": {
+    "observed_pairs": 935,
+    "expected_pairs": 910.1,
+    "sigma": 0.82
+   },
+   "278 GeV": {
+    "observed_pairs": 255,
+    "expected_pairs": 198.5,
+    "sigma": 4.01
+   }
+  },
+  "below 5 GeV": {
+   "191 GeV": {
+    "observed_pairs": 1842,
+    "expected_pairs": 1772.6,
+    "sigma": 1.65
+   },
+   "193 GeV": {
+    "observed_pairs": 1789,
+    "expected_pairs": 1678.5,
+    "sigma": 2.7
+   },
+   "194 GeV": {
+    "observed_pairs": 1749,
+    "expected_pairs": 1639.5,
+    "sigma": 2.71
+   },
+   "195 GeV": {
+    "observed_pairs": 1699,
+    "expected_pairs": 1595.8,
+    "sigma": 2.58
+   },
+   "196 GeV": {
+    "observed_pairs": 1681,
+    "expected_pairs": 1549.9,
+    "sigma": 3.33
+   },
+   "197 GeV": {
+    "observed_pairs": 1658,
+    "expected_pairs": 1506.4,
+    "sigma": 3.91
+   },
+   "199 GeV": {
+    "observed_pairs": 1540,
+    "expected_pairs": 1490.0,
+    "sigma": 1.29
+   },
+   "278 GeV": {
+    "observed_pairs": 416,
+    "expected_pairs": 334.4,
+    "sigma": 4.46
+   }
+  },
+  "5-10 GeV": {
+   "191 GeV": {
+    "observed_pairs": 3825,
+    "expected_pairs": 3927.0,
+    "sigma": -1.63
+   },
+   "193 GeV": {
+    "observed_pairs": 3636,
+    "expected_pairs": 3733.9,
+    "sigma": -1.6
+   },
+   "194 GeV": {
+    "observed_pairs": 3534,
+    "expected_pairs": 3656.4,
+    "sigma": -2.02
+   },
+   "195 GeV": {
+    "observed_pairs": 3472,
+    "expected_pairs": 3560.8,
+    "sigma": -1.49
+   },
+   "196 GeV": {
+    "observed_pairs": 3405,
+    "expected_pairs": 3474.6,
+    "sigma": -1.18
+   },
+   "197 GeV": {
+    "observed_pairs": 3339,
+    "expected_pairs": 3383.9,
+    "sigma": -0.77
+   },
+   "199 GeV": {
+    "observed_pairs": 3225,
+    "expected_pairs": 3201.5,
+    "sigma": 0.41
+   },
+   "278 GeV": {
+    "observed_pairs": 766,
+    "expected_pairs": 717.3,
+    "sigma": 1.82
+   }
+  },
+  "all momenta": {
+   "191 GeV": {
+    "observed_pairs": 52645,
+    "expected_pairs": 52576.9,
+    "sigma": 0.3
+   },
+   "193 GeV": {
+    "observed_pairs": 50669,
+    "expected_pairs": 50512.0,
+    "sigma": 0.7
+   },
+   "194 GeV": {
+    "observed_pairs": 49683,
+    "expected_pairs": 49565.5,
+    "sigma": 0.53
+   },
+   "195 GeV": {
+    "observed_pairs": 48887,
+    "expected_pairs": 48491.4,
+    "sigma": 1.8
+   },
+   "196 GeV": {
+    "observed_pairs": 47977,
+    "expected_pairs": 47539.8,
+    "sigma": 2.01
+   },
+   "197 GeV": {
+    "observed_pairs": 47107,
+    "expected_pairs": 46623.4,
+    "sigma": 2.24
+   },
+   "199 GeV": {
+    "observed_pairs": 45141,
+    "expected_pairs": 45077.2,
+    "sigma": 0.3
+   },
+   "278 GeV": {
+    "observed_pairs": 12755,
+    "expected_pairs": 12763.0,
+    "sigma": -0.07
+   }
+  }
+ }
+}

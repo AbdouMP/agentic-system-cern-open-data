@@ -1,0 +1,347 @@
+{
+ "ATLAS 2016": {
+  "highest": [
+   {
+    "from_GeV": 120,
+    "to_GeV": 129,
+    "observed_pairs": 2705,
+    "expected_pairs": 2518.9,
+    "local_sigma": 3.66,
+    "noise_gives_this_or_more_somewhere": 0.017
+   },
+   {
+    "from_GeV": 194,
+    "to_GeV": 203,
+    "observed_pairs": 337,
+    "expected_pairs": 279.8,
+    "local_sigma": 3.29,
+    "noise_gives_this_or_more_somewhere": 0.061
+   },
+   {
+    "from_GeV": 159,
+    "to_GeV": 168,
+    "observed_pairs": 769,
+    "expected_pairs": 692.0,
+    "local_sigma": 2.86,
+    "noise_gives_this_or_more_somewhere": 0.2
+   },
+   {
+    "from_GeV": 276,
+    "to_GeV": 285,
+    "observed_pairs": 82,
+    "expected_pairs": 60.3,
+    "local_sigma": 2.61,
+    "noise_gives_this_or_more_somewhere": 0.374
+   },
+   {
+    "from_GeV": 389,
+    "to_GeV": 398,
+    "observed_pairs": 14,
+    "expected_pairs": 7.9,
+    "local_sigma": 1.87,
+    "noise_gives_this_or_more_somewhere": 0.919
+   },
+   {
+    "from_GeV": 232,
+    "to_GeV": 241,
+    "observed_pairs": 129,
+    "expected_pairs": 112.5,
+    "local_sigma": 1.49,
+    "noise_gives_this_or_more_somewhere": 0.993
+   },
+   {
+    "from_GeV": 140,
+    "to_GeV": 149,
+    "observed_pairs": 1334,
+    "expected_pairs": 1288.7,
+    "local_sigma": 1.25,
+    "noise_gives_this_or_more_somewhere": 0.999
+   },
+   {
+    "from_GeV": 305,
+    "to_GeV": 314,
+    "observed_pairs": 44,
+    "expected_pairs": 36.2,
+    "local_sigma": 1.2,
+    "noise_gives_this_or_more_somewhere": 1.0
+   }
+  ],
+  "noise_median_highest_sigma": 2.45
+ },
+ "CMS 2016": {
+  "highest": [
+   {
+    "from_GeV": 118,
+    "to_GeV": 127,
+    "observed_pairs": 2198,
+    "expected_pairs": 1998.0,
+    "local_sigma": 4.39,
+    "noise_gives_this_or_more_somewhere": 0.001
+   },
+   {
+    "from_GeV": 374,
+    "to_GeV": 383,
+    "observed_pairs": 14,
+    "expected_pairs": 6.1,
+    "local_sigma": 2.62,
+    "noise_gives_this_or_more_somewhere": 0.354
+   },
+   {
+    "from_GeV": 192,
+    "to_GeV": 201,
+    "observed_pairs": 216,
+    "expected_pairs": 180.4,
+    "local_sigma": 2.54,
+    "noise_gives_this_or_more_somewhere": 0.417
+   },
+   {
+    "from_GeV": 227,
+    "to_GeV": 236,
+    "observed_pairs": 102,
+    "expected_pairs": 78.7,
+    "local_sigma": 2.47,
+    "noise_gives_this_or_more_somewhere": 0.477
+   },
+   {
+    "from_GeV": 168,
+    "to_GeV": 177,
+    "observed_pairs": 385,
+    "expected_pairs": 348.6,
+    "local_sigma": 1.9,
+    "noise_gives_this_or_more_somewhere": 0.899
+   },
+   {
+    "from_GeV": 277,
+    "to_GeV": 286,
+    "observed_pairs": 45,
+    "expected_pairs": 34.2,
+    "local_sigma": 1.7,
+    "noise_gives_this_or_more_somewhere": 0.966
+   },
+   {
+    "from_GeV": 326,
+    "to_GeV": 335,
+    "observed_pairs": 24,
+    "expected_pairs": 18.2,
+    "local_sigma": 1.23,
+    "noise_gives_this_or_more_somewhere": 0.999
+   },
+   {
+    "from_GeV": 302,
+    "to_GeV": 311,
+    "observed_pairs": 28,
+    "expected_pairs": 22.3,
+    "local_sigma": 1.09,
+    "noise_gives_this_or_more_somewhere": 1.0
+   }
+  ],
+  "noise_median_highest_sigma": 2.45
+ },
+ "CMS 2012": {
+  "highest": [
+   {
+    "from_GeV": 272,
+    "to_GeV": 281,
+    "observed_pairs": 186,
+    "expected_pairs": 155.7,
+    "local_sigma": 2.33,
+    "noise_gives_this_or_more_somewhere": 0.578
+   },
+   {
+    "from_GeV": 337,
+    "to_GeV": 346,
+    "observed_pairs": 66,
+    "expected_pairs": 50.8,
+    "local_sigma": 2.0,
+    "noise_gives_this_or_more_somewhere": 0.827
+   },
+   {
+    "from_GeV": 156,
+    "to_GeV": 165,
+    "observed_pairs": 4153,
+    "expected_pairs": 4033.7,
+    "local_sigma": 1.86,
+    "noise_gives_this_or_more_somewhere": 0.901
+   },
+   {
+    "from_GeV": 380,
+    "to_GeV": 389,
+    "observed_pairs": 35,
+    "expected_pairs": 25.7,
+    "local_sigma": 1.67,
+    "noise_gives_this_or_more_somewhere": 0.963
+   },
+   {
+    "from_GeV": 186,
+    "to_GeV": 195,
+    "observed_pairs": 1503,
+    "expected_pairs": 1440.7,
+    "local_sigma": 1.62,
+    "noise_gives_this_or_more_somewhere": 0.975
+   },
+   {
+    "from_GeV": 310,
+    "to_GeV": 319,
+    "observed_pairs": 88,
+    "expected_pairs": 76.7,
+    "local_sigma": 1.22,
+    "noise_gives_this_or_more_somewhere": 0.999
+   },
+   {
+    "from_GeV": 213,
+    "to_GeV": 222,
+    "observed_pairs": 705,
+    "expected_pairs": 676.2,
+    "local_sigma": 1.09,
+    "noise_gives_this_or_more_somewhere": 1.0
+   },
+   {
+    "from_GeV": 232,
+    "to_GeV": 241,
+    "observed_pairs": 422,
+    "expected_pairs": 405.9,
+    "local_sigma": 0.78,
+    "noise_gives_this_or_more_somewhere": 1.0
+   }
+  ],
+  "noise_median_highest_sigma": 2.42
+ },
+ "13 TeV samples added": {
+  "highest": [
+   {
+    "from_GeV": 192,
+    "to_GeV": 201,
+    "observed_pairs": 624,
+    "expected_pairs": 535.6,
+    "local_sigma": 3.71,
+    "noise_gives_this_or_more_somewhere": 0.015
+   },
+   {
+    "from_GeV": 118,
+    "to_GeV": 127,
+    "observed_pairs": 5646,
+    "expected_pairs": 5401.8,
+    "local_sigma": 3.29,
+    "noise_gives_this_or_more_somewhere": 0.061
+   },
+   {
+    "from_GeV": 272,
+    "to_GeV": 281,
+    "observed_pairs": 143,
+    "expected_pairs": 109.7,
+    "local_sigma": 3.01,
+    "noise_gives_this_or_more_somewhere": 0.14
+   },
+   {
+    "from_GeV": 159,
+    "to_GeV": 168,
+    "observed_pairs": 1377,
+    "expected_pairs": 1281.3,
+    "local_sigma": 2.63,
+    "noise_gives_this_or_more_somewhere": 0.362
+   },
+   {
+    "from_GeV": 302,
+    "to_GeV": 311,
+    "observed_pairs": 81,
+    "expected_pairs": 65.7,
+    "local_sigma": 1.78,
+    "noise_gives_this_or_more_somewhere": 0.955
+   },
+   {
+    "from_GeV": 232,
+    "to_GeV": 241,
+    "observed_pairs": 230,
+    "expected_pairs": 207.9,
+    "local_sigma": 1.49,
+    "noise_gives_this_or_more_somewhere": 0.994
+   },
+   {
+    "from_GeV": 330,
+    "to_GeV": 339,
+    "observed_pairs": 54,
+    "expected_pairs": 46.5,
+    "local_sigma": 1.03,
+    "noise_gives_this_or_more_somewhere": 1.0
+   },
+   {
+    "from_GeV": 216,
+    "to_GeV": 225,
+    "observed_pairs": 327,
+    "expected_pairs": 310.9,
+    "local_sigma": 0.89,
+    "noise_gives_this_or_more_somewhere": 1.0
+   }
+  ],
+  "noise_median_highest_sigma": 2.46
+ },
+ "all five samples added": {
+  "highest": [
+   {
+    "from_GeV": 272,
+    "to_GeV": 281,
+    "observed_pairs": 329,
+    "expected_pairs": 265.4,
+    "local_sigma": 3.74,
+    "noise_gives_this_or_more_somewhere": 0.014
+   },
+   {
+    "from_GeV": 118,
+    "to_GeV": 127,
+    "observed_pairs": 5646,
+    "expected_pairs": 5401.8,
+    "local_sigma": 3.29,
+    "noise_gives_this_or_more_somewhere": 0.064
+   },
+   {
+    "from_GeV": 192,
+    "to_GeV": 201,
+    "observed_pairs": 1851,
+    "expected_pairs": 1751.9,
+    "local_sigma": 2.34,
+    "noise_gives_this_or_more_somewhere": 0.621
+   },
+   {
+    "from_GeV": 157,
+    "to_GeV": 166,
+    "observed_pairs": 5406,
+    "expected_pairs": 5247.6,
+    "local_sigma": 2.17,
+    "noise_gives_this_or_more_somewhere": 0.758
+   },
+   {
+    "from_GeV": 132,
+    "to_GeV": 141,
+    "observed_pairs": 4198,
+    "expected_pairs": 4067.1,
+    "local_sigma": 2.04,
+    "noise_gives_this_or_more_somewhere": 0.852
+   },
+   {
+    "from_GeV": 337,
+    "to_GeV": 346,
+    "observed_pairs": 114,
+    "expected_pairs": 93.5,
+    "local_sigma": 2.02,
+    "noise_gives_this_or_more_somewhere": 0.862
+   },
+   {
+    "from_GeV": 305,
+    "to_GeV": 314,
+    "observed_pairs": 169,
+    "expected_pairs": 146.2,
+    "local_sigma": 1.81,
+    "noise_gives_this_or_more_somewhere": 0.95
+   },
+   {
+    "from_GeV": 232,
+    "to_GeV": 241,
+    "observed_pairs": 652,
+    "expected_pairs": 613.7,
+    "local_sigma": 1.52,
+    "noise_gives_this_or_more_somewhere": 0.994
+   }
+  ],
+  "noise_median_highest_sigma": 2.48
+ }
+}

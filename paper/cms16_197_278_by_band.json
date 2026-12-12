@@ -1,0 +1,114 @@
+{
+ "197 GeV | photon + photon | below 5 GeV": {
+  "counting_observed_pairs": 188,
+  "counting_expected_pairs": 133.6,
+  "counting_sigma": 4.7,
+  "fit_pairs": 25.3,
+  "fit_sigma": 1.85
+ },
+ "197 GeV | photon + photon | 5-10 GeV": {
+  "counting_observed_pairs": 298,
+  "counting_expected_pairs": 293.4,
+  "counting_sigma": 0.27,
+  "fit_pairs": 18.0,
+  "fit_sigma": 1.02
+ },
+ "197 GeV | photon + photon | 10-20 GeV": {
+  "counting_observed_pairs": 600,
+  "counting_expected_pairs": 589.5,
+  "counting_sigma": 0.43,
+  "fit_pairs": 24.7,
+  "fit_sigma": 0.98
+ },
+ "197 GeV | photon + photon | below 20 GeV": {
+  "counting_observed_pairs": 1086,
+  "counting_expected_pairs": 1022.4,
+  "counting_sigma": 1.99,
+  "fit_pairs": 68.0,
+  "fit_sigma": 2.01
+ },
+ "197 GeV | all types | below 5 GeV": {
+  "counting_observed_pairs": 543,
+  "counting_expected_pairs": 490.4,
+  "counting_sigma": 2.37,
+  "fit_pairs": 17.6,
+  "fit_sigma": 0.73
+ },
+ "197 GeV | all types | 5-10 GeV": {
+  "counting_observed_pairs": 874,
+  "counting_expected_pairs": 894.2,
+  "counting_sigma": -0.68,
+  "fit_pairs": -11.1,
+  "fit_sigma": -0.36
+ },
+ "197 GeV | all types | 10-20 GeV": {
+  "counting_observed_pairs": 1641,
+  "counting_expected_pairs": 1632.9,
+  "counting_sigma": 0.2,
+  "fit_pairs": 41.4,
+  "fit_sigma": 0.98
+ },
+ "197 GeV | all types | below 20 GeV": {
+  "counting_observed_pairs": 3058,
+  "counting_expected_pairs": 3016.9,
+  "counting_sigma": 0.75,
+  "fit_pairs": 48.1,
+  "fit_sigma": 0.83
+ },
+ "278 GeV | photon + photon | below 5 GeV": {
+  "counting_observed_pairs": 57,
+  "counting_expected_pairs": 41.1,
+  "counting_sigma": 2.49,
+  "fit_pairs": 12.4,
+  "fit_sigma": 1.61
+ },
+ "278 GeV | photon + photon | 5-10 GeV": {
+  "counting_observed_pairs": 85,
+  "counting_expected_pairs": 74.2,
+  "counting_sigma": 1.25,
+  "fit_pairs": 6.1,
+  "fit_sigma": 0.62
+ },
+ "278 GeV | photon + photon | 10-20 GeV": {
+  "counting_observed_pairs": 133,
+  "counting_expected_pairs": 167.0,
+  "counting_sigma": -2.63,
+  "fit_pairs": -38.4,
+  "fit_sigma": -2.94
+ },
+ "278 GeV | photon + photon | below 20 GeV": {
+  "counting_observed_pairs": 275,
+  "counting_expected_pairs": 277.4,
+  "counting_sigma": -0.15,
+  "fit_pairs": -20.2,
+  "fit_sigma": -1.11
+ },
+ "278 GeV | all types | below 5 GeV": {
+  "counting_observed_pairs": 158,
+  "counting_expected_pairs": 139.9,
+  "counting_sigma": 1.53,
+  "fit_pairs": 18.5,
+  "fit_sigma": 1.4
+ },
+ "278 GeV | all types | 5-10 GeV": {
+  "counting_observed_pairs": 246,
+  "counting_expected_pairs": 252.2,
+  "counting_sigma": -0.39,
+  "fit_pairs": -8.1,
+  "fit_sigma": -0.47
+ },
+ "278 GeV | all types | 10-20 GeV": {
+  "counting_observed_pairs": 428,
+  "counting_expected_pairs": 458.9,
+  "counting_sigma": -1.44,
+  "fit_pairs": -44.0,
+  "fit_sigma": -1.93
+ },
+ "278 GeV | all types | below 20 GeV": {
+  "counting_observed_pairs": 832,
+  "counting_expected_pairs": 854.6,
+  "counting_sigma": -0.77,
+  "fit_pairs": -33.3,
+  "fit_sigma": -1.05
+ }
+}

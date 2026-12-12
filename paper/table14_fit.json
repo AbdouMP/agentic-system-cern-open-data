@@ -1,0 +1,125 @@
+{
+ "cms12_files": 4847,
+ "rows": {
+  "ATLAS, 2015 and 2016 | 193 GeV": {
+   "fit_pairs": 331.2,
+   "fit_sigma": 3.16,
+   "background_chi2_per_ndf": 0.94
+  },
+  "ATLAS, 2015 and 2016 | 195 GeV": {
+   "fit_pairs": 289.1,
+   "fit_sigma": 2.79,
+   "background_chi2_per_ndf": 0.96
+  },
+  "ATLAS, 2015 and 2016 | 197 GeV": {
+   "fit_pairs": 207.0,
+   "fit_sigma": 2.03,
+   "background_chi2_per_ndf": 0.95
+  },
+  "ATLAS, 2015 and 2016 | 278 GeV": {
+   "fit_pairs": 3.5,
+   "fit_sigma": 0.06,
+   "background_chi2_per_ndf": 1.05
+  },
+  "CMS at 13 TeV, 2015 and 2016 | 193 GeV": {
+   "fit_pairs": -5.8,
+   "fit_sigma": -0.08,
+   "background_chi2_per_ndf": 1.06
+  },
+  "CMS at 13 TeV, 2015 and 2016 | 195 GeV": {
+   "fit_pairs": 49.9,
+   "fit_sigma": 0.7,
+   "background_chi2_per_ndf": 1.0
+  },
+  "CMS at 13 TeV, 2015 and 2016 | 197 GeV": {
+   "fit_pairs": 142.4,
+   "fit_sigma": 2.04,
+   "background_chi2_per_ndf": 1.02
+  },
+  "CMS at 13 TeV, 2015 and 2016 | 278 GeV": {
+   "fit_pairs": -57.4,
+   "fit_sigma": -1.48,
+   "background_chi2_per_ndf": 1.02
+  },
+  "CMS 2012 alone | 193 GeV": {
+   "fit_pairs": 21.9,
+   "fit_sigma": 0.11,
+   "background_chi2_per_ndf": 0.87
+  },
+  "CMS 2012 alone | 195 GeV": {
+   "fit_pairs": 20.4,
+   "fit_sigma": 0.1,
+   "background_chi2_per_ndf": 0.87
+  },
+  "CMS 2012 alone | 197 GeV": {
+   "fit_pairs": -80.3,
+   "fit_sigma": -0.4,
+   "background_chi2_per_ndf": 0.84
+  },
+  "CMS 2012 alone | 278 GeV": {
+   "fit_pairs": 22.2,
+   "fit_sigma": 0.21,
+   "background_chi2_per_ndf": 1.21
+  },
+  "CMS, 2012, 2015 and 2016 | 193 GeV": {
+   "fit_pairs": 17.0,
+   "fit_sigma": 0.08,
+   "background_chi2_per_ndf": 0.82
+  },
+  "CMS, 2012, 2015 and 2016 | 195 GeV": {
+   "fit_pairs": 71.8,
+   "fit_sigma": 0.33,
+   "background_chi2_per_ndf": 0.82
+  },
+  "CMS, 2012, 2015 and 2016 | 197 GeV": {
+   "fit_pairs": 64.3,
+   "fit_sigma": 0.3,
+   "background_chi2_per_ndf": 0.81
+  },
+  "CMS, 2012, 2015 and 2016 | 278 GeV": {
+   "fit_pairs": -35.2,
+   "fit_sigma": -0.31,
+   "background_chi2_per_ndf": 1.19
+  },
+  "ATLAS and CMS at 13 TeV | 193 GeV": {
+   "fit_pairs": 323.1,
+   "fit_sigma": 2.52,
+   "background_chi2_per_ndf": 1.07
+  },
+  "ATLAS and CMS at 13 TeV | 195 GeV": {
+   "fit_pairs": 329.4,
+   "fit_sigma": 2.6,
+   "background_chi2_per_ndf": 1.06
+  },
+  "ATLAS and CMS at 13 TeV | 197 GeV": {
+   "fit_pairs": 330.9,
+   "fit_sigma": 2.66,
+   "background_chi2_per_ndf": 1.07
+  },
+  "ATLAS and CMS at 13 TeV | 278 GeV": {
+   "fit_pairs": -50.8,
+   "fit_sigma": -0.69,
+   "background_chi2_per_ndf": 0.98
+  },
+  "All samples | 193 GeV": {
+   "fit_pairs": 294.8,
+   "fit_sigma": 1.21,
+   "background_chi2_per_ndf": 0.83
+  },
+  "All samples | 195 GeV": {
+   "fit_pairs": 285.7,
+   "fit_sigma": 1.19,
+   "background_chi2_per_ndf": 0.83
+  },
+  "All samples | 197 GeV": {
+   "fit_pairs": 209.6,
+   "fit_sigma": 0.89,
+   "background_chi2_per_ndf": 0.8
+  },
+  "All samples | 278 GeV": {
+   "fit_pairs": -21.9,
+   "fit_sigma": -0.17,
+   "background_chi2_per_ndf": 1.15
+  }
+ }
+}

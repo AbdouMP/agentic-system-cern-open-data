@@ -1,0 +1,39 @@
+{
+ "Run2012C": {
+  "files": 20,
+  "pairs": 25527,
+  "matched_pairs": 19777,
+  "unmatched_pairs": 5750,
+  "unmatched_pairs_below_85_GeV": 5750,
+  "unmatched_pairs_at_or_above_85_GeV": 0,
+  "largest_mass_difference_GeV": 1.882218293758342e-05,
+  "median_mass_difference_GeV": -3.764348832646647e-08,
+  "matched_pairs_190_203_GeV_momentum_below_5_GeV": 3,
+  "of_these_both_pass_electron_veto": 2
+ },
+ "Run2012D": {
+  "files": 14,
+  "pairs": 14794,
+  "matched_pairs": 11809,
+  "unmatched_pairs": 2985,
+  "unmatched_pairs_below_85_GeV": 2985,
+  "unmatched_pairs_at_or_above_85_GeV": 0,
+  "largest_mass_difference_GeV": 1.476670877309516e-05,
+  "median_mass_difference_GeV": 2.9865248052374227e-09,
+  "matched_pairs_190_203_GeV_momentum_below_5_GeV": 3,
+  "of_these_both_pass_electron_veto": 0
+ },
+ "total": {
+  "files": 34,
+  "pairs": 40321,
+  "matched_pairs": 31586,
+  "unmatched_pairs": 8735,
+  "unmatched_pairs_below_85_GeV": 8735,
+  "unmatched_pairs_at_or_above_85_GeV": 0,
+  "largest_mass_difference_GeV": 1.882218293758342e-05,
+  "median_mass_difference_GeV": -2.5063684461201774e-08,
+  "matched_pairs_190_203_GeV_momentum_below_5_GeV": 6,
+  "of_these_both_pass_electron_veto": 2
+ },
+ "files_not_yet_available": 66
+}

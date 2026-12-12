@@ -1,0 +1,40 @@
+
+==== HIGGS: all pairs, mass free 110-140 GeV ====
+ATLAS 2015-16 (13 TeV)
+   raw counting at 125 GeV: 37308 pairs observed, 36290.4 pairs expected, +1017.6 pairs, +5.34 sigma
+   fit: best mass 124 GeV, 1296.6 pairs, 5.73 sigma local (5.63 sigma at 125 GeV)
+   noise test: 0 of 2000 pseudo-experiments without signal are as large -> more than 3.29 sigma global
+   halves (raw counting): +5.57 sigma and +1.86 sigma
+CMS 2016 (13 TeV)
+   raw counting at 125 GeV: 20862 pairs observed, 20134.9 pairs expected, +727.1 pairs, +5.12 sigma
+   fit: best mass 125 GeV, 855.4 pairs, 5.51 sigma local (5.51 sigma at 125 GeV)
+   noise test: 1 of 2000 pseudo-experiments without signal are as large -> 3.29 sigma global
+   halves (raw counting): +4.98 sigma and +2.28 sigma
+CMS 2012 (8 TeV, photons and electrons mixed)
+   raw counting at 125 GeV: 193592 pairs observed, 193174.7 pairs expected, +417.3 pairs, +0.95 sigma
+   fit: best mass 130 GeV, 976.6 pairs, 2.26 sigma local (1.76 sigma at 125 GeV)
+   noise test: 391 of 2000 pseudo-experiments without signal are as large -> 0.86 sigma global
+   halves (raw counting): +0.29 sigma and +1.06 sigma
+ATLAS + CMS 2016: common mass 125 GeV, 7.88 sigma local; noise test 0 of 2000 -> more than 3.29 sigma global
+all three samples: common mass 125 GeV, 8.07 sigma local; noise test 0 of 2000 -> more than 3.29 sigma global
+
+==== CANDIDATE: pair momentum below 5 GeV, mass free 180-210 GeV ====
+ATLAS 2015-16 (13 TeV)
+   raw counting at 197 GeV: 479 pairs observed, 396.0 pairs expected, +83.0 pairs, +4.17 sigma
+   fit: best mass 196 GeV, 60.5 pairs, 2.52 sigma local (2.47 sigma at 197 GeV)
+   noise test: 126 of 2000 pseudo-experiments without signal are as large -> 1.53 sigma global
+   halves (raw counting): +2.82 sigma and +3.24 sigma
+CMS 2016 (13 TeV)
+   raw counting at 197 GeV: 188 pairs observed, 133.6 pairs expected, +54.4 pairs, +4.70 sigma
+   fit: best mass 195 GeV, 31.4 pairs, 2.22 sigma local (2.13 sigma at 197 GeV)
+   noise test: 303 of 2000 pseudo-experiments without signal are as large -> 1.03 sigma global
+   halves (raw counting): +2.05 sigma and +4.01 sigma
+CMS 2012 (8 TeV, photons and electrons mixed)
+   raw counting at 193 GeV: 986 pairs observed, 925.1 pairs expected, +60.9 pairs, +2.00 sigma
+   fit: best mass 192 GeV, 51.1 pairs, 1.51 sigma local (1.35 sigma at 193 GeV)
+   noise test: 1047 of 2000 pseudo-experiments without signal are as large -> -0.06 sigma global
+   halves (raw counting): +3.25 sigma and -0.32 sigma
+ATLAS + CMS 2016: common mass 196 GeV, 3.35 sigma local; noise test 39 of 2000 -> 2.06 sigma global
+all three samples: common mass 196 GeV, 3.35 sigma local; noise test 75 of 2000 -> 1.78 sigma global
+
+saved methods_table.json

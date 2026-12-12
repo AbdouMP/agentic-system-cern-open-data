@@ -1,0 +1,40 @@
+{
+ "set": "explored",
+ "files": 496,
+ "events": 7802926,
+ "share_of_2012": 0.062,
+ "pairs_below_5": 17316,
+ "primary": {
+  "z": 1.59,
+  "yield_": 14.91,
+  "err": 9.36
+ },
+ "free_mass_width": {
+  "z": 2.09,
+  "yield_": 19.71,
+  "err": 9.3,
+  "mass": 194.0,
+  "width": 1.57
+ },
+ "back_to_back": {
+  "z": 2.35,
+  "yield_": 14.13,
+  "err": 6.18
+ },
+ "counting": {
+  "obs": 131,
+  "bkg": 107.7,
+  "z": 2.24
+ },
+ "other_functions": {
+  "exp-poly3": 1.6,
+  "exp-poly1": 0.78,
+  "power law": 1.36,
+  "power law, running": 1.55,
+  "exp-poly4": 1.69
+ },
+ "higgs_check_all_pairs": {
+  "z": 1.44,
+  "mass": 124.0
+ }
+}

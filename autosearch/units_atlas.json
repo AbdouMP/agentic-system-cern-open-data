@@ -1,0 +1,322 @@
+[
+ {
+  "channel": "atlas_4l",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_exactly4lep_data15_periodD.exactly4lep.root",
+  "size": 2219662
+ },
+ {
+  "channel": "atlas_4l",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_exactly4lep_data15_periodE.exactly4lep.root",
+  "size": 12275933
+ },
+ {
+  "channel": "atlas_4l",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_exactly4lep_data15_periodF.exactly4lep.root",
+  "size": 8484460
+ },
+ {
+  "channel": "atlas_4l",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_exactly4lep_data15_periodG.exactly4lep.root",
+  "size": 17643965
+ },
+ {
+  "channel": "atlas_4l",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_exactly4lep_data15_periodH.exactly4lep.root",
+  "size": 5414463
+ },
+ {
+  "channel": "atlas_4l",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_exactly4lep_data15_periodJ.exactly4lep.root",
+  "size": 32441129
+ },
+ {
+  "channel": "atlas_4l",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_exactly4lep_data16_periodA.exactly4lep.root",
+  "size": 15023271
+ },
+ {
+  "channel": "atlas_4l",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_exactly4lep_data16_periodB.exactly4lep.root",
+  "size": 29991093
+ },
+ {
+  "channel": "atlas_4l",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_exactly4lep_data16_periodC.exactly4lep.root",
+  "size": 38856748
+ },
+ {
+  "channel": "atlas_4l",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_exactly4lep_data16_periodD.exactly4lep.root",
+  "size": 74725823
+ },
+ {
+  "channel": "atlas_4l",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_exactly4lep_data16_periodE.exactly4lep.root",
+  "size": 23061480
+ },
+ {
+  "channel": "atlas_4l",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_exactly4lep_data16_periodF.exactly4lep.root",
+  "size": 50022281
+ },
+ {
+  "channel": "atlas_4l",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_exactly4lep_data16_periodG.exactly4lep.root",
+  "size": 55416187
+ },
+ {
+  "channel": "atlas_4l",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_exactly4lep_data16_periodI.exactly4lep.root",
+  "size": 84692319
+ },
+ {
+  "channel": "atlas_4l",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_exactly4lep_data16_periodK.exactly4lep.root",
+  "size": 34518175
+ },
+ {
+  "channel": "atlas_4l",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_exactly4lep_data16_periodL.exactly4lep.root",
+  "size": 97198909
+ },
+ {
+  "channel": "atlas_gamgam",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_GamGam_data15_periodD.GamGam.root",
+  "size": 17541818
+ },
+ {
+  "channel": "atlas_gamgam",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_GamGam_data15_periodE.GamGam.root",
+  "size": 141975625
+ },
+ {
+  "channel": "atlas_gamgam",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_GamGam_data15_periodF.GamGam.root",
+  "size": 95022340
+ },
+ {
+  "channel": "atlas_gamgam",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_GamGam_data15_periodG.GamGam.root",
+  "size": 221345638
+ },
+ {
+  "channel": "atlas_gamgam",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_GamGam_data15_periodH.GamGam.root",
+  "size": 74522772
+ },
+ {
+  "channel": "atlas_gamgam",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_GamGam_data15_periodJ.GamGam.root",
+  "size": 408883172
+ },
+ {
+  "channel": "atlas_gamgam",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_GamGam_data16_periodA.GamGam.root",
+  "size": 165726034
+ },
+ {
+  "channel": "atlas_gamgam",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_GamGam_data16_periodB.GamGam.root",
+  "size": 508021080
+ },
+ {
+  "channel": "atlas_gamgam",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_GamGam_data16_periodC.GamGam.root",
+  "size": 636876354
+ },
+ {
+  "channel": "atlas_gamgam",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_GamGam_data16_periodD.GamGam.root",
+  "size": 1273874265
+ },
+ {
+  "channel": "atlas_gamgam",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_GamGam_data16_periodE.GamGam.root",
+  "size": 409839207
+ },
+ {
+  "channel": "atlas_gamgam",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_GamGam_data16_periodF.GamGam.root",
+  "size": 940511987
+ },
+ {
+  "channel": "atlas_gamgam",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_GamGam_data16_periodG.GamGam.root",
+  "size": 1055927491
+ },
+ {
+  "channel": "atlas_gamgam",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_GamGam_data16_periodI.GamGam.root",
+  "size": 1602459069
+ },
+ {
+  "channel": "atlas_gamgam",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_GamGam_data16_periodK.GamGam.root",
+  "size": 605960864
+ },
+ {
+  "channel": "atlas_gamgam",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_GamGam_data16_periodL.GamGam.root",
+  "size": 1703011027
+ },
+ {
+  "channel": "atlas_mumu",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_2muons_data15_periodD.2muons.root",
+  "size": 34181982
+ },
+ {
+  "channel": "atlas_mumu",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_2muons_data15_periodE.2muons.root",
+  "size": 284335909
+ },
+ {
+  "channel": "atlas_mumu",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_2muons_data15_periodF.2muons.root",
+  "size": 190572117
+ },
+ {
+  "channel": "atlas_mumu",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_2muons_data15_periodG.2muons.root",
+  "size": 452886737
+ },
+ {
+  "channel": "atlas_mumu",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_2muons_data15_periodH.2muons.root",
+  "size": 157082301
+ },
+ {
+  "channel": "atlas_mumu",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_2muons_data15_periodJ.2muons.root",
+  "size": 893409776
+ },
+ {
+  "channel": "atlas_mumu",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_2muons_data16_periodA.2muons.root",
+  "size": 365193839
+ },
+ {
+  "channel": "atlas_mumu",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_2muons_data16_periodB.2muons.root",
+  "size": 1032172360
+ },
+ {
+  "channel": "atlas_mumu",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_2muons_data16_periodC.2muons.root",
+  "size": 1317898281
+ },
+ {
+  "channel": "atlas_mumu",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_2muons_data16_periodD.2muons.root",
+  "size": 2590419357
+ },
+ {
+  "channel": "atlas_mumu",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_2muons_data16_periodE.2muons.root",
+  "size": 819452028
+ },
+ {
+  "channel": "atlas_mumu",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_2muons_data16_periodF.2muons.root",
+  "size": 1818236864
+ },
+ {
+  "channel": "atlas_mumu",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_2muons_data16_periodG.2muons.root",
+  "size": 2052209952
+ },
+ {
+  "channel": "atlas_mumu",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_2muons_data16_periodI.2muons.root",
+  "size": 3104180109
+ },
+ {
+  "channel": "atlas_mumu",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_2muons_data16_periodK.2muons.root",
+  "size": 1191870521
+ },
+ {
+  "channel": "atlas_mumu",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_2muons_data16_periodL.2muons.root",
+  "size": 3322502224
+ },
+ {
+  "channel": "atlas_ee",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_2to4lep_data15_periodD.2to4lep.root",
+  "size": 249234315
+ },
+ {
+  "channel": "atlas_ee",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_2to4lep_data15_periodH.2to4lep.root",
+  "size": 804887033
+ },
+ {
+  "channel": "atlas_ee",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_2to4lep_data15_periodF.2to4lep.root",
+  "size": 1171478228
+ },
+ {
+  "channel": "atlas_ee",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_2to4lep_data15_periodE.2to4lep.root",
+  "size": 1830825584
+ },
+ {
+  "channel": "atlas_ee",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_2to4lep_data16_periodA.2to4lep.root",
+  "size": 2050315152
+ },
+ {
+  "channel": "atlas_ee",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_2to4lep_data15_periodG.2to4lep.root",
+  "size": 2624026497
+ },
+ {
+  "channel": "atlas_ee",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_2to4lep_data16_periodE.2to4lep.root",
+  "size": 3181881230
+ },
+ {
+  "channel": "atlas_ee",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_2to4lep_data16_periodB.2to4lep.root",
+  "size": 4455994237
+ },
+ {
+  "channel": "atlas_ee",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_2to4lep_data15_periodJ.2to4lep.root",
+  "size": 4538806994
+ },
+ {
+  "channel": "atlas_ee",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_2to4lep_data16_periodK.2to4lep.root",
+  "size": 4622472309
+ },
+ {
+  "channel": "atlas_ee",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_2to4lep_data16_periodC.2to4lep.root",
+  "size": 5777111508
+ },
+ {
+  "channel": "atlas_ee",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_2to4lep_data16_periodF.2to4lep.root",
+  "size": 6542199757
+ },
+ {
+  "channel": "atlas_ee",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_2to4lep_data16_periodG.2to4lep.root",
+  "size": 7418843461
+ },
+ {
+  "channel": "atlas_ee",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_2to4lep_data16_periodD.2to4lep.root",
+  "size": 10238877072
+ },
+ {
+  "channel": "atlas_ee",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_2to4lep_data16_periodI.2to4lep.root",
+  "size": 11536143081
+ },
+ {
+  "channel": "atlas_ee",
+  "url": "https://opendata.cern.ch/eos/opendata/atlas/rucio/opendata/ODEO_FEB2025_v0_2to4lep_data16_periodL.2to4lep.root",
+  "size": 12611528687
+ }
+]

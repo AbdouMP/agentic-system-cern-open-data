@@ -1,0 +1,785 @@
+{
+ "two photons, ATLAS 2016, below 5 GeV": {
+  "Higgs 122-128": {
+   "observed": 1804,
+   "level": 1746.6,
+   "sigma": 1.37,
+   "bins_above": 6,
+   "bins": 7
+  },
+  "190-201": {
+   "observed": 423,
+   "level": 361.7,
+   "sigma": 3.22,
+   "bins_above": 11,
+   "bins": 12
+  },
+  "275-283": {
+   "observed": 67,
+   "level": 53.8,
+   "sigma": 1.8,
+   "bins_above": 7,
+   "bins": 9
+  }
+ },
+ "two photons, ATLAS 2016, 5 to 20 GeV": {
+  "Higgs 122-128": {
+   "observed": 10051,
+   "level": 9883.6,
+   "sigma": 1.68,
+   "bins_above": 5,
+   "bins": 7
+  },
+  "190-201": {
+   "observed": 2068,
+   "level": 2047.3,
+   "sigma": 0.46,
+   "bins_above": 5,
+   "bins": 12
+  },
+  "275-283": {
+   "observed": 273,
+   "level": 283.9,
+   "sigma": -0.65,
+   "bins_above": 4,
+   "bins": 9
+  }
+ },
+ "two photons, ATLAS 2016, above 20 GeV": {
+  "Higgs 122-128": {
+   "observed": 17461,
+   "level": 16890.4,
+   "sigma": 4.39,
+   "bins_above": 5,
+   "bins": 7
+  },
+  "190-201": {
+   "observed": 5367,
+   "level": 5091.7,
+   "sigma": 3.86,
+   "bins_above": 10,
+   "bins": 12
+  },
+  "275-283": {
+   "observed": 934,
+   "level": 899.8,
+   "sigma": 1.14,
+   "bins_above": 5,
+   "bins": 9
+  }
+ },
+ "two photons, ATLAS 2016, all pair momenta": {
+  "Higgs 122-128": {
+   "observed": 29316,
+   "level": 28520.0,
+   "sigma": 4.71,
+   "bins_above": 5,
+   "bins": 7
+  },
+  "190-201": {
+   "observed": 7858,
+   "level": 7500.7,
+   "sigma": 4.13,
+   "bins_above": 11,
+   "bins": 12
+  },
+  "275-283": {
+   "observed": 1274,
+   "level": 1237.4,
+   "sigma": 1.04,
+   "bins_above": 5,
+   "bins": 9
+  }
+ },
+ "two photons, CMS 2016, below 5 GeV": {
+  "Higgs 122-128": {
+   "observed": 1362,
+   "level": 1331.8,
+   "sigma": 0.83,
+   "bins_above": 4,
+   "bins": 7
+  },
+  "190-201": {
+   "observed": 263,
+   "level": 217.0,
+   "sigma": 3.12,
+   "bins_above": 11,
+   "bins": 12
+  },
+  "275-283": {
+   "observed": 35,
+   "level": 32.8,
+   "sigma": 0.38,
+   "bins_above": 4,
+   "bins": 9
+  }
+ },
+ "two photons, CMS 2016, 5 to 20 GeV": {
+  "Higgs 122-128": {
+   "observed": 8592,
+   "level": 8328.1,
+   "sigma": 2.89,
+   "bins_above": 5,
+   "bins": 7
+  },
+  "190-201": {
+   "observed": 1380,
+   "level": 1344.8,
+   "sigma": 0.96,
+   "bins_above": 8,
+   "bins": 12
+  },
+  "275-283": {
+   "observed": 159,
+   "level": 172.7,
+   "sigma": -1.04,
+   "bins_above": 4,
+   "bins": 9
+  }
+ },
+ "two photons, CMS 2016, above 20 GeV": {
+  "Higgs 122-128": {
+   "observed": 14197,
+   "level": 13889.1,
+   "sigma": 2.61,
+   "bins_above": 6,
+   "bins": 7
+  },
+  "190-201": {
+   "observed": 3574,
+   "level": 3599.7,
+   "sigma": -0.43,
+   "bins_above": 5,
+   "bins": 12
+  },
+  "275-283": {
+   "observed": 518,
+   "level": 531.3,
+   "sigma": -0.58,
+   "bins_above": 4,
+   "bins": 9
+  }
+ },
+ "two photons, CMS 2016, all pair momenta": {
+  "Higgs 122-128": {
+   "observed": 24151,
+   "level": 23546.6,
+   "sigma": 3.94,
+   "bins_above": 6,
+   "bins": 7
+  },
+  "190-201": {
+   "observed": 5217,
+   "level": 5159.9,
+   "sigma": 0.79,
+   "bins_above": 7,
+   "bins": 12
+  },
+  "275-283": {
+   "observed": 712,
+   "level": 736.5,
+   "sigma": -0.9,
+   "bins_above": 4,
+   "bins": 9
+  }
+ },
+ "two photons, ATLAS 2015, below 5 GeV": {
+  "Higgs 122-128": {
+   "observed": 193,
+   "level": 212.2,
+   "sigma": -1.32,
+   "bins_above": 2,
+   "bins": 7
+  },
+  "190-201": {
+   "observed": 41,
+   "level": 44.6,
+   "sigma": -0.54,
+   "bins_above": 5,
+   "bins": 12
+  },
+  "275-283": {
+   "observed": 5,
+   "level": 6.4,
+   "sigma": -0.55,
+   "bins_above": 5,
+   "bins": 9
+  }
+ },
+ "two photons, ATLAS 2015, 5 to 20 GeV": {
+  "Higgs 122-128": {
+   "observed": 1144,
+   "level": 1137.1,
+   "sigma": 0.2,
+   "bins_above": 3,
+   "bins": 7
+  },
+  "190-201": {
+   "observed": 232,
+   "level": 242.0,
+   "sigma": -0.64,
+   "bins_above": 6,
+   "bins": 12
+  },
+  "275-283": {
+   "observed": 36,
+   "level": 28.9,
+   "sigma": 1.32,
+   "bins_above": 4,
+   "bins": 9
+  }
+ },
+ "two photons, ATLAS 2015, above 20 GeV": {
+  "Higgs 122-128": {
+   "observed": 1984,
+   "level": 1889.7,
+   "sigma": 2.17,
+   "bins_above": 5,
+   "bins": 7
+  },
+  "190-201": {
+   "observed": 556,
+   "level": 579.4,
+   "sigma": -0.97,
+   "bins_above": 5,
+   "bins": 12
+  },
+  "275-283": {
+   "observed": 100,
+   "level": 95.8,
+   "sigma": 0.43,
+   "bins_above": 6,
+   "bins": 9
+  }
+ },
+ "two photons, ATLAS 2015, all pair momenta": {
+  "Higgs 122-128": {
+   "observed": 3321,
+   "level": 3238.4,
+   "sigma": 1.45,
+   "bins_above": 5,
+   "bins": 7
+  },
+  "190-201": {
+   "observed": 829,
+   "level": 865.8,
+   "sigma": -1.25,
+   "bins_above": 5,
+   "bins": 12
+  },
+  "275-283": {
+   "observed": 141,
+   "level": 131.0,
+   "sigma": 0.88,
+   "bins_above": 7,
+   "bins": 9
+  }
+ },
+ "two photons, CMS 2015, below 5 GeV": {
+  "190-201": {
+   "observed": 24,
+   "level": 29.3,
+   "sigma": -0.98,
+   "bins_above": 4,
+   "bins": 12
+  },
+  "275-283": {
+   "observed": 5,
+   "level": 3.9,
+   "sigma": 0.56,
+   "bins_above": 4,
+   "bins": 9
+  }
+ },
+ "two photons, CMS 2015, 5 to 20 GeV": {
+  "190-201": {
+   "observed": 200,
+   "level": 157.3,
+   "sigma": 3.41,
+   "bins_above": 10,
+   "bins": 12
+  },
+  "275-283": {
+   "observed": 19,
+   "level": 20.4,
+   "sigma": -0.31,
+   "bins_above": 4,
+   "bins": 9
+  }
+ },
+ "two photons, CMS 2015, above 20 GeV": {
+  "190-201": {
+   "observed": 450,
+   "level": 421.8,
+   "sigma": 1.37,
+   "bins_above": 7,
+   "bins": 12
+  },
+  "275-283": {
+   "observed": 55,
+   "level": 74.9,
+   "sigma": -2.3,
+   "bins_above": 3,
+   "bins": 9
+  }
+ },
+ "two photons, CMS 2015, all pair momenta": {
+  "190-201": {
+   "observed": 674,
+   "level": 607.2,
+   "sigma": 2.71,
+   "bins_above": 11,
+   "bins": 12
+  },
+  "275-283": {
+   "observed": 79,
+   "level": 97.4,
+   "sigma": -1.86,
+   "bins_above": 3,
+   "bins": 9
+  }
+ },
+ "two photons, CMS 2012 B-D (5967 files), below 5 GeV": {
+  "Higgs 122-128": {
+   "observed": 14946,
+   "level": 14526.1,
+   "sigma": 3.48,
+   "bins_above": 6,
+   "bins": 7
+  },
+  "190-201": {
+   "observed": 1646,
+   "level": 1644.4,
+   "sigma": 0.04,
+   "bins_above": 7,
+   "bins": 12
+  },
+  "275-283": {
+   "observed": 162,
+   "level": 149.4,
+   "sigma": 1.03,
+   "bins_above": 6,
+   "bins": 9
+  }
+ },
+ "two photons, CMS 2012 B-D (5967 files), 5 to 20 GeV": {
+  "Higgs 122-128": {
+   "observed": 123842,
+   "level": 123146.5,
+   "sigma": 1.98,
+   "bins_above": 4,
+   "bins": 7
+  },
+  "190-201": {
+   "observed": 14650,
+   "level": 14622.9,
+   "sigma": 0.22,
+   "bins_above": 8,
+   "bins": 12
+  },
+  "275-283": {
+   "observed": 1396,
+   "level": 1302.7,
+   "sigma": 2.58,
+   "bins_above": 8,
+   "bins": 9
+  }
+ },
+ "two photons, CMS 2012 B-D (5967 files), above 20 GeV": {
+  "Higgs 122-128": {
+   "observed": 181066,
+   "level": 180861.0,
+   "sigma": 0.48,
+   "bins_above": 6,
+   "bins": 7
+  },
+  "190-201": {
+   "observed": 40693,
+   "level": 40811.5,
+   "sigma": -0.59,
+   "bins_above": 6,
+   "bins": 12
+  },
+  "275-283": {
+   "observed": 5962,
+   "level": 5985.4,
+   "sigma": -0.3,
+   "bins_above": 5,
+   "bins": 9
+  }
+ },
+ "two photons, CMS 2012 B-D (5967 files), all pair momenta": {
+  "Higgs 122-128": {
+   "observed": 319854,
+   "level": 318387.0,
+   "sigma": 2.6,
+   "bins_above": 7,
+   "bins": 7
+  },
+  "190-201": {
+   "observed": 56989,
+   "level": 57073.4,
+   "sigma": -0.35,
+   "bins_above": 5,
+   "bins": 12
+  },
+  "275-283": {
+   "observed": 7520,
+   "level": 7435.1,
+   "sigma": 0.99,
+   "bins_above": 6,
+   "bins": 9
+  }
+ },
+ "two photons, CMS 2012 A (502 files), below 5 GeV": {
+  "Higgs 122-128": {
+   "observed": 1963,
+   "level": 2111.3,
+   "sigma": -3.23,
+   "bins_above": 0,
+   "bins": 7
+  },
+  "190-201": {
+   "observed": 235,
+   "level": 286.6,
+   "sigma": -3.05,
+   "bins_above": 1,
+   "bins": 12
+  },
+  "275-283": {
+   "observed": 27,
+   "level": 23.8,
+   "sigma": 0.66,
+   "bins_above": 5,
+   "bins": 9
+  }
+ },
+ "two photons, CMS 2012 A (502 files), 5 to 20 GeV": {
+  "Higgs 122-128": {
+   "observed": 17580,
+   "level": 17248.0,
+   "sigma": 2.53,
+   "bins_above": 6,
+   "bins": 7
+  },
+  "190-201": {
+   "observed": 2604,
+   "level": 2655.4,
+   "sigma": -1.0,
+   "bins_above": 5,
+   "bins": 12
+  },
+  "275-283": {
+   "observed": 275,
+   "level": 267.9,
+   "sigma": 0.43,
+   "bins_above": 6,
+   "bins": 9
+  }
+ },
+ "two photons, CMS 2012 A (502 files), above 20 GeV": {
+  "Higgs 122-128": {
+   "observed": 25569,
+   "level": 25734.5,
+   "sigma": -1.03,
+   "bins_above": 3,
+   "bins": 7
+  },
+  "190-201": {
+   "observed": 9040,
+   "level": 9132.3,
+   "sigma": -0.97,
+   "bins_above": 5,
+   "bins": 12
+  },
+  "275-283": {
+   "observed": 2268,
+   "level": 2285.6,
+   "sigma": -0.37,
+   "bins_above": 4,
+   "bins": 9
+  }
+ },
+ "two photons, CMS 2012 A (502 files), all pair momenta": {
+  "Higgs 122-128": {
+   "observed": 45112,
+   "level": 45073.8,
+   "sigma": 0.18,
+   "bins_above": 5,
+   "bins": 7
+  },
+  "190-201": {
+   "observed": 11879,
+   "level": 12074.4,
+   "sigma": -1.78,
+   "bins_above": 5,
+   "bins": 12
+  },
+  "275-283": {
+   "observed": 2570,
+   "level": 2575.2,
+   "sigma": -0.1,
+   "bins_above": 5,
+   "bins": 9
+  }
+ },
+ "two photons, CMS 2011 (1782 files), below 5 GeV": {
+  "Higgs 122-128": {
+   "observed": 5147,
+   "level": 5020.9,
+   "sigma": 1.78,
+   "bins_above": 5,
+   "bins": 7
+  },
+  "190-201": {
+   "observed": 618,
+   "level": 618.0,
+   "sigma": 0.0,
+   "bins_above": 7,
+   "bins": 12
+  },
+  "275-283": {
+   "observed": 57,
+   "level": 67.1,
+   "sigma": -1.23,
+   "bins_above": 2,
+   "bins": 9
+  }
+ },
+ "two photons, CMS 2011 (1782 files), 5 to 20 GeV": {
+  "Higgs 122-128": {
+   "observed": 47627,
+   "level": 47805.7,
+   "sigma": -0.82,
+   "bins_above": 1,
+   "bins": 7
+  },
+  "190-201": {
+   "observed": 6090,
+   "level": 6168.6,
+   "sigma": -1.0,
+   "bins_above": 4,
+   "bins": 12
+  },
+  "275-283": {
+   "observed": 685,
+   "level": 700.5,
+   "sigma": -0.58,
+   "bins_above": 4,
+   "bins": 9
+  }
+ },
+ "two photons, CMS 2011 (1782 files), above 20 GeV": {
+  "Higgs 122-128": {
+   "observed": 79240,
+   "level": 79357.9,
+   "sigma": -0.42,
+   "bins_above": 4,
+   "bins": 7
+  },
+  "190-201": {
+   "observed": 22503,
+   "level": 22011.4,
+   "sigma": 3.31,
+   "bins_above": 9,
+   "bins": 12
+  },
+  "275-283": {
+   "observed": 4908,
+   "level": 4806.7,
+   "sigma": 1.46,
+   "bins_above": 6,
+   "bins": 9
+  }
+ },
+ "two photons, CMS 2011 (1782 files), all pair momenta": {
+  "Higgs 122-128": {
+   "observed": 132014,
+   "level": 132179.6,
+   "sigma": -0.46,
+   "bins_above": 4,
+   "bins": 7
+  },
+  "190-201": {
+   "observed": 29211,
+   "level": 28796.1,
+   "sigma": 2.45,
+   "bins_above": 8,
+   "bins": 12
+  },
+  "275-283": {
+   "observed": 5650,
+   "level": 5574.4,
+   "sigma": 1.01,
+   "bins_above": 6,
+   "bins": 9
+  }
+ },
+ "electron pairs, ATLAS 2015-16, all pair momenta": {
+  "190-201": {
+   "observed": 15950,
+   "level": 15659.0,
+   "sigma": 2.33,
+   "bins_above": 10,
+   "bins": 12
+  },
+  "275-283": {
+   "observed": 2905,
+   "level": 2879.7,
+   "sigma": 0.47,
+   "bins_above": 5,
+   "bins": 9
+  }
+ },
+ "electron pairs, ATLAS 2015-16, below 5 GeV": {
+  "190-201": {
+   "observed": 1169,
+   "level": 1209.0,
+   "sigma": -1.15,
+   "bins_above": 5,
+   "bins": 12
+  },
+  "275-283": {
+   "observed": 192,
+   "level": 170.1,
+   "sigma": 1.68,
+   "bins_above": 6,
+   "bins": 9
+  }
+ },
+ "muon pairs, ATLAS 2015-16, all pair momenta": {
+  "190-201": {
+   "observed": 17390,
+   "level": 17331.2,
+   "sigma": 0.45,
+   "bins_above": 6,
+   "bins": 12
+  },
+  "275-283": {
+   "observed": 3026,
+   "level": 3079.5,
+   "sigma": -0.96,
+   "bins_above": 3,
+   "bins": 9
+  }
+ },
+ "muon pairs, ATLAS 2015-16, below 5 GeV": {
+  "190-201": {
+   "observed": 1309,
+   "level": 1296.6,
+   "sigma": 0.35,
+   "bins_above": 5,
+   "bins": 12
+  },
+  "275-283": {
+   "observed": 163,
+   "level": 157.9,
+   "sigma": 0.41,
+   "bins_above": 6,
+   "bins": 9
+  }
+ },
+ "electron pairs, CMS 2016, all pair momenta": {
+  "190-201": {
+   "observed": 5501,
+   "level": 5506.2,
+   "sigma": -0.07,
+   "bins_above": 4,
+   "bins": 12
+  },
+  "275-283": {
+   "observed": 1066,
+   "level": 1080.3,
+   "sigma": -0.44,
+   "bins_above": 4,
+   "bins": 9
+  }
+ },
+ "electron pairs, CMS 2016, below 5 GeV": {
+  "190-201": {
+   "observed": 435,
+   "level": 450.7,
+   "sigma": -0.74,
+   "bins_above": 4,
+   "bins": 12
+  },
+  "275-283": {
+   "observed": 64,
+   "level": 67.3,
+   "sigma": -0.4,
+   "bins_above": 3,
+   "bins": 9
+  }
+ },
+ "muon pairs, CMS 2016, all pair momenta": {
+  "190-201": {
+   "observed": 7662,
+   "level": 7373.1,
+   "sigma": 3.37,
+   "bins_above": 11,
+   "bins": 12
+  },
+  "275-283": {
+   "observed": 1287,
+   "level": 1275.7,
+   "sigma": 0.32,
+   "bins_above": 3,
+   "bins": 9
+  }
+ },
+ "muon pairs, CMS 2016, below 5 GeV": {
+  "190-201": {
+   "observed": 632,
+   "level": 625.5,
+   "sigma": 0.26,
+   "bins_above": 5,
+   "bins": 12
+  },
+  "275-283": {
+   "observed": 70,
+   "level": 59.5,
+   "sigma": 1.36,
+   "bins_above": 6,
+   "bins": 9
+  }
+ },
+ "Z boson + photon, CMS 2016": {
+  "190-201": {
+   "observed": 768,
+   "level": 778.8,
+   "sigma": -0.39,
+   "bins_above": 6,
+   "bins": 12
+  },
+  "275-283": {
+   "observed": 142,
+   "level": 161.1,
+   "sigma": -1.5,
+   "bins_above": 3,
+   "bins": 9
+  }
+ },
+ "four leptons, ATLAS 2015-16": {
+  "Higgs 122-128": {
+   "observed": 60,
+   "level": 32.3,
+   "sigma": 4.87,
+   "bins_above": 6,
+   "bins": 7
+  },
+  "190-201": {
+   "observed": 112,
+   "level": 98.4,
+   "sigma": 1.37,
+   "bins_above": 7,
+   "bins": 12
+  },
+  "275-283": {
+   "observed": 31,
+   "level": 26.2,
+   "sigma": 0.93,
+   "bins_above": 5,
+   "bins": 9
+  }
+ }
+}

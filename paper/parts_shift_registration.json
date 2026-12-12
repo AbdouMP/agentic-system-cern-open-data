@@ -1,0 +1,91 @@
+{
+ "pair momentum": {
+  "shift_percent": {
+   "ATLAS 0\u20133": -1.25,
+   "ATLAS 3\u20135": 2.5,
+   "ATLAS 5\u201310": 3.5,
+   "ATLAS 10\u201320": 3.5,
+   "ATLAS 20\u201330": -1.25,
+   "ATLAS 30\u201350": 0.25,
+   "ATLAS 50\u2013100": 2.5,
+   "ATLAS above 100": -1.5,
+   "CMS 0\u20133": 0.25,
+   "CMS 3\u20135": -0.25,
+   "CMS 5\u201310": -2.5,
+   "CMS 10\u201320": 3.5,
+   "CMS 20\u201330": -1.0,
+   "CMS 30\u201350": -2.5,
+   "CMS 50\u2013100": -2.5,
+   "CMS above 100": 3.5
+  },
+  "highest_before": {
+   "mass_GeV": 195.0,
+   "S": 3.73
+  },
+  "highest_after": {
+   "mass_GeV": 195.9,
+   "S": 6.7
+  },
+  "scrambled_median_highest_after": 4.92,
+  "fraction_scrambled_as_high": 0.013,
+  "variance_gain": 2.25,
+  "scrambled_median_variance_gain": 3.34,
+  "fraction_scrambled_gain_as_large": 0.94,
+  "mean_abs_shift_percent": 2.02,
+  "scrambled_mean_abs_shift_percent": 2.16
+ },
+ "time": {
+  "shift_percent": {
+   "ATLAS 1st quarter": 0.0,
+   "ATLAS 2nd quarter": -2.5,
+   "ATLAS 3rd quarter": 0.5,
+   "ATLAS 4th quarter": 0.5,
+   "CMS 1st quarter": 0.25,
+   "CMS 2nd quarter": -4.5,
+   "CMS 3rd quarter": -4.5,
+   "CMS 4th quarter": 1.5
+  },
+  "highest_before": {
+   "mass_GeV": 127.8,
+   "S": 2.82
+  },
+  "highest_after": {
+   "mass_GeV": 348.2,
+   "S": 4.06
+  },
+  "scrambled_median_highest_after": 4.28,
+  "fraction_scrambled_as_high": 0.635,
+  "variance_gain": 1.62,
+  "scrambled_median_variance_gain": 2.22,
+  "fraction_scrambled_gain_as_large": 0.877,
+  "mean_abs_shift_percent": 1.78,
+  "scrambled_mean_abs_shift_percent": 2.03
+ },
+ "angle": {
+  "shift_percent": {
+   "ATLAS most sideways": -1.0,
+   "ATLAS second": -1.5,
+   "ATLAS third": 1.0,
+   "ATLAS most forward": 2.0,
+   "CMS most sideways": -4.0,
+   "CMS second": 2.0,
+   "CMS third": -4.0,
+   "CMS most forward": 1.0
+  },
+  "highest_before": {
+   "mass_GeV": 127.8,
+   "S": 2.86
+  },
+  "highest_after": {
+   "mass_GeV": 293.8,
+   "S": 4.3
+  },
+  "scrambled_median_highest_after": 3.74,
+  "fraction_scrambled_as_high": 0.207,
+  "variance_gain": 1.75,
+  "scrambled_median_variance_gain": 2.18,
+  "fraction_scrambled_gain_as_large": 0.802,
+  "mean_abs_shift_percent": 2.06,
+  "scrambled_mean_abs_shift_percent": 2.03
+ }
+}

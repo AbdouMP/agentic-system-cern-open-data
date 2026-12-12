@@ -1,0 +1,72 @@
+{
+ "ATLAS": {
+  "best_mass": 200.0,
+  "best_s": 1.5,
+  "q": 5.5,
+  "yield_": 31.4,
+  "at197": {
+   "best_s": 1.75,
+   "q": 3.8,
+   "z": 1.95,
+   "yield_": 31.0,
+   "s_interval": [
+    1.25,
+    3.0
+   ]
+  }
+ },
+ "CMS": {
+  "best_mass": 190.0,
+  "best_s": 1.25,
+  "q": 2.76,
+  "yield_": 10.0,
+  "at197": {
+   "best_s": 6.0,
+   "q": 1.5,
+   "z": 1.23,
+   "yield_": 27.4,
+   "s_interval": [
+    2.5,
+    12.0
+   ]
+  }
+ },
+ "common": {
+  "best_mass": 200.0,
+  "best_s": 1.75,
+  "q": 5.59,
+  "z_two_yields": 1.55,
+  "q_atlas": 5.37,
+  "q_cms": 0.23,
+  "yields": [
+   34.9,
+   3.8
+  ]
+ },
+ "shape_test": {
+  "mass": 200.0,
+  "s_atlas": 1.5,
+  "s_cms": 5.0,
+  "s_common": 1.75,
+  "dq": 1.34,
+  "p": 0.2473,
+  "z": 1.16
+ },
+ "mass_test": {
+  "m_atlas": 200.0,
+  "m_cms": 190.0,
+  "dq": 1.23,
+  "p": 0.267
+ },
+ "global": {
+  "score_max": 2.98,
+  "at_mass": 160.0,
+  "at_s": 2.0,
+  "toys": 300,
+  "p": 0.147,
+  "z": 1.05,
+  "median_max": 2.41,
+  "score_atlas": 2.49,
+  "score_cms": 1.68
+ }
+}

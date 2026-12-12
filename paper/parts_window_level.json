@@ -1,0 +1,272 @@
+{
+ "angle": {
+  "high": [
+   {
+    "from_GeV": 124,
+    "to_GeV": 129,
+    "rows_above": 8,
+    "rows": 8,
+    "cells_above": 37,
+    "cells": 48,
+    "percent": 2.8
+   },
+   {
+    "from_GeV": 195,
+    "to_GeV": 200,
+    "rows_above": 8,
+    "rows": 8,
+    "cells_above": 33,
+    "cells": 48,
+    "percent": 3.2
+   },
+   {
+    "from_GeV": 294,
+    "to_GeV": 299,
+    "rows_above": 5,
+    "rows": 8,
+    "cells_above": 31,
+    "cells": 48,
+    "percent": 6.7
+   },
+   {
+    "from_GeV": 337,
+    "to_GeV": 342,
+    "rows_above": 6,
+    "rows": 8,
+    "cells_above": 30,
+    "cells": 48,
+    "percent": 11.6
+   },
+   {
+    "from_GeV": 284,
+    "to_GeV": 289,
+    "rows_above": 8,
+    "rows": 8,
+    "cells_above": 30,
+    "cells": 48,
+    "percent": 9.6
+   },
+   {
+    "from_GeV": 346,
+    "to_GeV": 351,
+    "rows_above": 6,
+    "rows": 8,
+    "cells_above": 29,
+    "cells": 48,
+    "percent": 10.2
+   },
+   {
+    "from_GeV": 228,
+    "to_GeV": 233,
+    "rows_above": 5,
+    "rows": 8,
+    "cells_above": 29,
+    "cells": 48,
+    "percent": 3.3
+   }
+  ],
+  "low": [
+   {
+    "from_GeV": 117,
+    "to_GeV": 122,
+    "rows_above": 0,
+    "cells_above": 0,
+    "percent": -7.8
+   },
+   {
+    "from_GeV": 257,
+    "to_GeV": 262,
+    "rows_above": 1,
+    "cells_above": 13,
+    "percent": -6.4
+   },
+   {
+    "from_GeV": 209,
+    "to_GeV": 214,
+    "rows_above": 0,
+    "cells_above": 14,
+    "percent": -4.5
+   }
+  ]
+ },
+ "time": {
+  "high": [
+   {
+    "from_GeV": 124,
+    "to_GeV": 129,
+    "rows_above": 8,
+    "rows": 8,
+    "cells_above": 35,
+    "cells": 48,
+    "percent": 2.8
+   },
+   {
+    "from_GeV": 284,
+    "to_GeV": 289,
+    "rows_above": 8,
+    "rows": 8,
+    "cells_above": 34,
+    "cells": 48,
+    "percent": 9.6
+   },
+   {
+    "from_GeV": 196,
+    "to_GeV": 201,
+    "rows_above": 6,
+    "rows": 8,
+    "cells_above": 32,
+    "cells": 48,
+    "percent": 2.9
+   },
+   {
+    "from_GeV": 346,
+    "to_GeV": 351,
+    "rows_above": 5,
+    "rows": 8,
+    "cells_above": 30,
+    "cells": 48,
+    "percent": 10.2
+   },
+   {
+    "from_GeV": 335,
+    "to_GeV": 340,
+    "rows_above": 7,
+    "rows": 8,
+    "cells_above": 30,
+    "cells": 48,
+    "percent": 9.9
+   },
+   {
+    "from_GeV": 295,
+    "to_GeV": 300,
+    "rows_above": 7,
+    "rows": 8,
+    "cells_above": 30,
+    "cells": 48,
+    "percent": 7.2
+   },
+   {
+    "from_GeV": 190,
+    "to_GeV": 195,
+    "rows_above": 5,
+    "rows": 8,
+    "cells_above": 30,
+    "cells": 48,
+    "percent": 3.5
+   }
+  ],
+  "low": [
+   {
+    "from_GeV": 117,
+    "to_GeV": 122,
+    "rows_above": 0,
+    "cells_above": 0,
+    "percent": -7.8
+   },
+   {
+    "from_GeV": 128,
+    "to_GeV": 133,
+    "rows_above": 1,
+    "cells_above": 13,
+    "percent": -1.7
+   },
+   {
+    "from_GeV": 134,
+    "to_GeV": 139,
+    "rows_above": 3,
+    "cells_above": 14,
+    "percent": -1.9
+   }
+  ]
+ },
+ "pair momentum": {
+  "high": [
+   {
+    "from_GeV": 124,
+    "to_GeV": 129,
+    "rows_above": 13,
+    "rows": 16,
+    "cells_above": 68,
+    "cells": 96,
+    "percent": 2.8
+   },
+   {
+    "from_GeV": 190,
+    "to_GeV": 195,
+    "rows_above": 13,
+    "rows": 16,
+    "cells_above": 61,
+    "cells": 96,
+    "percent": 3.5
+   },
+   {
+    "from_GeV": 144,
+    "to_GeV": 149,
+    "rows_above": 10,
+    "rows": 16,
+    "cells_above": 60,
+    "cells": 96,
+    "percent": 1.4
+   },
+   {
+    "from_GeV": 346,
+    "to_GeV": 351,
+    "rows_above": 12,
+    "rows": 16,
+    "cells_above": 58,
+    "cells": 96,
+    "percent": 10.5
+   },
+   {
+    "from_GeV": 284,
+    "to_GeV": 289,
+    "rows_above": 12,
+    "rows": 16,
+    "cells_above": 58,
+    "cells": 96,
+    "percent": 9.4
+   },
+   {
+    "from_GeV": 196,
+    "to_GeV": 201,
+    "rows_above": 12,
+    "rows": 16,
+    "cells_above": 58,
+    "cells": 96,
+    "percent": 2.9
+   },
+   {
+    "from_GeV": 228,
+    "to_GeV": 233,
+    "rows_above": 10,
+    "rows": 16,
+    "cells_above": 56,
+    "cells": 96,
+    "percent": 3.2
+   }
+  ],
+  "low": [
+   {
+    "from_GeV": 116,
+    "to_GeV": 121,
+    "rows_above": 0,
+    "cells_above": 9,
+    "percent": -7.5
+   },
+   {
+    "from_GeV": 132,
+    "to_GeV": 137,
+    "rows_above": 6,
+    "cells_above": 31,
+    "percent": -2.2
+   },
+   {
+    "from_GeV": 207,
+    "to_GeV": 212,
+    "rows_above": 2,
+    "cells_above": 32,
+    "percent": -3.9
+   }
+  ]
+ }
+}

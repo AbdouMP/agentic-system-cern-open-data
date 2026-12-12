@@ -1,0 +1,158 @@
+{
+ "all pair momenta": {
+  "peaks": [
+   {
+    "mass_GeV": 125,
+    "ATLAS_sigma": 5.1,
+    "ATLAS_pairs": 1066,
+    "CMS_sigma": 5.47,
+    "CMS_pairs": 853,
+    "combined": 7.47
+   },
+   {
+    "mass_GeV": 198,
+    "ATLAS_sigma": 1.28,
+    "ATLAS_pairs": 135,
+    "CMS_sigma": 1.65,
+    "CMS_pairs": 114,
+    "combined": 2.07
+   },
+   {
+    "mass_GeV": 284,
+    "ATLAS_sigma": 0.4,
+    "ATLAS_pairs": 27,
+    "CMS_sigma": 1.65,
+    "CMS_pairs": 66,
+    "combined": 1.45
+   },
+   {
+    "mass_GeV": 160,
+    "ATLAS_sigma": 0.04,
+    "ATLAS_pairs": 6,
+    "CMS_sigma": 1.75,
+    "CMS_pairs": 169,
+    "combined": 1.27
+   },
+   {
+    "mass_GeV": 230,
+    "ATLAS_sigma": 0.46,
+    "ATLAS_pairs": 40,
+    "CMS_sigma": 1.1,
+    "CMS_pairs": 60,
+    "combined": 1.1
+   },
+   {
+    "mass_GeV": 381,
+    "ATLAS_sigma": 1.92,
+    "ATLAS_pairs": 97,
+    "CMS_sigma": -0.38,
+    "CMS_pairs": -10,
+    "combined": 1.09
+   },
+   {
+    "mass_GeV": 243,
+    "ATLAS_sigma": 0.23,
+    "ATLAS_pairs": 18,
+    "CMS_sigma": 1.08,
+    "CMS_pairs": 54,
+    "combined": 0.93
+   }
+  ],
+  "dips": [
+   {
+    "mass_GeV": 138,
+    "combined": -3.41
+   },
+   {
+    "mass_GeV": 210,
+    "combined": -2.31
+   },
+   {
+    "mass_GeV": 116,
+    "combined": -1.75
+   },
+   {
+    "mass_GeV": 174,
+    "combined": -1.57
+   }
+  ]
+ },
+ "below 5 GeV": {
+  "peaks": [
+   {
+    "mass_GeV": 195,
+    "ATLAS_sigma": 2.8,
+    "ATLAS_pairs": 67,
+    "CMS_sigma": 1.99,
+    "CMS_pairs": 31,
+    "combined": 3.39
+   },
+   {
+    "mass_GeV": 281,
+    "ATLAS_sigma": 1.53,
+    "ATLAS_pairs": 24,
+    "CMS_sigma": 1.6,
+    "CMS_pairs": 14,
+    "combined": 2.21
+   },
+   {
+    "mass_GeV": 161,
+    "ATLAS_sigma": 1.81,
+    "ATLAS_pairs": 58,
+    "CMS_sigma": 0.9,
+    "CMS_pairs": 18,
+    "combined": 1.92
+   },
+   {
+    "mass_GeV": 373,
+    "ATLAS_sigma": 0.36,
+    "ATLAS_pairs": 3,
+    "CMS_sigma": 1.94,
+    "CMS_pairs": 11,
+    "combined": 1.63
+   },
+   {
+    "mass_GeV": 120,
+    "ATLAS_sigma": 2.29,
+    "ATLAS_pairs": 127,
+    "CMS_sigma": -0.04,
+    "CMS_pairs": -2,
+    "combined": 1.59
+   },
+   {
+    "mass_GeV": 306,
+    "ATLAS_sigma": 1.15,
+    "ATLAS_pairs": 14,
+    "CMS_sigma": 1.07,
+    "CMS_pairs": 8,
+    "combined": 1.57
+   },
+   {
+    "mass_GeV": 231,
+    "ATLAS_sigma": 0.35,
+    "ATLAS_pairs": 6,
+    "CMS_sigma": 1.55,
+    "CMS_pairs": 18,
+    "combined": 1.34
+   }
+  ],
+  "dips": [
+   {
+    "mass_GeV": 185,
+    "combined": -4.37
+   },
+   {
+    "mass_GeV": 292,
+    "combined": -3.02
+   },
+   {
+    "mass_GeV": 213,
+    "combined": -2.82
+   },
+   {
+    "mass_GeV": 152,
+    "combined": -2.75
+   }
+  ]
+ }
+}

@@ -1,0 +1,345 @@
+{
+ "pseudo_experiments": 2000,
+ "higgs": {
+  "atlas": {
+   "pairs_in_fit_range": 228498,
+   "raw_mass_GeV": 125.0,
+   "raw_observed_pairs": 37308,
+   "raw_expected_pairs": 36290.4,
+   "raw_extra_pairs": 1017.6,
+   "raw_sigma": 5.34,
+   "fit_best_mass_GeV": 124.0,
+   "fit_pairs": 1296.6,
+   "fit_local_sigma": 5.73,
+   "fit_local_sigma_at_raw_mass": 5.63,
+   "noise_trials_as_large": 0,
+   "noise_p": 0.0,
+   "global_sigma": 3.29,
+   "global_is_lower_limit": true,
+   "halves": [
+    {
+     "observed_pairs": 20198,
+     "expected_pairs": 19421.9,
+     "sigma": 5.57
+    },
+    {
+     "observed_pairs": 17110,
+     "expected_pairs": 16868.5,
+     "sigma": 1.86
+    }
+   ],
+   "background_only_chi2_per_bin": 1.38
+  },
+  "cms16": {
+   "pairs_in_fit_range": 170869,
+   "raw_mass_GeV": 125.0,
+   "raw_observed_pairs": 20862,
+   "raw_expected_pairs": 20134.9,
+   "raw_extra_pairs": 727.1,
+   "raw_sigma": 5.12,
+   "fit_best_mass_GeV": 125.0,
+   "fit_pairs": 855.4,
+   "fit_local_sigma": 5.51,
+   "fit_local_sigma_at_raw_mass": 5.51,
+   "noise_trials_as_large": 1,
+   "noise_p": 0.0005,
+   "global_sigma": 3.29,
+   "global_is_lower_limit": false,
+   "halves": [
+    {
+     "observed_pairs": 10622,
+     "expected_pairs": 10121.5,
+     "sigma": 4.98
+    },
+    {
+     "observed_pairs": 10240,
+     "expected_pairs": 10012.1,
+     "sigma": 2.28
+    }
+   ],
+   "background_only_chi2_per_bin": 1.26
+  },
+  "cms12": {
+   "pairs_in_fit_range": 1672211,
+   "raw_mass_GeV": 125.0,
+   "raw_observed_pairs": 193592,
+   "raw_expected_pairs": 193174.7,
+   "raw_extra_pairs": 417.3,
+   "raw_sigma": 0.95,
+   "fit_best_mass_GeV": 130.0,
+   "fit_pairs": 976.6,
+   "fit_local_sigma": 2.26,
+   "fit_local_sigma_at_raw_mass": 1.76,
+   "noise_trials_as_large": 391,
+   "noise_p": 0.1955,
+   "global_sigma": 0.86,
+   "global_is_lower_limit": false,
+   "halves": [
+    {
+     "observed_pairs": 96754,
+     "expected_pairs": 96663.2,
+     "sigma": 0.29
+    },
+    {
+     "observed_pairs": 96838,
+     "expected_pairs": 96508.0,
+     "sigma": 1.06
+    }
+   ],
+   "background_only_chi2_per_bin": 1.15
+  },
+  "ATLAS + CMS 2016": {
+   "common_mass_GeV": 125.0,
+   "local_sigma": 7.88,
+   "noise_trials_as_large": 0,
+   "noise_p": 0.0,
+   "global_sigma": 3.29,
+   "global_is_lower_limit": true,
+   "profile": {
+    "110": 0.0,
+    "111": 0.0,
+    "112": 0.0,
+    "113": 0.0,
+    "114": 0.0,
+    "115": 0.0,
+    "116": 0.0,
+    "117": 0.0,
+    "118": 0.0,
+    "119": 0.0,
+    "120": 0.0,
+    "121": 1.17,
+    "122": 7.66,
+    "123": 25.1,
+    "124": 50.42,
+    "125": 62.08,
+    "126": 44.06,
+    "127": 14.84,
+    "128": 1.18,
+    "129": 0.0,
+    "130": 0.0,
+    "131": 0.0,
+    "132": 0.0,
+    "133": 0.19,
+    "134": 1.04,
+    "135": 0.56,
+    "136": 0.0,
+    "137": 0.0,
+    "138": 0.0,
+    "139": 0.0,
+    "140": 0.0
+   }
+  },
+  "all three samples": {
+   "common_mass_GeV": 125.0,
+   "local_sigma": 8.07,
+   "noise_trials_as_large": 0,
+   "noise_p": 0.0,
+   "global_sigma": 3.29,
+   "global_is_lower_limit": true,
+   "profile": {
+    "110": 0.0,
+    "111": 0.0,
+    "112": 0.0,
+    "113": 0.0,
+    "114": 0.0,
+    "115": 0.0,
+    "116": 0.19,
+    "117": 0.19,
+    "118": 0.0,
+    "119": 0.0,
+    "120": 0.0,
+    "121": 1.17,
+    "122": 7.66,
+    "123": 25.2,
+    "124": 52.13,
+    "125": 65.18,
+    "126": 46.57,
+    "127": 16.5,
+    "128": 3.03,
+    "129": 3.34,
+    "130": 5.11,
+    "131": 4.34,
+    "132": 1.41,
+    "133": 0.19,
+    "134": 1.04,
+    "135": 0.56,
+    "136": 0.0,
+    "137": 0.0,
+    "138": 0.0,
+    "139": 0.15,
+    "140": 0.07
+   }
+  }
+ },
+ "candidate": {
+  "atlas": {
+   "pairs_in_fit_range": 2990,
+   "raw_mass_GeV": 197.0,
+   "raw_observed_pairs": 479,
+   "raw_expected_pairs": 396.0,
+   "raw_extra_pairs": 83.0,
+   "raw_sigma": 4.17,
+   "fit_best_mass_GeV": 196.0,
+   "fit_pairs": 60.5,
+   "fit_local_sigma": 2.52,
+   "fit_local_sigma_at_raw_mass": 2.47,
+   "noise_trials_as_large": 126,
+   "noise_p": 0.063,
+   "global_sigma": 1.53,
+   "global_is_lower_limit": false,
+   "halves": [
+    {
+     "observed_pairs": 249,
+     "expected_pairs": 208.3,
+     "sigma": 2.82
+    },
+    {
+     "observed_pairs": 230,
+     "expected_pairs": 185.8,
+     "sigma": 3.24
+    }
+   ],
+   "background_only_chi2_per_bin": 0.98
+  },
+  "cms16": {
+   "pairs_in_fit_range": 1490,
+   "raw_mass_GeV": 197.0,
+   "raw_observed_pairs": 188,
+   "raw_expected_pairs": 133.6,
+   "raw_extra_pairs": 54.4,
+   "raw_sigma": 4.7,
+   "fit_best_mass_GeV": 195.0,
+   "fit_pairs": 31.4,
+   "fit_local_sigma": 2.22,
+   "fit_local_sigma_at_raw_mass": 2.13,
+   "noise_trials_as_large": 303,
+   "noise_p": 0.1515,
+   "global_sigma": 1.03,
+   "global_is_lower_limit": false,
+   "halves": [
+    {
+     "observed_pairs": 77,
+     "expected_pairs": 61.0,
+     "sigma": 2.05
+    },
+    {
+     "observed_pairs": 111,
+     "expected_pairs": 76.1,
+     "sigma": 4.01
+    }
+   ],
+   "background_only_chi2_per_bin": 1.32
+  },
+  "cms12": {
+   "pairs_in_fit_range": 8799,
+   "raw_mass_GeV": 193.0,
+   "raw_observed_pairs": 986,
+   "raw_expected_pairs": 925.1,
+   "raw_extra_pairs": 60.9,
+   "raw_sigma": 2.0,
+   "fit_best_mass_GeV": 192.0,
+   "fit_pairs": 51.1,
+   "fit_local_sigma": 1.51,
+   "fit_local_sigma_at_raw_mass": 1.35,
+   "noise_trials_as_large": 1047,
+   "noise_p": 0.5235,
+   "global_sigma": -0.06,
+   "global_is_lower_limit": false,
+   "halves": [
+    {
+     "observed_pairs": 517,
+     "expected_pairs": 448.3,
+     "sigma": 3.25
+    },
+    {
+     "observed_pairs": 469,
+     "expected_pairs": 475.9,
+     "sigma": -0.32
+    }
+   ],
+   "background_only_chi2_per_bin": 0.73
+  },
+  "ATLAS + CMS 2016": {
+   "common_mass_GeV": 196.0,
+   "local_sigma": 3.35,
+   "noise_trials_as_large": 39,
+   "noise_p": 0.0195,
+   "global_sigma": 2.06,
+   "global_is_lower_limit": false,
+   "profile": {
+    "180": 0.5,
+    "181": 0.0,
+    "182": 0.0,
+    "183": 0.0,
+    "184": 0.0,
+    "185": 0.0,
+    "186": 0.0,
+    "187": 0.0,
+    "188": 0.0,
+    "189": 0.04,
+    "190": 0.6,
+    "191": 1.95,
+    "192": 4.42,
+    "193": 7.24,
+    "194": 9.61,
+    "195": 10.96,
+    "196": 11.2,
+    "197": 10.61,
+    "198": 9.48,
+    "199": 7.9,
+    "200": 5.91,
+    "201": 3.71,
+    "202": 1.76,
+    "203": 0.58,
+    "204": 0.13,
+    "205": 0.0,
+    "206": 0.0,
+    "207": 0.0,
+    "208": 0.0,
+    "209": 0.0,
+    "210": 0.0
+   }
+  },
+  "all three samples": {
+   "common_mass_GeV": 196.0,
+   "local_sigma": 3.35,
+   "noise_trials_as_large": 75,
+   "noise_p": 0.0375,
+   "global_sigma": 1.78,
+   "global_is_lower_limit": false,
+   "profile": {
+    "180": 0.5,
+    "181": 0.0,
+    "182": 0.0,
+    "183": 0.0,
+    "184": 0.0,
+    "185": 0.0,
+    "186": 0.02,
+    "187": 0.3,
+    "188": 0.76,
+    "189": 1.32,
+    "190": 2.4,
+    "191": 4.15,
+    "192": 6.7,
+    "193": 9.07,
+    "194": 10.57,
+    "195": 11.16,
+    "196": 11.2,
+    "197": 10.61,
+    "198": 9.48,
+    "199": 7.9,
+    "200": 5.91,
+    "201": 3.71,
+    "202": 1.76,
+    "203": 0.58,
+    "204": 0.13,
+    "205": 0.0,
+    "206": 0.0,
+    "207": 0.0,
+    "208": 0.0,
+    "209": 0.0,
+    "210": 0.0
+   }
+  }
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "Higgs 122-128": {
+  "observed": 60,
+  "expected": 26.8,
+  "sigma": 5.65
+ },
+ "190-201": {
+  "observed": 112,
+  "expected": 90.5,
+  "sigma": 1.74
+ },
+ "192-197": {
+  "observed": 49,
+  "expected": 47.5,
+  "sigma": 0.2
+ },
+ "275-283": {
+  "observed": 31,
+  "expected": 29.4,
+  "sigma": 0.26
+ }
+}

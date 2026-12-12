@@ -1,0 +1,141 @@
+{
+ "two photons, ATLAS 2016, below 5 GeV": {
+  "sigma_190_201": 3.22,
+  "spread_elsewhere": 0.85,
+  "calibrated_sigma": 3.22
+ },
+ "two photons, ATLAS 2016, 5 to 20 GeV": {
+  "sigma_190_201": 0.46,
+  "spread_elsewhere": 1.86,
+  "calibrated_sigma": 0.25
+ },
+ "two photons, ATLAS 2016, above 20 GeV": {
+  "sigma_190_201": 3.86,
+  "spread_elsewhere": 1.46,
+  "calibrated_sigma": 2.65
+ },
+ "two photons, CMS 2016, below 5 GeV": {
+  "sigma_190_201": 3.12,
+  "spread_elsewhere": 1.65,
+  "calibrated_sigma": 1.9
+ },
+ "two photons, CMS 2016, 5 to 20 GeV": {
+  "sigma_190_201": 0.96,
+  "spread_elsewhere": 1.51,
+  "calibrated_sigma": 0.64
+ },
+ "two photons, CMS 2016, above 20 GeV": {
+  "sigma_190_201": -0.43,
+  "spread_elsewhere": 0.44,
+  "calibrated_sigma": -0.43
+ },
+ "two photons, ATLAS 2015, below 5 GeV": {
+  "sigma_190_201": -0.54,
+  "spread_elsewhere": 0.72,
+  "calibrated_sigma": -0.54
+ },
+ "two photons, ATLAS 2015, 5 to 20 GeV": {
+  "sigma_190_201": -0.64,
+  "spread_elsewhere": 1.31,
+  "calibrated_sigma": -0.49
+ },
+ "two photons, ATLAS 2015, above 20 GeV": {
+  "sigma_190_201": -0.97,
+  "spread_elsewhere": 0.82,
+  "calibrated_sigma": -0.97
+ },
+ "two photons, CMS 2015, below 5 GeV": {
+  "sigma_190_201": -0.98,
+  "spread_elsewhere": 0.83,
+  "calibrated_sigma": -0.98
+ },
+ "two photons, CMS 2015, 5 to 20 GeV": {
+  "sigma_190_201": 3.41,
+  "spread_elsewhere": 1.21,
+  "calibrated_sigma": 2.82
+ },
+ "two photons, CMS 2015, above 20 GeV": {
+  "sigma_190_201": 1.37,
+  "spread_elsewhere": 1.08,
+  "calibrated_sigma": 1.27
+ },
+ "two photons, CMS 2012 B-D, below 5 GeV": {
+  "sigma_190_201": -0.02,
+  "spread_elsewhere": 0.74,
+  "calibrated_sigma": -0.02
+ },
+ "two photons, CMS 2012 B-D, 5 to 20 GeV": {
+  "sigma_190_201": 0.12,
+  "spread_elsewhere": 0.95,
+  "calibrated_sigma": 0.12
+ },
+ "two photons, CMS 2012 B-D, above 20 GeV": {
+  "sigma_190_201": -0.7,
+  "spread_elsewhere": 1.24,
+  "calibrated_sigma": -0.57
+ },
+ "two photons, CMS 2012 A, below 5 GeV": {
+  "sigma_190_201": -2.8,
+  "spread_elsewhere": 1.58,
+  "calibrated_sigma": -1.77
+ },
+ "two photons, CMS 2012 A, 5 to 20 GeV": {
+  "sigma_190_201": -1.09,
+  "spread_elsewhere": 0.86,
+  "calibrated_sigma": -1.09
+ },
+ "two photons, CMS 2012 A, above 20 GeV": {
+  "sigma_190_201": -1.24,
+  "spread_elsewhere": 0.96,
+  "calibrated_sigma": -1.24
+ },
+ "two photons, CMS 2011, below 5 GeV": {
+  "sigma_190_201": -0.21,
+  "spread_elsewhere": 1.06,
+  "calibrated_sigma": -0.2
+ },
+ "two photons, CMS 2011, 5 to 20 GeV": {
+  "sigma_190_201": -1.13,
+  "spread_elsewhere": 0.95,
+  "calibrated_sigma": -1.13
+ },
+ "two photons, CMS 2011, above 20 GeV": {
+  "sigma_190_201": 3.39,
+  "spread_elsewhere": 1.02,
+  "calibrated_sigma": 3.31
+ },
+ "electron pairs, ATLAS": {
+  "sigma_190_201": 2.33,
+  "spread_elsewhere": 1.68,
+  "calibrated_sigma": 1.38
+ },
+ "muon pairs, ATLAS": {
+  "sigma_190_201": 0.45,
+  "spread_elsewhere": 1.33,
+  "calibrated_sigma": 0.34
+ },
+ "electron pairs, CMS": {
+  "sigma_190_201": -0.07,
+  "spread_elsewhere": 1.77,
+  "calibrated_sigma": -0.04
+ },
+ "muon pairs, CMS": {
+  "sigma_190_201": 3.37,
+  "spread_elsewhere": 1.89,
+  "calibrated_sigma": 1.78
+ },
+ "Z boson + photon, CMS": {
+  "sigma_190_201": -0.39,
+  "spread_elsewhere": 1.69,
+  "calibrated_sigma": -0.23
+ },
+ "four leptons, ATLAS": {
+  "sigma_190_201": 1.37,
+  "spread_elsewhere": 1.21,
+  "calibrated_sigma": 1.13
+ },
+ "combination": {
+  "all": 2.14,
+  "without_discovery": 1.2
+ }
+}

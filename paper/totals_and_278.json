@@ -1,0 +1,667 @@
+{
+ "cms12_files": 4847,
+ "cms12_events": 73031403,
+ "cms12_file_list": "cms12_files_for_paper_20261209_0814.txt",
+ "tables": {
+  "below 5 GeV": {
+   "ATLAS, 2015 and 2016": {
+    "193 GeV, 0-5 GeV": [
+     477,
+     452.5,
+     1.15
+    ],
+    "195 GeV, 0-5 GeV": [
+     474,
+     425.7,
+     2.34
+    ],
+    "197 GeV, 0-5 GeV": [
+     479,
+     394.3,
+     4.26
+    ],
+    "278 GeV, 0-5 GeV": [
+     149,
+     116.2,
+     3.05
+    ]
+   },
+   "CMS at 13 TeV, 2015 and 2016": {
+    "193 GeV, 0-5 GeV": [
+     213,
+     182.0,
+     2.3
+    ],
+    "195 GeV, 0-5 GeV": [
+     201,
+     174.4,
+     2.01
+    ],
+    "197 GeV, 0-5 GeV": [
+     206,
+     156.6,
+     3.95
+    ],
+    "278 GeV, 0-5 GeV": [
+     69,
+     50.3,
+     2.63
+    ]
+   },
+   "CMS 2012 alone": {
+    "193 GeV, 0-5 GeV": [
+     1172,
+     1120.9,
+     1.53
+    ],
+    "195 GeV, 0-5 GeV": [
+     1087,
+     1071.3,
+     0.48
+    ],
+    "197 GeV, 0-5 GeV": [
+     1037,
+     1027.3,
+     0.3
+    ],
+    "278 GeV, 0-5 GeV": [
+     213,
+     180.6,
+     2.41
+    ]
+   },
+   "CMS, 2012, 2015 and 2016": {
+    "193 GeV, 0-5 GeV": [
+     1385,
+     1302.8,
+     2.28
+    ],
+    "195 GeV, 0-5 GeV": [
+     1288,
+     1245.7,
+     1.2
+    ],
+    "197 GeV, 0-5 GeV": [
+     1243,
+     1183.9,
+     1.72
+    ],
+    "278 GeV, 0-5 GeV": [
+     282,
+     230.9,
+     3.36
+    ]
+   },
+   "ATLAS and CMS at 13 TeV": {
+    "193 GeV, 0-5 GeV": [
+     690,
+     634.5,
+     2.2
+    ],
+    "195 GeV, 0-5 GeV": [
+     675,
+     600.1,
+     3.06
+    ],
+    "197 GeV, 0-5 GeV": [
+     685,
+     550.9,
+     5.71
+    ],
+    "278 GeV, 0-5 GeV": [
+     218,
+     166.5,
+     3.99
+    ]
+   },
+   "All samples": {
+    "193 GeV, 0-5 GeV": [
+     1862,
+     1755.4,
+     2.55
+    ],
+    "195 GeV, 0-5 GeV": [
+     1762,
+     1671.4,
+     2.22
+    ],
+    "197 GeV, 0-5 GeV": [
+     1722,
+     1578.2,
+     3.62
+    ],
+    "278 GeV, 0-5 GeV": [
+     431,
+     347.1,
+     4.5
+    ]
+   }
+  },
+  "split at 3 GeV": {
+   "ATLAS, 2015 and 2016": {
+    "197 GeV, 0-3 GeV": [
+     212,
+     157.0,
+     4.39
+    ],
+    "197 GeV, 3-5 GeV": [
+     267,
+     238.8,
+     1.83
+    ],
+    "278 GeV, 0-3 GeV": [
+     54,
+     49.6,
+     0.62
+    ],
+    "278 GeV, 3-5 GeV": [
+     95,
+     67.4,
+     3.36
+    ]
+   },
+   "CMS at 13 TeV, 2015 and 2016": {
+    "197 GeV, 0-3 GeV": [
+     73,
+     72.1,
+     0.11
+    ],
+    "197 GeV, 3-5 GeV": [
+     133,
+     87.0,
+     4.93
+    ],
+    "278 GeV, 0-3 GeV": [
+     33,
+     21.9,
+     2.38
+    ],
+    "278 GeV, 3-5 GeV": [
+     36,
+     28.0,
+     1.5
+    ]
+   },
+   "CMS 2012 alone": {
+    "197 GeV, 0-3 GeV": [
+     386,
+     384.9,
+     0.06
+    ],
+    "197 GeV, 3-5 GeV": [
+     651,
+     642.6,
+     0.33
+    ],
+    "278 GeV, 0-3 GeV": [
+     81,
+     71.3,
+     1.15
+    ],
+    "278 GeV, 3-5 GeV": [
+     132,
+     111.6,
+     1.93
+    ]
+   },
+   "CMS, 2012, 2015 and 2016": {
+    "197 GeV, 0-3 GeV": [
+     459,
+     457.0,
+     0.09
+    ],
+    "197 GeV, 3-5 GeV": [
+     784,
+     729.5,
+     2.02
+    ],
+    "278 GeV, 0-3 GeV": [
+     114,
+     93.1,
+     2.16
+    ],
+    "278 GeV, 3-5 GeV": [
+     168,
+     139.6,
+     2.4
+    ]
+   },
+   "ATLAS and CMS at 13 TeV": {
+    "197 GeV, 0-3 GeV": [
+     285,
+     229.1,
+     3.69
+    ],
+    "197 GeV, 3-5 GeV": [
+     400,
+     325.7,
+     4.11
+    ],
+    "278 GeV, 0-3 GeV": [
+     87,
+     71.5,
+     1.84
+    ],
+    "278 GeV, 3-5 GeV": [
+     131,
+     95.5,
+     3.64
+    ]
+   },
+   "All samples": {
+    "197 GeV, 0-3 GeV": [
+     671,
+     614.0,
+     2.3
+    ],
+    "197 GeV, 3-5 GeV": [
+     1051,
+     968.3,
+     2.66
+    ],
+    "278 GeV, 0-3 GeV": [
+     168,
+     142.7,
+     2.11
+    ],
+    "278 GeV, 3-5 GeV": [
+     263,
+     207.0,
+     3.89
+    ]
+   }
+  },
+  "all momenta": {
+   "ATLAS, 2015 and 2016": {
+    "193 GeV, 0-all GeV": [
+     9398,
+     9081.3,
+     3.32
+    ],
+    "195 GeV, 0-all GeV": [
+     9118,
+     8771.7,
+     3.7
+    ],
+    "197 GeV, 0-all GeV": [
+     8780,
+     8512.8,
+     2.9
+    ],
+    "278 GeV, 0-all GeV": [
+     2757,
+     2771.4,
+     -0.27
+    ]
+   },
+   "CMS at 13 TeV, 2015 and 2016": {
+    "193 GeV, 0-all GeV": [
+     4710,
+     4757.2,
+     -0.68
+    ],
+    "195 GeV, 0-all GeV": [
+     4612,
+     4546.1,
+     0.98
+    ],
+    "197 GeV, 0-all GeV": [
+     4480,
+     4360.4,
+     1.81
+    ],
+    "278 GeV, 0-all GeV": [
+     1234,
+     1272.0,
+     -1.07
+    ]
+   },
+   "CMS 2012 alone": {
+    "193 GeV, 0-all GeV": [
+     39186,
+     39307.1,
+     -0.61
+    ],
+    "195 GeV, 0-all GeV": [
+     37719,
+     37643.9,
+     0.39
+    ],
+    "197 GeV, 0-all GeV": [
+     36337,
+     36144.9,
+     1.01
+    ],
+    "278 GeV, 0-all GeV": [
+     9428,
+     9374.9,
+     0.55
+    ]
+   },
+   "CMS, 2012, 2015 and 2016": {
+    "193 GeV, 0-all GeV": [
+     43896,
+     44064.3,
+     -0.8
+    ],
+    "195 GeV, 0-all GeV": [
+     42331,
+     42190.0,
+     0.69
+    ],
+    "197 GeV, 0-all GeV": [
+     40817,
+     40505.3,
+     1.55
+    ],
+    "278 GeV, 0-all GeV": [
+     10662,
+     10646.9,
+     0.15
+    ]
+   },
+   "ATLAS and CMS at 13 TeV": {
+    "193 GeV, 0-all GeV": [
+     14108,
+     13838.5,
+     2.29
+    ],
+    "195 GeV, 0-all GeV": [
+     13730,
+     13317.8,
+     3.57
+    ],
+    "197 GeV, 0-all GeV": [
+     13260,
+     12873.2,
+     3.41
+    ],
+    "278 GeV, 0-all GeV": [
+     3991,
+     4043.4,
+     -0.82
+    ]
+   },
+   "All samples": {
+    "193 GeV, 0-all GeV": [
+     53294,
+     53145.6,
+     0.64
+    ],
+    "195 GeV, 0-all GeV": [
+     51449,
+     50961.7,
+     2.16
+    ],
+    "197 GeV, 0-all GeV": [
+     49597,
+     49018.1,
+     2.61
+    ],
+    "278 GeV, 0-all GeV": [
+     13419,
+     13418.3,
+     0.01
+    ]
+   }
+  }
+ },
+ "ranking": {
+  "ATLAS and CMS at 13 TeV": [
+   {
+    "mass_GeV": 197,
+    "sigma": 5.5,
+    "observed_pairs": 704,
+    "expected_pairs": 572.4
+   },
+   {
+    "mass_GeV": 278,
+    "sigma": 3.99,
+    "observed_pairs": 218,
+    "expected_pairs": 166.5
+   },
+   {
+    "mass_GeV": 163,
+    "sigma": 3.18,
+    "observed_pairs": 1303,
+    "expected_pairs": 1193.0
+   },
+   {
+    "mass_GeV": 373,
+    "sigma": 2.23,
+    "observed_pairs": 65,
+    "expected_pairs": 49.3
+   },
+   {
+    "mass_GeV": 234,
+    "sigma": 1.97,
+    "observed_pairs": 326,
+    "expected_pairs": 292.3
+   },
+   {
+    "mass_GeV": 145,
+    "sigma": 1.92,
+    "observed_pairs": 2002,
+    "expected_pairs": 1917.9
+   }
+  ],
+  "CMS, 2012, 2015 and 2016": [
+   {
+    "mass_GeV": 161,
+    "sigma": 3.63,
+    "observed_pairs": 3406,
+    "expected_pairs": 3200.8
+   },
+   {
+    "mass_GeV": 278,
+    "sigma": 3.36,
+    "observed_pairs": 282,
+    "expected_pairs": 230.9
+   },
+   {
+    "mass_GeV": 140,
+    "sigma": 3.19,
+    "observed_pairs": 6778,
+    "expected_pairs": 6520.6
+   },
+   {
+    "mass_GeV": 375,
+    "sigma": 2.66,
+    "observed_pairs": 82,
+    "expected_pairs": 61.2
+   },
+   {
+    "mass_GeV": 193,
+    "sigma": 2.34,
+    "observed_pairs": 1407,
+    "expected_pairs": 1321.9
+   },
+   {
+    "mass_GeV": 313,
+    "sigma": 2.17,
+    "observed_pairs": 161,
+    "expected_pairs": 135.8
+   }
+  ],
+  "CMS 2012 alone": [
+   {
+    "mass_GeV": 161,
+    "sigma": 3.79,
+    "observed_pairs": 2983,
+    "expected_pairs": 2783.1
+   },
+   {
+    "mass_GeV": 140,
+    "sigma": 3.65,
+    "observed_pairs": 6016,
+    "expected_pairs": 5739.4
+   },
+   {
+    "mass_GeV": 275,
+    "sigma": 2.78,
+    "observed_pairs": 229,
+    "expected_pairs": 190.6
+   },
+   {
+    "mass_GeV": 313,
+    "sigma": 2.21,
+    "observed_pairs": 123,
+    "expected_pairs": 100.8
+   },
+   {
+    "mass_GeV": 190,
+    "sigma": 1.99,
+    "observed_pairs": 1269,
+    "expected_pairs": 1200.1
+   },
+   {
+    "mass_GeV": 336,
+    "sigma": 1.95,
+    "observed_pairs": 98,
+    "expected_pairs": 80.5
+   }
+  ],
+  "All samples": [
+   {
+    "mass_GeV": 278,
+    "sigma": 4.5,
+    "observed_pairs": 431,
+    "expected_pairs": 347.1
+   },
+   {
+    "mass_GeV": 161,
+    "sigma": 3.81,
+    "observed_pairs": 4307,
+    "expected_pairs": 4064.2
+   },
+   {
+    "mass_GeV": 197,
+    "sigma": 3.53,
+    "observed_pairs": 1741,
+    "expected_pairs": 1599.7
+   },
+   {
+    "mass_GeV": 140,
+    "sigma": 3.53,
+    "observed_pairs": 8294,
+    "expected_pairs": 7978.8
+   },
+   {
+    "mass_GeV": 313,
+    "sigma": 2.17,
+    "observed_pairs": 246,
+    "expected_pairs": 214.2
+   },
+   {
+    "mass_GeV": 375,
+    "sigma": 2.09,
+    "observed_pairs": 119,
+    "expected_pairs": 98.3
+   }
+  ]
+ },
+ "repetition": {
+  "three_large_above_2_sigma": [
+   278
+  ],
+  "four_of_five_above_1p5": [
+   278,
+   280
+  ],
+  "five_of_five_above_1p5": []
+ },
+ "278": {
+  "ATLAS 2015": {
+   "observed_pairs": 10,
+   "expected_pairs": 12.2,
+   "sigma": -0.63,
+   "tight_observed_pairs": 8,
+   "tight_expected_pairs": 8.7,
+   "tight_sigma": -0.24
+  },
+  "ATLAS 2016": {
+   "observed_pairs": 139,
+   "expected_pairs": 104.0,
+   "sigma": 3.43,
+   "tight_observed_pairs": 107,
+   "tight_expected_pairs": 84.9,
+   "tight_sigma": 2.4
+  },
+  "CMS 2015": {
+   "observed_pairs": 8,
+   "expected_pairs": 4.1,
+   "sigma": 1.92,
+   "tight_observed_pairs": 5,
+   "tight_expected_pairs": 2.9,
+   "tight_sigma": 1.25
+  },
+  "CMS 2016 all runs": {
+   "observed_pairs": 61,
+   "expected_pairs": 46.2,
+   "sigma": 2.18,
+   "tight_observed_pairs": 46,
+   "tight_expected_pairs": 33.2,
+   "tight_sigma": 2.22
+  },
+  "CMS 2012": {
+   "observed_pairs": 213,
+   "expected_pairs": 180.6,
+   "sigma": 2.41,
+   "tight_observed_pairs": 136,
+   "tight_expected_pairs": 107.9,
+   "tight_sigma": 2.7
+  }
+ },
+ "2012 electron matching": {
+  "files": 2552,
+  "no photon matches an electron": {
+   "observed_pairs": 22,
+   "expected_pairs": 10.4,
+   "sigma": 3.59
+  },
+  "one matches": {
+   "observed_pairs": 7,
+   "expected_pairs": 7.5,
+   "sigma": -0.19
+  },
+  "both match": {
+   "observed_pairs": 29,
+   "expected_pairs": 23.0,
+   "sigma": 1.25
+  }
+ },
+ "2012 bands 278": {
+  "below 5 GeV": {
+   "observed_pairs": 213,
+   "expected_pairs": 180.6,
+   "sigma": 2.41,
+   "fit_pairs": 30.4,
+   "fit_sigma": 1.96
+  },
+  "5-10 GeV": {
+   "observed_pairs": 463,
+   "expected_pairs": 436.2,
+   "sigma": 1.29,
+   "fit_pairs": 25.6,
+   "fit_sigma": 1.1
+  },
+  "10-20 GeV": {
+   "observed_pairs": 1271,
+   "expected_pairs": 1232.8,
+   "sigma": 1.09,
+   "fit_pairs": 23.1,
+   "fit_sigma": 0.59
+  },
+  "total below 20 GeV": {
+   "observed_pairs": 1947,
+   "expected_pairs": 1846.7,
+   "sigma": 2.33,
+   "fit_pairs": 79.4,
+   "fit_sigma": 1.65
+  }
+ },
+ "278 fit CMS 2016 all runs": {
+  "fit_pairs": 13.3,
+  "fit_sigma": 1.67
+ }
+}

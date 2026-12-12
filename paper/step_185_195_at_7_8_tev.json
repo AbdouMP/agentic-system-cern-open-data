@@ -1,0 +1,258 @@
+{
+ "ATLAS 2016, below 5 GeV": {
+  "183-188": {
+   "observed": 200,
+   "expected": 235.6,
+   "sigma": -2.32,
+   "bins_above": 0,
+   "bins": 6
+  },
+  "192-201": {
+   "observed": 349,
+   "expected": 301.0,
+   "sigma": 2.76,
+   "bins_above": 8,
+   "bins": 10
+  }
+ },
+ "ATLAS 2016, 5 to 20 GeV": {
+  "183-188": {
+   "observed": 1305,
+   "expected": 1298.8,
+   "sigma": 0.17,
+   "bins_above": 3,
+   "bins": 6
+  },
+  "192-201": {
+   "observed": 1652,
+   "expected": 1658.3,
+   "sigma": -0.16,
+   "bins_above": 5,
+   "bins": 10
+  }
+ },
+ "CMS 2016, below 5 GeV": {
+  "183-188": {
+   "observed": 121,
+   "expected": 150.0,
+   "sigma": -2.37,
+   "bins_above": 1,
+   "bins": 6
+  },
+  "192-201": {
+   "observed": 216,
+   "expected": 191.3,
+   "sigma": 1.78,
+   "bins_above": 9,
+   "bins": 10
+  }
+ },
+ "CMS 2016, 5 to 20 GeV": {
+  "183-188": {
+   "observed": 900,
+   "expected": 876.8,
+   "sigma": 0.78,
+   "bins_above": 4,
+   "bins": 6
+  },
+  "192-201": {
+   "observed": 1120,
+   "expected": 1083.5,
+   "sigma": 1.11,
+   "bins_above": 7,
+   "bins": 10
+  }
+ },
+ "CMS 2012 B-D (5981 files), below 5 GeV": {
+  "183-188": {
+   "observed": 1137,
+   "expected": 1118.2,
+   "sigma": 0.56,
+   "bins_above": 4,
+   "bins": 6
+  },
+  "192-201": {
+   "observed": 1350,
+   "expected": 1334.9,
+   "sigma": 0.41,
+   "bins_above": 6,
+   "bins": 10
+  }
+ },
+ "CMS 2012 B-D (5981 files), 5 to 20 GeV": {
+  "183-188": {
+   "observed": 10104,
+   "expected": 9979.6,
+   "sigma": 1.25,
+   "bins_above": 4,
+   "bins": 6
+  },
+  "192-201": {
+   "observed": 11890,
+   "expected": 11819.9,
+   "sigma": 0.64,
+   "bins_above": 7,
+   "bins": 10
+  }
+ },
+ "CMS 2012 A (506 files), below 5 GeV": {
+  "183-188": {
+   "observed": 182,
+   "expected": 170.1,
+   "sigma": 0.91,
+   "bins_above": 4,
+   "bins": 6
+  },
+  "192-201": {
+   "observed": 194,
+   "expected": 205.3,
+   "sigma": -0.79,
+   "bins_above": 2,
+   "bins": 10
+  }
+ },
+ "CMS 2012 A (506 files), 5 to 20 GeV": {
+  "183-188": {
+   "observed": 1798,
+   "expected": 1794.8,
+   "sigma": 0.07,
+   "bins_above": 3,
+   "bins": 6
+  },
+  "192-201": {
+   "observed": 2108,
+   "expected": 2141.7,
+   "sigma": -0.73,
+   "bins_above": 5,
+   "bins": 10
+  }
+ },
+ "CMS 2011 (1812 files), below 5 GeV": {
+  "183-188": {
+   "observed": 419,
+   "expected": 412.1,
+   "sigma": 0.34,
+   "bins_above": 3,
+   "bins": 6
+  },
+  "192-201": {
+   "observed": 517,
+   "expected": 495.7,
+   "sigma": 0.96,
+   "bins_above": 8,
+   "bins": 10
+  }
+ },
+ "CMS 2011 (1812 files), 5 to 20 GeV": {
+  "183-188": {
+   "observed": 4162,
+   "expected": 4186.6,
+   "sigma": -0.38,
+   "bins_above": 3,
+   "bins": 6
+  },
+  "192-201": {
+   "observed": 5024,
+   "expected": 5046.8,
+   "sigma": -0.32,
+   "bins_above": 3,
+   "bins": 10
+  }
+ },
+ "CMS 2012 B-D (4243 files), photons only, below 5 GeV": {
+  "183-188": {
+   "observed": 63,
+   "expected": 70.2,
+   "sigma": -0.86,
+   "bins_above": 3,
+   "bins": 6
+  },
+  "192-201": {
+   "observed": 81,
+   "expected": 85.7,
+   "sigma": -0.51,
+   "bins_above": 4,
+   "bins": 10
+  }
+ },
+ "CMS 2012 B-D (4243 files), photons only, 5 to 20 GeV": {
+  "183-188": {
+   "observed": 401,
+   "expected": 397.6,
+   "sigma": 0.17,
+   "bins_above": 4,
+   "bins": 6
+  },
+  "192-201": {
+   "observed": 484,
+   "expected": 479.9,
+   "sigma": 0.19,
+   "bins_above": 4,
+   "bins": 10
+  }
+ },
+ "CMS 2012 A (389 files), photons only, below 5 GeV": {
+  "183-188": {
+   "observed": 3,
+   "expected": 3.9,
+   "sigma": -0.45,
+   "bins_above": 3,
+   "bins": 6
+  },
+  "192-201": {
+   "observed": 5,
+   "expected": 5.0,
+   "sigma": -0.01,
+   "bins_above": 4,
+   "bins": 10
+  }
+ },
+ "CMS 2012 A (389 files), photons only, 5 to 20 GeV": {
+  "183-188": {
+   "observed": 22,
+   "expected": 20.5,
+   "sigma": 0.32,
+   "bins_above": 3,
+   "bins": 6
+  },
+  "192-201": {
+   "observed": 23,
+   "expected": 24.8,
+   "sigma": -0.37,
+   "bins_above": 5,
+   "bins": 10
+  }
+ },
+ "CMS 2011 (968 files), photons only, below 5 GeV": {
+  "183-188": {
+   "observed": 5,
+   "expected": 5.9,
+   "sigma": -0.36,
+   "bins_above": 3,
+   "bins": 6
+  },
+  "192-201": {
+   "observed": 4,
+   "expected": 7.1,
+   "sigma": -1.17,
+   "bins_above": 4,
+   "bins": 10
+  }
+ },
+ "CMS 2011 (968 files), photons only, 5 to 20 GeV": {
+  "183-188": {
+   "observed": 33,
+   "expected": 32.8,
+   "sigma": 0.03,
+   "bins_above": 3,
+   "bins": 6
+  },
+  "192-201": {
+   "observed": 42,
+   "expected": 39.8,
+   "sigma": 0.35,
+   "bins_above": 5,
+   "bins": 10
+  }
+ }
+}

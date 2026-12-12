@@ -1,0 +1,2192 @@
+{
+ "files": 133,
+ "events": 164185704,
+ "certified_pairs": 316865,
+ "result": {
+  "below 5 GeV": {
+   "photon + photon": {
+    "270 GeV": {
+     "observed_pairs": 56,
+     "expected_pairs": 48.0,
+     "sigma": 1.16
+    },
+    "271 GeV": {
+     "observed_pairs": 56,
+     "expected_pairs": 46.7,
+     "sigma": 1.37
+    },
+    "272 GeV": {
+     "observed_pairs": 58,
+     "expected_pairs": 44.0,
+     "sigma": 2.11
+    },
+    "273 GeV": {
+     "observed_pairs": 56,
+     "expected_pairs": 44.6,
+     "sigma": 1.71
+    },
+    "274 GeV": {
+     "observed_pairs": 57,
+     "expected_pairs": 43.3,
+     "sigma": 2.08
+    },
+    "275 GeV": {
+     "observed_pairs": 51,
+     "expected_pairs": 45.7,
+     "sigma": 0.78
+    },
+    "276 GeV": {
+     "observed_pairs": 52,
+     "expected_pairs": 44.8,
+     "sigma": 1.07
+    },
+    "277 GeV": {
+     "observed_pairs": 53,
+     "expected_pairs": 44.2,
+     "sigma": 1.33
+    },
+    "278 GeV": {
+     "observed_pairs": 57,
+     "expected_pairs": 41.1,
+     "sigma": 2.49
+    },
+    "279 GeV": {
+     "observed_pairs": 53,
+     "expected_pairs": 42.2,
+     "sigma": 1.65
+    },
+    "280 GeV": {
+     "observed_pairs": 54,
+     "expected_pairs": 42.1,
+     "sigma": 1.83
+    },
+    "281 GeV": {
+     "observed_pairs": 50,
+     "expected_pairs": 44.3,
+     "sigma": 0.86
+    },
+    "282 GeV": {
+     "observed_pairs": 45,
+     "expected_pairs": 46.1,
+     "sigma": -0.16
+    },
+    "283 GeV": {
+     "observed_pairs": 46,
+     "expected_pairs": 44.5,
+     "sigma": 0.23
+    },
+    "284 GeV": {
+     "observed_pairs": 44,
+     "expected_pairs": 44.5,
+     "sigma": -0.07
+    },
+    "285 GeV": {
+     "observed_pairs": 42,
+     "expected_pairs": 44.4,
+     "sigma": -0.35
+    },
+    "286 GeV": {
+     "observed_pairs": 38,
+     "expected_pairs": 46.1,
+     "sigma": -1.19
+    }
+   },
+   "photon + electron": {
+    "270 GeV": {
+     "observed_pairs": 14,
+     "expected_pairs": 9.9,
+     "sigma": 1.3
+    },
+    "271 GeV": {
+     "observed_pairs": 15,
+     "expected_pairs": 9.1,
+     "sigma": 1.94
+    },
+    "272 GeV": {
+     "observed_pairs": 10,
+     "expected_pairs": 11.8,
+     "sigma": -0.53
+    },
+    "273 GeV": {
+     "observed_pairs": 11,
+     "expected_pairs": 10.6,
+     "sigma": 0.13
+    },
+    "274 GeV": {
+     "observed_pairs": 11,
+     "expected_pairs": 10.3,
+     "sigma": 0.22
+    },
+    "275 GeV": {
+     "observed_pairs": 10,
+     "expected_pairs": 10.8,
+     "sigma": -0.25
+    },
+    "276 GeV": {
+     "observed_pairs": 8,
+     "expected_pairs": 11.1,
+     "sigma": -0.94
+    },
+    "277 GeV": {
+     "observed_pairs": 9,
+     "expected_pairs": 9.3,
+     "sigma": -0.11
+    },
+    "278 GeV": {
+     "observed_pairs": 10,
+     "expected_pairs": 8.7,
+     "sigma": 0.44
+    },
+    "279 GeV": {
+     "observed_pairs": 8,
+     "expected_pairs": 9.3,
+     "sigma": -0.44
+    },
+    "280 GeV": {
+     "observed_pairs": 7,
+     "expected_pairs": 9.7,
+     "sigma": -0.86
+    },
+    "281 GeV": {
+     "observed_pairs": 7,
+     "expected_pairs": 10.0,
+     "sigma": -0.96
+    },
+    "282 GeV": {
+     "observed_pairs": 7,
+     "expected_pairs": 9.3,
+     "sigma": -0.76
+    },
+    "283 GeV": {
+     "observed_pairs": 8,
+     "expected_pairs": 8.7,
+     "sigma": -0.22
+    },
+    "284 GeV": {
+     "observed_pairs": 7,
+     "expected_pairs": 9.3,
+     "sigma": -0.76
+    },
+    "285 GeV": {
+     "observed_pairs": 7,
+     "expected_pairs": 9.3,
+     "sigma": -0.77
+    },
+    "286 GeV": {
+     "observed_pairs": 7,
+     "expected_pairs": 9.3,
+     "sigma": -0.75
+    }
+   },
+   "electron + electron": {
+    "270 GeV": {
+     "observed_pairs": 56,
+     "expected_pairs": 76.2,
+     "sigma": -2.31
+    },
+    "271 GeV": {
+     "observed_pairs": 54,
+     "expected_pairs": 78.1,
+     "sigma": -2.73
+    },
+    "272 GeV": {
+     "observed_pairs": 57,
+     "expected_pairs": 71.5,
+     "sigma": -1.71
+    },
+    "273 GeV": {
+     "observed_pairs": 62,
+     "expected_pairs": 66.6,
+     "sigma": -0.56
+    },
+    "274 GeV": {
+     "observed_pairs": 63,
+     "expected_pairs": 63.2,
+     "sigma": -0.03
+    },
+    "275 GeV": {
+     "observed_pairs": 63,
+     "expected_pairs": 60.7,
+     "sigma": 0.29
+    },
+    "276 GeV": {
+     "observed_pairs": 64,
+     "expected_pairs": 59.1,
+     "sigma": 0.64
+    },
+    "277 GeV": {
+     "observed_pairs": 63,
+     "expected_pairs": 59.0,
+     "sigma": 0.52
+    },
+    "278 GeV": {
+     "observed_pairs": 60,
+     "expected_pairs": 59.6,
+     "sigma": 0.05
+    },
+    "279 GeV": {
+     "observed_pairs": 59,
+     "expected_pairs": 59.4,
+     "sigma": -0.05
+    },
+    "280 GeV": {
+     "observed_pairs": 60,
+     "expected_pairs": 58.4,
+     "sigma": 0.2
+    },
+    "281 GeV": {
+     "observed_pairs": 58,
+     "expected_pairs": 55.7,
+     "sigma": 0.31
+    },
+    "282 GeV": {
+     "observed_pairs": 61,
+     "expected_pairs": 51.8,
+     "sigma": 1.27
+    },
+    "283 GeV": {
+     "observed_pairs": 59,
+     "expected_pairs": 50.3,
+     "sigma": 1.23
+    },
+    "284 GeV": {
+     "observed_pairs": 56,
+     "expected_pairs": 48.6,
+     "sigma": 1.06
+    },
+    "285 GeV": {
+     "observed_pairs": 57,
+     "expected_pairs": 46.1,
+     "sigma": 1.6
+    },
+    "286 GeV": {
+     "observed_pairs": 55,
+     "expected_pairs": 45.2,
+     "sigma": 1.46
+    }
+   },
+   "with an in-between candidate": {
+    "270 GeV": {
+     "observed_pairs": 35,
+     "expected_pairs": 36.6,
+     "sigma": -0.27
+    },
+    "271 GeV": {
+     "observed_pairs": 35,
+     "expected_pairs": 35.0,
+     "sigma": -0.0
+    },
+    "272 GeV": {
+     "observed_pairs": 31,
+     "expected_pairs": 36.7,
+     "sigma": -0.94
+    },
+    "273 GeV": {
+     "observed_pairs": 32,
+     "expected_pairs": 35.2,
+     "sigma": -0.54
+    },
+    "274 GeV": {
+     "observed_pairs": 35,
+     "expected_pairs": 32.6,
+     "sigma": 0.41
+    },
+    "275 GeV": {
+     "observed_pairs": 32,
+     "expected_pairs": 34.8,
+     "sigma": -0.47
+    },
+    "276 GeV": {
+     "observed_pairs": 34,
+     "expected_pairs": 33.2,
+     "sigma": 0.14
+    },
+    "277 GeV": {
+     "observed_pairs": 31,
+     "expected_pairs": 33.9,
+     "sigma": -0.5
+    },
+    "278 GeV": {
+     "observed_pairs": 31,
+     "expected_pairs": 32.6,
+     "sigma": -0.28
+    },
+    "279 GeV": {
+     "observed_pairs": 33,
+     "expected_pairs": 31.2,
+     "sigma": 0.32
+    },
+    "280 GeV": {
+     "observed_pairs": 33,
+     "expected_pairs": 29.1,
+     "sigma": 0.72
+    },
+    "281 GeV": {
+     "observed_pairs": 36,
+     "expected_pairs": 27.3,
+     "sigma": 1.66
+    },
+    "282 GeV": {
+     "observed_pairs": 36,
+     "expected_pairs": 26.0,
+     "sigma": 1.97
+    },
+    "283 GeV": {
+     "observed_pairs": 35,
+     "expected_pairs": 26.6,
+     "sigma": 1.64
+    },
+    "284 GeV": {
+     "observed_pairs": 33,
+     "expected_pairs": 27.7,
+     "sigma": 1.01
+    },
+    "285 GeV": {
+     "observed_pairs": 32,
+     "expected_pairs": 28.0,
+     "sigma": 0.75
+    },
+    "286 GeV": {
+     "observed_pairs": 31,
+     "expected_pairs": 28.2,
+     "sigma": 0.53
+    }
+   },
+   "all types": {
+    "270 GeV": {
+     "observed_pairs": 161,
+     "expected_pairs": 171.1,
+     "sigma": -0.77
+    },
+    "271 GeV": {
+     "observed_pairs": 160,
+     "expected_pairs": 168.6,
+     "sigma": -0.66
+    },
+    "272 GeV": {
+     "observed_pairs": 156,
+     "expected_pairs": 166.3,
+     "sigma": -0.8
+    },
+    "273 GeV": {
+     "observed_pairs": 161,
+     "expected_pairs": 159.3,
+     "sigma": 0.13
+    },
+    "274 GeV": {
+     "observed_pairs": 166,
+     "expected_pairs": 149.0,
+     "sigma": 1.39
+    },
+    "275 GeV": {
+     "observed_pairs": 156,
+     "expected_pairs": 151.8,
+     "sigma": 0.34
+    },
+    "276 GeV": {
+     "observed_pairs": 158,
+     "expected_pairs": 147.5,
+     "sigma": 0.87
+    },
+    "277 GeV": {
+     "observed_pairs": 156,
+     "expected_pairs": 144.3,
+     "sigma": 0.97
+    },
+    "278 GeV": {
+     "observed_pairs": 158,
+     "expected_pairs": 139.9,
+     "sigma": 1.53
+    },
+    "279 GeV": {
+     "observed_pairs": 153,
+     "expected_pairs": 140.8,
+     "sigma": 1.03
+    },
+    "280 GeV": {
+     "observed_pairs": 154,
+     "expected_pairs": 138.3,
+     "sigma": 1.34
+    },
+    "281 GeV": {
+     "observed_pairs": 151,
+     "expected_pairs": 136.1,
+     "sigma": 1.27
+    },
+    "282 GeV": {
+     "observed_pairs": 149,
+     "expected_pairs": 134.2,
+     "sigma": 1.28
+    },
+    "283 GeV": {
+     "observed_pairs": 148,
+     "expected_pairs": 131.1,
+     "sigma": 1.47
+    },
+    "284 GeV": {
+     "observed_pairs": 140,
+     "expected_pairs": 129.9,
+     "sigma": 0.88
+    },
+    "285 GeV": {
+     "observed_pairs": 138,
+     "expected_pairs": 126.5,
+     "sigma": 1.02
+    },
+    "286 GeV": {
+     "observed_pairs": 131,
+     "expected_pairs": 127.0,
+     "sigma": 0.36
+    }
+   }
+  },
+  "below 3 GeV": {
+   "photon + photon": {
+    "270 GeV": {
+     "observed_pairs": 25,
+     "expected_pairs": 21.9,
+     "sigma": 0.66
+    },
+    "271 GeV": {
+     "observed_pairs": 26,
+     "expected_pairs": 20.7,
+     "sigma": 1.16
+    },
+    "272 GeV": {
+     "observed_pairs": 27,
+     "expected_pairs": 19.9,
+     "sigma": 1.58
+    },
+    "273 GeV": {
+     "observed_pairs": 27,
+     "expected_pairs": 20.5,
+     "sigma": 1.44
+    },
+    "274 GeV": {
+     "observed_pairs": 26,
+     "expected_pairs": 20.8,
+     "sigma": 1.14
+    },
+    "275 GeV": {
+     "observed_pairs": 24,
+     "expected_pairs": 21.9,
+     "sigma": 0.45
+    },
+    "276 GeV": {
+     "observed_pairs": 22,
+     "expected_pairs": 22.4,
+     "sigma": -0.09
+    },
+    "277 GeV": {
+     "observed_pairs": 23,
+     "expected_pairs": 21.0,
+     "sigma": 0.44
+    },
+    "278 GeV": {
+     "observed_pairs": 27,
+     "expected_pairs": 18.1,
+     "sigma": 2.1
+    },
+    "279 GeV": {
+     "observed_pairs": 26,
+     "expected_pairs": 18.9,
+     "sigma": 1.62
+    },
+    "280 GeV": {
+     "observed_pairs": 26,
+     "expected_pairs": 18.4,
+     "sigma": 1.76
+    },
+    "281 GeV": {
+     "observed_pairs": 23,
+     "expected_pairs": 20.2,
+     "sigma": 0.62
+    },
+    "282 GeV": {
+     "observed_pairs": 21,
+     "expected_pairs": 21.5,
+     "sigma": -0.11
+    },
+    "283 GeV": {
+     "observed_pairs": 21,
+     "expected_pairs": 21.0,
+     "sigma": 0.0
+    },
+    "284 GeV": {
+     "observed_pairs": 19,
+     "expected_pairs": 21.6,
+     "sigma": -0.56
+    },
+    "285 GeV": {
+     "observed_pairs": 17,
+     "expected_pairs": 21.8,
+     "sigma": -1.02
+    },
+    "286 GeV": {
+     "observed_pairs": 15,
+     "expected_pairs": 21.9,
+     "sigma": -1.48
+    }
+   },
+   "photon + electron": {
+    "270 GeV": {
+     "observed_pairs": 4,
+     "expected_pairs": 2.1,
+     "sigma": 1.3
+    },
+    "271 GeV": {
+     "observed_pairs": 4,
+     "expected_pairs": 1.9,
+     "sigma": 1.55
+    },
+    "272 GeV": {
+     "observed_pairs": 3,
+     "expected_pairs": 2.7,
+     "sigma": 0.2
+    },
+    "273 GeV": {
+     "observed_pairs": 4,
+     "expected_pairs": 1.8,
+     "sigma": 1.61
+    },
+    "274 GeV": {
+     "observed_pairs": 4,
+     "expected_pairs": 1.8,
+     "sigma": 1.63
+    },
+    "275 GeV": {
+     "observed_pairs": 4,
+     "expected_pairs": 1.6,
+     "sigma": 1.85
+    },
+    "276 GeV": {
+     "observed_pairs": 3,
+     "expected_pairs": 3.0,
+     "sigma": -0.02
+    },
+    "277 GeV": {
+     "observed_pairs": 3,
+     "expected_pairs": 1.6,
+     "sigma": 1.12
+    },
+    "278 GeV": {
+     "observed_pairs": 3,
+     "expected_pairs": 1.6,
+     "sigma": 1.07
+    },
+    "279 GeV": {
+     "observed_pairs": 2,
+     "expected_pairs": 1.9,
+     "sigma": 0.04
+    },
+    "280 GeV": {
+     "observed_pairs": 2,
+     "expected_pairs": 1.9,
+     "sigma": 0.06
+    },
+    "281 GeV": {
+     "observed_pairs": 2,
+     "expected_pairs": 2.1,
+     "sigma": -0.08
+    },
+    "282 GeV": {
+     "observed_pairs": 2,
+     "expected_pairs": 2.1,
+     "sigma": -0.05
+    },
+    "283 GeV": {
+     "observed_pairs": 2,
+     "expected_pairs": 2.0,
+     "sigma": 0.0
+    },
+    "284 GeV": {
+     "observed_pairs": 2,
+     "expected_pairs": 1.9,
+     "sigma": 0.1
+    },
+    "285 GeV": {
+     "observed_pairs": 2,
+     "expected_pairs": 2.0,
+     "sigma": 0.03
+    },
+    "286 GeV": {
+     "observed_pairs": 2,
+     "expected_pairs": 1.9,
+     "sigma": 0.05
+    }
+   },
+   "electron + electron": {
+    "270 GeV": {
+     "observed_pairs": 27,
+     "expected_pairs": 32.7,
+     "sigma": -1.0
+    },
+    "271 GeV": {
+     "observed_pairs": 29,
+     "expected_pairs": 31.2,
+     "sigma": -0.4
+    },
+    "272 GeV": {
+     "observed_pairs": 29,
+     "expected_pairs": 30.9,
+     "sigma": -0.34
+    },
+    "273 GeV": {
+     "observed_pairs": 30,
+     "expected_pairs": 29.0,
+     "sigma": 0.19
+    },
+    "274 GeV": {
+     "observed_pairs": 28,
+     "expected_pairs": 29.6,
+     "sigma": -0.3
+    },
+    "275 GeV": {
+     "observed_pairs": 30,
+     "expected_pairs": 27.0,
+     "sigma": 0.58
+    },
+    "276 GeV": {
+     "observed_pairs": 31,
+     "expected_pairs": 25.7,
+     "sigma": 1.04
+    },
+    "277 GeV": {
+     "observed_pairs": 29,
+     "expected_pairs": 26.8,
+     "sigma": 0.43
+    },
+    "278 GeV": {
+     "observed_pairs": 26,
+     "expected_pairs": 27.6,
+     "sigma": -0.3
+    },
+    "279 GeV": {
+     "observed_pairs": 26,
+     "expected_pairs": 26.0,
+     "sigma": 0.0
+    },
+    "280 GeV": {
+     "observed_pairs": 25,
+     "expected_pairs": 27.1,
+     "sigma": -0.41
+    },
+    "281 GeV": {
+     "observed_pairs": 24,
+     "expected_pairs": 25.9,
+     "sigma": -0.38
+    },
+    "282 GeV": {
+     "observed_pairs": 25,
+     "expected_pairs": 24.2,
+     "sigma": 0.17
+    },
+    "283 GeV": {
+     "observed_pairs": 24,
+     "expected_pairs": 23.9,
+     "sigma": 0.03
+    },
+    "284 GeV": {
+     "observed_pairs": 22,
+     "expected_pairs": 23.6,
+     "sigma": -0.33
+    },
+    "285 GeV": {
+     "observed_pairs": 23,
+     "expected_pairs": 22.2,
+     "sigma": 0.18
+    },
+    "286 GeV": {
+     "observed_pairs": 24,
+     "expected_pairs": 20.0,
+     "sigma": 0.88
+    }
+   },
+   "with an in-between candidate": {
+    "270 GeV": {
+     "observed_pairs": 10,
+     "expected_pairs": 11.8,
+     "sigma": -0.52
+    },
+    "271 GeV": {
+     "observed_pairs": 9,
+     "expected_pairs": 12.2,
+     "sigma": -0.91
+    },
+    "272 GeV": {
+     "observed_pairs": 9,
+     "expected_pairs": 12.3,
+     "sigma": -0.94
+    },
+    "273 GeV": {
+     "observed_pairs": 10,
+     "expected_pairs": 11.9,
+     "sigma": -0.55
+    },
+    "274 GeV": {
+     "observed_pairs": 9,
+     "expected_pairs": 11.6,
+     "sigma": -0.76
+    },
+    "275 GeV": {
+     "observed_pairs": 10,
+     "expected_pairs": 11.5,
+     "sigma": -0.43
+    },
+    "276 GeV": {
+     "observed_pairs": 10,
+     "expected_pairs": 10.9,
+     "sigma": -0.27
+    },
+    "277 GeV": {
+     "observed_pairs": 9,
+     "expected_pairs": 10.7,
+     "sigma": -0.51
+    },
+    "278 GeV": {
+     "observed_pairs": 10,
+     "expected_pairs": 10.5,
+     "sigma": -0.16
+    },
+    "279 GeV": {
+     "observed_pairs": 8,
+     "expected_pairs": 10.8,
+     "sigma": -0.86
+    },
+    "280 GeV": {
+     "observed_pairs": 7,
+     "expected_pairs": 11.6,
+     "sigma": -1.36
+    },
+    "281 GeV": {
+     "observed_pairs": 6,
+     "expected_pairs": 11.6,
+     "sigma": -1.65
+    },
+    "282 GeV": {
+     "observed_pairs": 7,
+     "expected_pairs": 11.2,
+     "sigma": -1.25
+    },
+    "283 GeV": {
+     "observed_pairs": 8,
+     "expected_pairs": 10.7,
+     "sigma": -0.84
+    },
+    "284 GeV": {
+     "observed_pairs": 8,
+     "expected_pairs": 11.0,
+     "sigma": -0.89
+    },
+    "285 GeV": {
+     "observed_pairs": 8,
+     "expected_pairs": 11.1,
+     "sigma": -0.94
+    },
+    "286 GeV": {
+     "observed_pairs": 7,
+     "expected_pairs": 10.9,
+     "sigma": -1.19
+    }
+   },
+   "all types": {
+    "270 GeV": {
+     "observed_pairs": 66,
+     "expected_pairs": 68.0,
+     "sigma": -0.24
+    },
+    "271 GeV": {
+     "observed_pairs": 68,
+     "expected_pairs": 65.9,
+     "sigma": 0.26
+    },
+    "272 GeV": {
+     "observed_pairs": 68,
+     "expected_pairs": 65.4,
+     "sigma": 0.32
+    },
+    "273 GeV": {
+     "observed_pairs": 71,
+     "expected_pairs": 62.9,
+     "sigma": 1.03
+    },
+    "274 GeV": {
+     "observed_pairs": 67,
+     "expected_pairs": 62.9,
+     "sigma": 0.51
+    },
+    "275 GeV": {
+     "observed_pairs": 68,
+     "expected_pairs": 60.8,
+     "sigma": 0.92
+    },
+    "276 GeV": {
+     "observed_pairs": 66,
+     "expected_pairs": 60.5,
+     "sigma": 0.71
+    },
+    "277 GeV": {
+     "observed_pairs": 64,
+     "expected_pairs": 60.0,
+     "sigma": 0.52
+    },
+    "278 GeV": {
+     "observed_pairs": 66,
+     "expected_pairs": 58.0,
+     "sigma": 1.05
+    },
+    "279 GeV": {
+     "observed_pairs": 62,
+     "expected_pairs": 57.9,
+     "sigma": 0.54
+    },
+    "280 GeV": {
+     "observed_pairs": 60,
+     "expected_pairs": 57.8,
+     "sigma": 0.29
+    },
+    "281 GeV": {
+     "observed_pairs": 55,
+     "expected_pairs": 59.1,
+     "sigma": -0.53
+    },
+    "282 GeV": {
+     "observed_pairs": 55,
+     "expected_pairs": 58.2,
+     "sigma": -0.42
+    },
+    "283 GeV": {
+     "observed_pairs": 55,
+     "expected_pairs": 56.3,
+     "sigma": -0.17
+    },
+    "284 GeV": {
+     "observed_pairs": 51,
+     "expected_pairs": 57.3,
+     "sigma": -0.84
+    },
+    "285 GeV": {
+     "observed_pairs": 50,
+     "expected_pairs": 55.3,
+     "sigma": -0.72
+    },
+    "286 GeV": {
+     "observed_pairs": 48,
+     "expected_pairs": 54.7,
+     "sigma": -0.9
+    }
+   }
+  },
+  "3-5 GeV": {
+   "photon + photon": {
+    "270 GeV": {
+     "observed_pairs": 31,
+     "expected_pairs": 26.6,
+     "sigma": 0.86
+    },
+    "271 GeV": {
+     "observed_pairs": 30,
+     "expected_pairs": 26.2,
+     "sigma": 0.75
+    },
+    "272 GeV": {
+     "observed_pairs": 31,
+     "expected_pairs": 24.5,
+     "sigma": 1.31
+    },
+    "273 GeV": {
+     "observed_pairs": 29,
+     "expected_pairs": 24.6,
+     "sigma": 0.89
+    },
+    "274 GeV": {
+     "observed_pairs": 31,
+     "expected_pairs": 23.2,
+     "sigma": 1.63
+    },
+    "275 GeV": {
+     "observed_pairs": 27,
+     "expected_pairs": 24.8,
+     "sigma": 0.44
+    },
+    "276 GeV": {
+     "observed_pairs": 30,
+     "expected_pairs": 23.1,
+     "sigma": 1.43
+    },
+    "277 GeV": {
+     "observed_pairs": 30,
+     "expected_pairs": 22.4,
+     "sigma": 1.6
+    },
+    "278 GeV": {
+     "observed_pairs": 30,
+     "expected_pairs": 22.3,
+     "sigma": 1.63
+    },
+    "279 GeV": {
+     "observed_pairs": 27,
+     "expected_pairs": 23.8,
+     "sigma": 0.65
+    },
+    "280 GeV": {
+     "observed_pairs": 28,
+     "expected_pairs": 23.8,
+     "sigma": 0.87
+    },
+    "281 GeV": {
+     "observed_pairs": 27,
+     "expected_pairs": 24.1,
+     "sigma": 0.59
+    },
+    "282 GeV": {
+     "observed_pairs": 24,
+     "expected_pairs": 25.3,
+     "sigma": -0.25
+    },
+    "283 GeV": {
+     "observed_pairs": 25,
+     "expected_pairs": 24.1,
+     "sigma": 0.19
+    },
+    "284 GeV": {
+     "observed_pairs": 25,
+     "expected_pairs": 23.1,
+     "sigma": 0.4
+    },
+    "285 GeV": {
+     "observed_pairs": 25,
+     "expected_pairs": 22.3,
+     "sigma": 0.57
+    },
+    "286 GeV": {
+     "observed_pairs": 23,
+     "expected_pairs": 23.6,
+     "sigma": -0.13
+    }
+   },
+   "photon + electron": {
+    "270 GeV": {
+     "observed_pairs": 10,
+     "expected_pairs": 8.0,
+     "sigma": 0.72
+    },
+    "271 GeV": {
+     "observed_pairs": 11,
+     "expected_pairs": 7.2,
+     "sigma": 1.41
+    },
+    "272 GeV": {
+     "observed_pairs": 7,
+     "expected_pairs": 9.1,
+     "sigma": -0.71
+    },
+    "273 GeV": {
+     "observed_pairs": 7,
+     "expected_pairs": 8.9,
+     "sigma": -0.63
+    },
+    "274 GeV": {
+     "observed_pairs": 7,
+     "expected_pairs": 8.5,
+     "sigma": -0.51
+    },
+    "275 GeV": {
+     "observed_pairs": 6,
+     "expected_pairs": 9.1,
+     "sigma": -1.02
+    },
+    "276 GeV": {
+     "observed_pairs": 5,
+     "expected_pairs": 9.4,
+     "sigma": -1.43
+    },
+    "277 GeV": {
+     "observed_pairs": 6,
+     "expected_pairs": 7.9,
+     "sigma": -0.69
+    },
+    "278 GeV": {
+     "observed_pairs": 7,
+     "expected_pairs": 7.1,
+     "sigma": -0.05
+    },
+    "279 GeV": {
+     "observed_pairs": 6,
+     "expected_pairs": 7.4,
+     "sigma": -0.53
+    },
+    "280 GeV": {
+     "observed_pairs": 5,
+     "expected_pairs": 7.8,
+     "sigma": -1.01
+    },
+    "281 GeV": {
+     "observed_pairs": 5,
+     "expected_pairs": 7.8,
+     "sigma": -1.0
+    },
+    "282 GeV": {
+     "observed_pairs": 5,
+     "expected_pairs": 7.5,
+     "sigma": -0.93
+    },
+    "283 GeV": {
+     "observed_pairs": 6,
+     "expected_pairs": 7.0,
+     "sigma": -0.38
+    },
+    "284 GeV": {
+     "observed_pairs": 5,
+     "expected_pairs": 7.7,
+     "sigma": -0.98
+    },
+    "285 GeV": {
+     "observed_pairs": 5,
+     "expected_pairs": 7.5,
+     "sigma": -0.91
+    },
+    "286 GeV": {
+     "observed_pairs": 5,
+     "expected_pairs": 7.4,
+     "sigma": -0.88
+    }
+   },
+   "electron + electron": {
+    "270 GeV": {
+     "observed_pairs": 29,
+     "expected_pairs": 43.9,
+     "sigma": -2.25
+    },
+    "271 GeV": {
+     "observed_pairs": 25,
+     "expected_pairs": 46.9,
+     "sigma": -3.2
+    },
+    "272 GeV": {
+     "observed_pairs": 28,
+     "expected_pairs": 40.5,
+     "sigma": -1.97
+    },
+    "273 GeV": {
+     "observed_pairs": 32,
+     "expected_pairs": 37.4,
+     "sigma": -0.89
+    },
+    "274 GeV": {
+     "observed_pairs": 35,
+     "expected_pairs": 34.3,
+     "sigma": 0.12
+    },
+    "275 GeV": {
+     "observed_pairs": 33,
+     "expected_pairs": 34.3,
+     "sigma": -0.23
+    },
+    "276 GeV": {
+     "observed_pairs": 33,
+     "expected_pairs": 33.8,
+     "sigma": -0.14
+    },
+    "277 GeV": {
+     "observed_pairs": 34,
+     "expected_pairs": 32.7,
+     "sigma": 0.22
+    },
+    "278 GeV": {
+     "observed_pairs": 34,
+     "expected_pairs": 32.1,
+     "sigma": 0.34
+    },
+    "279 GeV": {
+     "observed_pairs": 33,
+     "expected_pairs": 32.4,
+     "sigma": 0.1
+    },
+    "280 GeV": {
+     "observed_pairs": 35,
+     "expected_pairs": 30.8,
+     "sigma": 0.76
+    },
+    "281 GeV": {
+     "observed_pairs": 34,
+     "expected_pairs": 30.0,
+     "sigma": 0.73
+    },
+    "282 GeV": {
+     "observed_pairs": 36,
+     "expected_pairs": 28.0,
+     "sigma": 1.5
+    },
+    "283 GeV": {
+     "observed_pairs": 35,
+     "expected_pairs": 27.1,
+     "sigma": 1.51
+    },
+    "284 GeV": {
+     "observed_pairs": 34,
+     "expected_pairs": 26.3,
+     "sigma": 1.5
+    },
+    "285 GeV": {
+     "observed_pairs": 34,
+     "expected_pairs": 25.6,
+     "sigma": 1.66
+    },
+    "286 GeV": {
+     "observed_pairs": 31,
+     "expected_pairs": 24.8,
+     "sigma": 1.24
+    }
+   },
+   "with an in-between candidate": {
+    "270 GeV": {
+     "observed_pairs": 25,
+     "expected_pairs": 24.8,
+     "sigma": 0.05
+    },
+    "271 GeV": {
+     "observed_pairs": 26,
+     "expected_pairs": 22.8,
+     "sigma": 0.67
+    },
+    "272 GeV": {
+     "observed_pairs": 22,
+     "expected_pairs": 24.4,
+     "sigma": -0.48
+    },
+    "273 GeV": {
+     "observed_pairs": 22,
+     "expected_pairs": 24.5,
+     "sigma": -0.5
+    },
+    "274 GeV": {
+     "observed_pairs": 26,
+     "expected_pairs": 22.3,
+     "sigma": 0.79
+    },
+    "275 GeV": {
+     "observed_pairs": 22,
+     "expected_pairs": 24.1,
+     "sigma": -0.42
+    },
+    "276 GeV": {
+     "observed_pairs": 24,
+     "expected_pairs": 21.9,
+     "sigma": 0.44
+    },
+    "277 GeV": {
+     "observed_pairs": 22,
+     "expected_pairs": 22.7,
+     "sigma": -0.14
+    },
+    "278 GeV": {
+     "observed_pairs": 21,
+     "expected_pairs": 22.5,
+     "sigma": -0.32
+    },
+    "279 GeV": {
+     "observed_pairs": 25,
+     "expected_pairs": 19.6,
+     "sigma": 1.21
+    },
+    "280 GeV": {
+     "observed_pairs": 26,
+     "expected_pairs": 17.9,
+     "sigma": 1.92
+    },
+    "281 GeV": {
+     "observed_pairs": 30,
+     "expected_pairs": 15.9,
+     "sigma": 3.54
+    },
+    "282 GeV": {
+     "observed_pairs": 29,
+     "expected_pairs": 16.0,
+     "sigma": 3.26
+    },
+    "283 GeV": {
+     "observed_pairs": 27,
+     "expected_pairs": 17.1,
+     "sigma": 2.41
+    },
+    "284 GeV": {
+     "observed_pairs": 25,
+     "expected_pairs": 16.8,
+     "sigma": 1.99
+    },
+    "285 GeV": {
+     "observed_pairs": 24,
+     "expected_pairs": 17.4,
+     "sigma": 1.59
+    },
+    "286 GeV": {
+     "observed_pairs": 24,
+     "expected_pairs": 17.5,
+     "sigma": 1.56
+    }
+   },
+   "all types": {
+    "270 GeV": {
+     "observed_pairs": 95,
+     "expected_pairs": 103.2,
+     "sigma": -0.8
+    },
+    "271 GeV": {
+     "observed_pairs": 92,
+     "expected_pairs": 102.8,
+     "sigma": -1.07
+    },
+    "272 GeV": {
+     "observed_pairs": 88,
+     "expected_pairs": 101.4,
+     "sigma": -1.33
+    },
+    "273 GeV": {
+     "observed_pairs": 90,
+     "expected_pairs": 99.0,
+     "sigma": -0.9
+    },
+    "274 GeV": {
+     "observed_pairs": 99,
+     "expected_pairs": 86.6,
+     "sigma": 1.33
+    },
+    "275 GeV": {
+     "observed_pairs": 88,
+     "expected_pairs": 91.5,
+     "sigma": -0.37
+    },
+    "276 GeV": {
+     "observed_pairs": 92,
+     "expected_pairs": 87.4,
+     "sigma": 0.49
+    },
+    "277 GeV": {
+     "observed_pairs": 92,
+     "expected_pairs": 84.8,
+     "sigma": 0.78
+    },
+    "278 GeV": {
+     "observed_pairs": 92,
+     "expected_pairs": 82.5,
+     "sigma": 1.05
+    },
+    "279 GeV": {
+     "observed_pairs": 91,
+     "expected_pairs": 82.6,
+     "sigma": 0.93
+    },
+    "280 GeV": {
+     "observed_pairs": 94,
+     "expected_pairs": 79.9,
+     "sigma": 1.58
+    },
+    "281 GeV": {
+     "observed_pairs": 96,
+     "expected_pairs": 77.3,
+     "sigma": 2.13
+    },
+    "282 GeV": {
+     "observed_pairs": 94,
+     "expected_pairs": 76.6,
+     "sigma": 1.99
+    },
+    "283 GeV": {
+     "observed_pairs": 93,
+     "expected_pairs": 75.1,
+     "sigma": 2.07
+    },
+    "284 GeV": {
+     "observed_pairs": 89,
+     "expected_pairs": 73.5,
+     "sigma": 1.8
+    },
+    "285 GeV": {
+     "observed_pairs": 88,
+     "expected_pairs": 72.1,
+     "sigma": 1.87
+    },
+    "286 GeV": {
+     "observed_pairs": 83,
+     "expected_pairs": 72.7,
+     "sigma": 1.21
+    }
+   }
+  },
+  "5-10 GeV": {
+   "photon + photon": {
+    "270 GeV": {
+     "observed_pairs": 87,
+     "expected_pairs": 93.0,
+     "sigma": -0.63
+    },
+    "271 GeV": {
+     "observed_pairs": 88,
+     "expected_pairs": 86.8,
+     "sigma": 0.13
+    },
+    "272 GeV": {
+     "observed_pairs": 85,
+     "expected_pairs": 85.9,
+     "sigma": -0.1
+    },
+    "273 GeV": {
+     "observed_pairs": 88,
+     "expected_pairs": 83.8,
+     "sigma": 0.46
+    },
+    "274 GeV": {
+     "observed_pairs": 91,
+     "expected_pairs": 81.2,
+     "sigma": 1.09
+    },
+    "275 GeV": {
+     "observed_pairs": 89,
+     "expected_pairs": 81.4,
+     "sigma": 0.85
+    },
+    "276 GeV": {
+     "observed_pairs": 83,
+     "expected_pairs": 81.7,
+     "sigma": 0.14
+    },
+    "277 GeV": {
+     "observed_pairs": 87,
+     "expected_pairs": 76.6,
+     "sigma": 1.19
+    },
+    "278 GeV": {
+     "observed_pairs": 85,
+     "expected_pairs": 74.2,
+     "sigma": 1.25
+    },
+    "279 GeV": {
+     "observed_pairs": 86,
+     "expected_pairs": 70.7,
+     "sigma": 1.82
+    },
+    "280 GeV": {
+     "observed_pairs": 81,
+     "expected_pairs": 72.1,
+     "sigma": 1.04
+    },
+    "281 GeV": {
+     "observed_pairs": 76,
+     "expected_pairs": 72.6,
+     "sigma": 0.4
+    },
+    "282 GeV": {
+     "observed_pairs": 76,
+     "expected_pairs": 69.5,
+     "sigma": 0.78
+    },
+    "283 GeV": {
+     "observed_pairs": 75,
+     "expected_pairs": 69.5,
+     "sigma": 0.66
+    },
+    "284 GeV": {
+     "observed_pairs": 73,
+     "expected_pairs": 67.1,
+     "sigma": 0.72
+    },
+    "285 GeV": {
+     "observed_pairs": 73,
+     "expected_pairs": 66.0,
+     "sigma": 0.87
+    },
+    "286 GeV": {
+     "observed_pairs": 77,
+     "expected_pairs": 59.2,
+     "sigma": 2.32
+    }
+   },
+   "photon + electron": {
+    "270 GeV": {
+     "observed_pairs": 27,
+     "expected_pairs": 18.3,
+     "sigma": 2.03
+    },
+    "271 GeV": {
+     "observed_pairs": 27,
+     "expected_pairs": 17.8,
+     "sigma": 2.17
+    },
+    "272 GeV": {
+     "observed_pairs": 27,
+     "expected_pairs": 16.7,
+     "sigma": 2.51
+    },
+    "273 GeV": {
+     "observed_pairs": 27,
+     "expected_pairs": 15.6,
+     "sigma": 2.9
+    },
+    "274 GeV": {
+     "observed_pairs": 27,
+     "expected_pairs": 15.3,
+     "sigma": 2.99
+    },
+    "275 GeV": {
+     "observed_pairs": 27,
+     "expected_pairs": 15.3,
+     "sigma": 2.99
+    },
+    "276 GeV": {
+     "observed_pairs": 27,
+     "expected_pairs": 15.6,
+     "sigma": 2.87
+    },
+    "277 GeV": {
+     "observed_pairs": 24,
+     "expected_pairs": 16.6,
+     "sigma": 1.83
+    },
+    "278 GeV": {
+     "observed_pairs": 21,
+     "expected_pairs": 18.3,
+     "sigma": 0.62
+    },
+    "279 GeV": {
+     "observed_pairs": 18,
+     "expected_pairs": 20.2,
+     "sigma": -0.48
+    },
+    "280 GeV": {
+     "observed_pairs": 18,
+     "expected_pairs": 19.6,
+     "sigma": -0.37
+    },
+    "281 GeV": {
+     "observed_pairs": 16,
+     "expected_pairs": 20.6,
+     "sigma": -1.0
+    },
+    "282 GeV": {
+     "observed_pairs": 14,
+     "expected_pairs": 21.7,
+     "sigma": -1.65
+    },
+    "283 GeV": {
+     "observed_pairs": 14,
+     "expected_pairs": 21.7,
+     "sigma": -1.65
+    },
+    "284 GeV": {
+     "observed_pairs": 12,
+     "expected_pairs": 22.2,
+     "sigma": -2.17
+    },
+    "285 GeV": {
+     "observed_pairs": 13,
+     "expected_pairs": 21.4,
+     "sigma": -1.82
+    },
+    "286 GeV": {
+     "observed_pairs": 11,
+     "expected_pairs": 22.5,
+     "sigma": -2.42
+    }
+   },
+   "electron + electron": {
+    "270 GeV": {
+     "observed_pairs": 117,
+     "expected_pairs": 109.6,
+     "sigma": 0.7
+    },
+    "271 GeV": {
+     "observed_pairs": 107,
+     "expected_pairs": 114.2,
+     "sigma": -0.67
+    },
+    "272 GeV": {
+     "observed_pairs": 103,
+     "expected_pairs": 115.1,
+     "sigma": -1.13
+    },
+    "273 GeV": {
+     "observed_pairs": 104,
+     "expected_pairs": 112.5,
+     "sigma": -0.8
+    },
+    "274 GeV": {
+     "observed_pairs": 105,
+     "expected_pairs": 107.8,
+     "sigma": -0.27
+    },
+    "275 GeV": {
+     "observed_pairs": 101,
+     "expected_pairs": 106.4,
+     "sigma": -0.53
+    },
+    "276 GeV": {
+     "observed_pairs": 101,
+     "expected_pairs": 105.0,
+     "sigma": -0.39
+    },
+    "277 GeV": {
+     "observed_pairs": 95,
+     "expected_pairs": 104.7,
+     "sigma": -0.95
+    },
+    "278 GeV": {
+     "observed_pairs": 91,
+     "expected_pairs": 104.5,
+     "sigma": -1.32
+    },
+    "279 GeV": {
+     "observed_pairs": 87,
+     "expected_pairs": 105.2,
+     "sigma": -1.78
+    },
+    "280 GeV": {
+     "observed_pairs": 89,
+     "expected_pairs": 99.8,
+     "sigma": -1.08
+    },
+    "281 GeV": {
+     "observed_pairs": 91,
+     "expected_pairs": 95.2,
+     "sigma": -0.43
+    },
+    "282 GeV": {
+     "observed_pairs": 92,
+     "expected_pairs": 92.8,
+     "sigma": -0.08
+    },
+    "283 GeV": {
+     "observed_pairs": 88,
+     "expected_pairs": 91.9,
+     "sigma": -0.41
+    },
+    "284 GeV": {
+     "observed_pairs": 90,
+     "expected_pairs": 90.4,
+     "sigma": -0.05
+    },
+    "285 GeV": {
+     "observed_pairs": 91,
+     "expected_pairs": 88.3,
+     "sigma": 0.29
+    },
+    "286 GeV": {
+     "observed_pairs": 88,
+     "expected_pairs": 86.5,
+     "sigma": 0.16
+    }
+   },
+   "with an in-between candidate": {
+    "270 GeV": {
+     "observed_pairs": 53,
+     "expected_pairs": 64.4,
+     "sigma": -1.42
+    },
+    "271 GeV": {
+     "observed_pairs": 54,
+     "expected_pairs": 61.8,
+     "sigma": -1.0
+    },
+    "272 GeV": {
+     "observed_pairs": 52,
+     "expected_pairs": 60.3,
+     "sigma": -1.07
+    },
+    "273 GeV": {
+     "observed_pairs": 49,
+     "expected_pairs": 60.5,
+     "sigma": -1.47
+    },
+    "274 GeV": {
+     "observed_pairs": 50,
+     "expected_pairs": 59.3,
+     "sigma": -1.21
+    },
+    "275 GeV": {
+     "observed_pairs": 50,
+     "expected_pairs": 57.5,
+     "sigma": -0.99
+    },
+    "276 GeV": {
+     "observed_pairs": 54,
+     "expected_pairs": 54.4,
+     "sigma": -0.06
+    },
+    "277 GeV": {
+     "observed_pairs": 55,
+     "expected_pairs": 53.5,
+     "sigma": 0.21
+    },
+    "278 GeV": {
+     "observed_pairs": 49,
+     "expected_pairs": 56.4,
+     "sigma": -0.99
+    },
+    "279 GeV": {
+     "observed_pairs": 48,
+     "expected_pairs": 55.4,
+     "sigma": -0.99
+    },
+    "280 GeV": {
+     "observed_pairs": 46,
+     "expected_pairs": 55.2,
+     "sigma": -1.24
+    },
+    "281 GeV": {
+     "observed_pairs": 46,
+     "expected_pairs": 52.8,
+     "sigma": -0.93
+    },
+    "282 GeV": {
+     "observed_pairs": 51,
+     "expected_pairs": 48.0,
+     "sigma": 0.44
+    },
+    "283 GeV": {
+     "observed_pairs": 51,
+     "expected_pairs": 46.0,
+     "sigma": 0.73
+    },
+    "284 GeV": {
+     "observed_pairs": 49,
+     "expected_pairs": 46.7,
+     "sigma": 0.34
+    },
+    "285 GeV": {
+     "observed_pairs": 54,
+     "expected_pairs": 42.2,
+     "sigma": 1.82
+    },
+    "286 GeV": {
+     "observed_pairs": 57,
+     "expected_pairs": 40.1,
+     "sigma": 2.67
+    }
+   },
+   "all types": {
+    "270 GeV": {
+     "observed_pairs": 284,
+     "expected_pairs": 283.6,
+     "sigma": 0.02
+    },
+    "271 GeV": {
+     "observed_pairs": 276,
+     "expected_pairs": 279.6,
+     "sigma": -0.22
+    },
+    "272 GeV": {
+     "observed_pairs": 267,
+     "expected_pairs": 276.5,
+     "sigma": -0.57
+    },
+    "273 GeV": {
+     "observed_pairs": 268,
+     "expected_pairs": 270.0,
+     "sigma": -0.12
+    },
+    "274 GeV": {
+     "observed_pairs": 273,
+     "expected_pairs": 261.8,
+     "sigma": 0.69
+    },
+    "275 GeV": {
+     "observed_pairs": 267,
+     "expected_pairs": 255.8,
+     "sigma": 0.7
+    },
+    "276 GeV": {
+     "observed_pairs": 265,
+     "expected_pairs": 253.3,
+     "sigma": 0.74
+    },
+    "277 GeV": {
+     "observed_pairs": 261,
+     "expected_pairs": 248.7,
+     "sigma": 0.78
+    },
+    "278 GeV": {
+     "observed_pairs": 246,
+     "expected_pairs": 252.2,
+     "sigma": -0.39
+    },
+    "279 GeV": {
+     "observed_pairs": 239,
+     "expected_pairs": 248.9,
+     "sigma": -0.63
+    },
+    "280 GeV": {
+     "observed_pairs": 234,
+     "expected_pairs": 246.8,
+     "sigma": -0.82
+    },
+    "281 GeV": {
+     "observed_pairs": 229,
+     "expected_pairs": 241.0,
+     "sigma": -0.77
+    },
+    "282 GeV": {
+     "observed_pairs": 233,
+     "expected_pairs": 231.7,
+     "sigma": 0.08
+    },
+    "283 GeV": {
+     "observed_pairs": 228,
+     "expected_pairs": 229.3,
+     "sigma": -0.09
+    },
+    "284 GeV": {
+     "observed_pairs": 224,
+     "expected_pairs": 226.3,
+     "sigma": -0.15
+    },
+    "285 GeV": {
+     "observed_pairs": 231,
+     "expected_pairs": 217.6,
+     "sigma": 0.91
+    },
+    "286 GeV": {
+     "observed_pairs": 233,
+     "expected_pairs": 208.1,
+     "sigma": 1.73
+    }
+   }
+  },
+  "10-20 GeV": {
+   "photon + photon": {
+    "270 GeV": {
+     "observed_pairs": 177,
+     "expected_pairs": 146.9,
+     "sigma": 2.48
+    },
+    "271 GeV": {
+     "observed_pairs": 164,
+     "expected_pairs": 152.6,
+     "sigma": 0.92
+    },
+    "272 GeV": {
+     "observed_pairs": 152,
+     "expected_pairs": 160.9,
+     "sigma": -0.7
+    },
+    "273 GeV": {
+     "observed_pairs": 149,
+     "expected_pairs": 162.1,
+     "sigma": -1.03
+    },
+    "274 GeV": {
+     "observed_pairs": 139,
+     "expected_pairs": 167.7,
+     "sigma": -2.22
+    },
+    "275 GeV": {
+     "observed_pairs": 133,
+     "expected_pairs": 168.8,
+     "sigma": -2.75
+    },
+    "276 GeV": {
+     "observed_pairs": 132,
+     "expected_pairs": 168.4,
+     "sigma": -2.8
+    },
+    "277 GeV": {
+     "observed_pairs": 132,
+     "expected_pairs": 168.8,
+     "sigma": -2.83
+    },
+    "278 GeV": {
+     "observed_pairs": 133,
+     "expected_pairs": 167.0,
+     "sigma": -2.63
+    },
+    "279 GeV": {
+     "observed_pairs": 124,
+     "expected_pairs": 169.5,
+     "sigma": -3.49
+    },
+    "280 GeV": {
+     "observed_pairs": 127,
+     "expected_pairs": 164.8,
+     "sigma": -2.94
+    },
+    "281 GeV": {
+     "observed_pairs": 132,
+     "expected_pairs": 160.2,
+     "sigma": -2.23
+    },
+    "282 GeV": {
+     "observed_pairs": 134,
+     "expected_pairs": 155.6,
+     "sigma": -1.73
+    },
+    "283 GeV": {
+     "observed_pairs": 141,
+     "expected_pairs": 151.5,
+     "sigma": -0.86
+    },
+    "284 GeV": {
+     "observed_pairs": 146,
+     "expected_pairs": 145.9,
+     "sigma": 0.01
+    },
+    "285 GeV": {
+     "observed_pairs": 147,
+     "expected_pairs": 142.7,
+     "sigma": 0.36
+    },
+    "286 GeV": {
+     "observed_pairs": 148,
+     "expected_pairs": 138.5,
+     "sigma": 0.81
+    }
+   },
+   "photon + electron": {
+    "270 GeV": {
+     "observed_pairs": 48,
+     "expected_pairs": 47.2,
+     "sigma": 0.12
+    },
+    "271 GeV": {
+     "observed_pairs": 45,
+     "expected_pairs": 48.6,
+     "sigma": -0.52
+    },
+    "272 GeV": {
+     "observed_pairs": 45,
+     "expected_pairs": 48.6,
+     "sigma": -0.51
+    },
+    "273 GeV": {
+     "observed_pairs": 41,
+     "expected_pairs": 49.8,
+     "sigma": -1.25
+    },
+    "274 GeV": {
+     "observed_pairs": 39,
+     "expected_pairs": 50.0,
+     "sigma": -1.56
+    },
+    "275 GeV": {
+     "observed_pairs": 35,
+     "expected_pairs": 52.0,
+     "sigma": -2.35
+    },
+    "276 GeV": {
+     "observed_pairs": 35,
+     "expected_pairs": 52.9,
+     "sigma": -2.46
+    },
+    "277 GeV": {
+     "observed_pairs": 39,
+     "expected_pairs": 50.2,
+     "sigma": -1.58
+    },
+    "278 GeV": {
+     "observed_pairs": 42,
+     "expected_pairs": 48.2,
+     "sigma": -0.9
+    },
+    "279 GeV": {
+     "observed_pairs": 36,
+     "expected_pairs": 51.1,
+     "sigma": -2.12
+    },
+    "280 GeV": {
+     "observed_pairs": 44,
+     "expected_pairs": 44.8,
+     "sigma": -0.12
+    },
+    "281 GeV": {
+     "observed_pairs": 42,
+     "expected_pairs": 46.2,
+     "sigma": -0.62
+    },
+    "282 GeV": {
+     "observed_pairs": 39,
+     "expected_pairs": 46.8,
+     "sigma": -1.14
+    },
+    "283 GeV": {
+     "observed_pairs": 40,
+     "expected_pairs": 44.4,
+     "sigma": -0.66
+    },
+    "284 GeV": {
+     "observed_pairs": 41,
+     "expected_pairs": 43.1,
+     "sigma": -0.32
+    },
+    "285 GeV": {
+     "observed_pairs": 36,
+     "expected_pairs": 45.6,
+     "sigma": -1.42
+    },
+    "286 GeV": {
+     "observed_pairs": 39,
+     "expected_pairs": 42.7,
+     "sigma": -0.57
+    }
+   },
+   "electron + electron": {
+    "270 GeV": {
+     "observed_pairs": 169,
+     "expected_pairs": 174.9,
+     "sigma": -0.44
+    },
+    "271 GeV": {
+     "observed_pairs": 162,
+     "expected_pairs": 175.5,
+     "sigma": -1.02
+    },
+    "272 GeV": {
+     "observed_pairs": 159,
+     "expected_pairs": 175.1,
+     "sigma": -1.22
+    },
+    "273 GeV": {
+     "observed_pairs": 171,
+     "expected_pairs": 166.9,
+     "sigma": 0.32
+    },
+    "274 GeV": {
+     "observed_pairs": 167,
+     "expected_pairs": 164.2,
+     "sigma": 0.22
+    },
+    "275 GeV": {
+     "observed_pairs": 167,
+     "expected_pairs": 161.3,
+     "sigma": 0.44
+    },
+    "276 GeV": {
+     "observed_pairs": 158,
+     "expected_pairs": 164.8,
+     "sigma": -0.53
+    },
+    "277 GeV": {
+     "observed_pairs": 161,
+     "expected_pairs": 159.4,
+     "sigma": 0.13
+    },
+    "278 GeV": {
+     "observed_pairs": 159,
+     "expected_pairs": 154.5,
+     "sigma": 0.36
+    },
+    "279 GeV": {
+     "observed_pairs": 154,
+     "expected_pairs": 154.6,
+     "sigma": -0.05
+    },
+    "280 GeV": {
+     "observed_pairs": 150,
+     "expected_pairs": 154.1,
+     "sigma": -0.33
+    },
+    "281 GeV": {
+     "observed_pairs": 142,
+     "expected_pairs": 154.2,
+     "sigma": -0.98
+    },
+    "282 GeV": {
+     "observed_pairs": 149,
+     "expected_pairs": 149.7,
+     "sigma": -0.06
+    },
+    "283 GeV": {
+     "observed_pairs": 140,
+     "expected_pairs": 150.7,
+     "sigma": -0.87
+    },
+    "284 GeV": {
+     "observed_pairs": 140,
+     "expected_pairs": 145.9,
+     "sigma": -0.48
+    },
+    "285 GeV": {
+     "observed_pairs": 136,
+     "expected_pairs": 145.0,
+     "sigma": -0.75
+    },
+    "286 GeV": {
+     "observed_pairs": 130,
+     "expected_pairs": 143.5,
+     "sigma": -1.13
+    }
+   },
+   "with an in-between candidate": {
+    "270 GeV": {
+     "observed_pairs": 110,
+     "expected_pairs": 104.6,
+     "sigma": 0.52
+    },
+    "271 GeV": {
+     "observed_pairs": 106,
+     "expected_pairs": 102.3,
+     "sigma": 0.36
+    },
+    "272 GeV": {
+     "observed_pairs": 105,
+     "expected_pairs": 100.7,
+     "sigma": 0.43
+    },
+    "273 GeV": {
+     "observed_pairs": 109,
+     "expected_pairs": 95.6,
+     "sigma": 1.37
+    },
+    "274 GeV": {
+     "observed_pairs": 103,
+     "expected_pairs": 97.7,
+     "sigma": 0.53
+    },
+    "275 GeV": {
+     "observed_pairs": 100,
+     "expected_pairs": 98.4,
+     "sigma": 0.16
+    },
+    "276 GeV": {
+     "observed_pairs": 94,
+     "expected_pairs": 98.9,
+     "sigma": -0.5
+    },
+    "277 GeV": {
+     "observed_pairs": 90,
+     "expected_pairs": 96.6,
+     "sigma": -0.67
+    },
+    "278 GeV": {
+     "observed_pairs": 94,
+     "expected_pairs": 91.4,
+     "sigma": 0.27
+    },
+    "279 GeV": {
+     "observed_pairs": 96,
+     "expected_pairs": 89.0,
+     "sigma": 0.74
+    },
+    "280 GeV": {
+     "observed_pairs": 93,
+     "expected_pairs": 87.0,
+     "sigma": 0.65
+    },
+    "281 GeV": {
+     "observed_pairs": 85,
+     "expected_pairs": 89.8,
+     "sigma": -0.51
+    },
+    "282 GeV": {
+     "observed_pairs": 82,
+     "expected_pairs": 88.3,
+     "sigma": -0.67
+    },
+    "283 GeV": {
+     "observed_pairs": 79,
+     "expected_pairs": 88.4,
+     "sigma": -1.0
+    },
+    "284 GeV": {
+     "observed_pairs": 78,
+     "expected_pairs": 88.2,
+     "sigma": -1.09
+    },
+    "285 GeV": {
+     "observed_pairs": 71,
+     "expected_pairs": 90.3,
+     "sigma": -2.03
+    },
+    "286 GeV": {
+     "observed_pairs": 69,
+     "expected_pairs": 90.4,
+     "sigma": -2.25
+    }
+   },
+   "all types": {
+    "270 GeV": {
+     "observed_pairs": 504,
+     "expected_pairs": 482.6,
+     "sigma": 0.98
+    },
+    "271 GeV": {
+     "observed_pairs": 477,
+     "expected_pairs": 487.0,
+     "sigma": -0.45
+    },
+    "272 GeV": {
+     "observed_pairs": 461,
+     "expected_pairs": 492.0,
+     "sigma": -1.4
+    },
+    "273 GeV": {
+     "observed_pairs": 470,
+     "expected_pairs": 472.2,
+     "sigma": -0.1
+    },
+    "274 GeV": {
+     "observed_pairs": 448,
+     "expected_pairs": 477.8,
+     "sigma": -1.37
+    },
+    "275 GeV": {
+     "observed_pairs": 435,
+     "expected_pairs": 478.8,
+     "sigma": -2.0
+    },
+    "276 GeV": {
+     "observed_pairs": 419,
+     "expected_pairs": 484.3,
+     "sigma": -2.97
+    },
+    "277 GeV": {
+     "observed_pairs": 422,
+     "expected_pairs": 472.5,
+     "sigma": -2.33
+    },
+    "278 GeV": {
+     "observed_pairs": 428,
+     "expected_pairs": 458.9,
+     "sigma": -1.44
+    },
+    "279 GeV": {
+     "observed_pairs": 410,
+     "expected_pairs": 460.6,
+     "sigma": -2.36
+    },
+    "280 GeV": {
+     "observed_pairs": 414,
+     "expected_pairs": 448.8,
+     "sigma": -1.64
+    },
+    "281 GeV": {
+     "observed_pairs": 401,
+     "expected_pairs": 451.8,
+     "sigma": -2.39
+    },
+    "282 GeV": {
+     "observed_pairs": 404,
+     "expected_pairs": 442.0,
+     "sigma": -1.81
+    },
+    "283 GeV": {
+     "observed_pairs": 400,
+     "expected_pairs": 435.4,
+     "sigma": -1.7
+    },
+    "284 GeV": {
+     "observed_pairs": 405,
+     "expected_pairs": 422.7,
+     "sigma": -0.86
+    },
+    "285 GeV": {
+     "observed_pairs": 390,
+     "expected_pairs": 424.6,
+     "sigma": -1.68
+    },
+    "286 GeV": {
+     "observed_pairs": 386,
+     "expected_pairs": 416.7,
+     "sigma": -1.5
+    }
+   }
+  }
+ }
+}
